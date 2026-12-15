@@ -32,11 +32,22 @@ header.scrolled{border-color:var(--line);box-shadow:0 6px 24px rgba(27,36,48,.06
 .links a{text-decoration:none;color:#3A4450;position:relative}
 .links a:after{content:"";position:absolute;left:0;bottom:-4px;width:0;height:2px;background:var(--t);transition:width .25s}
 .links a:hover:after{width:100%}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 24px;border-radius:12px;font-weight:600;text-decoration:none;border:0;cursor:pointer;font-family:inherit;font-size:16px;transition:transform .2s,box-shadow .2s,background .2s}
-.btn:hover{transform:translateY(-2px)}
-.btn-t{background:var(--t);color:#fff;box-shadow:0 10px 24px rgba(15,92,85,.25)}.btn-t:hover{background:var(--t2)}
-.btn-line{border:2px solid var(--ink);color:var(--ink)}
-.btn-wa{background:#25D366;color:#fff;box-shadow:0 10px 24px rgba(37,211,102,.3)}
+.btn{position:relative;overflow:hidden;isolation:isolate;display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 24px;border-radius:14px;font-weight:600;text-decoration:none;border:0;cursor:pointer;font-family:inherit;font-size:16px;transition:transform .25s,box-shadow .25s,background .25s,color .25s,border-color .25s}
+.btn:hover{transform:translateY(-3px)}
+.btn:active{transform:translateY(0) scale(.98)}
+.btn svg{width:18px;height:18px;flex:none;transition:transform .25s}
+.btn-t{background:linear-gradient(135deg,#13756C,#0F5C55 55%,#0B4540);color:#fff;box-shadow:0 12px 28px -8px rgba(15,92,85,.55),inset 0 1px 0 rgba(255,255,255,.18)}
+.btn-t:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.28) 50%,transparent 70%);transform:translateX(-120%);transition:transform .8s}
+.btn-t:hover:before{transform:translateX(120%)}
+.btn-t:hover{box-shadow:0 18px 36px -10px rgba(15,92,85,.6),inset 0 1px 0 rgba(255,255,255,.18)}
+.btn-t .arw{width:28px;height:28px;border-radius:50%;background:rgba(255,255,255,.16);display:inline-flex;align-items:center;justify-content:center;margin-right:-8px}
+.btn-t:hover .arw svg{transform:translateX(3px)}
+.btn-line{background:rgba(255,255,255,.7);backdrop-filter:blur(6px);border:1.5px solid #D5CFC2;color:var(--ink);box-shadow:0 6px 18px -10px rgba(27,36,48,.3)}
+.btn-line:hover{border-color:var(--t);color:var(--t);background:#fff}
+.btn-line svg{color:var(--t)}
+.btn-line .arw{display:none}.btn .arw.sm{width:24px;height:24px}
+.btn-lg{padding:17px 28px;font-size:17px}
+.btn-wa{background:linear-gradient(135deg,#2FE074,#1EBE5B);color:#fff;box-shadow:0 12px 28px -8px rgba(37,211,102,.55)}
 .btn-wa svg{width:20px;height:20px;fill:#fff}
 
 /* hero */
@@ -210,8 +221,8 @@ section{padding:66px 0}
 <h1 class="rv d1">Que tus clientes te encuentren en internet y te <em>escriban por WhatsApp</em>.</h1>
 <p class="lead rv d2">Soy huanuqueño y estudio Economía en la PUCP. Hago páginas web modernas para negocios de Huánuco, a precio local y conectadas directo a tu WhatsApp.</p>
 <div class="cta rv d3">
-<a class="btn btn-t" href="#contacto">Pide tu demo gratis</a>
-<a class="btn btn-line" href="#trabajos">Ver ejemplos</a>
+<a class="btn btn-t btn-lg" href="#contacto">Pide tu demo gratis<span class="arw"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+<a class="btn btn-line btn-lg" href="#trabajos"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>Ver ejemplos</a>
 </div>
 <div class="mini-proof rv d3"><span>Demo gratis</span><span>Lista en días</span><span>Pagas 50% al inicio</span></div>
 </div>
@@ -269,9 +280,9 @@ section{padding:66px 0}
 <h2 class="h2 rv d1">Precios claros, sin sorpresas</h2>
 <p class="sub rv d2">Pagas una vez por la página y una cuota mensual pequeña por el mantenimiento. <b style="color:var(--t)">Precios de lanzamiento</b> para los primeros negocios de Huánuco.</p>
 <div class="plans">
-<div class="p rv"><div class="tg">Para empezar</div><h3>Básico</h3><div class="pr"><b>S/ 199</b> <span>pago único · + S/ 25 al mes</span></div><p class="for">Para negocios que recién quieren aparecer bien en internet.</p><ul><li>Arreglo de tu ficha de Google Maps</li><li>Página sencilla de una sección</li><li>Botón de WhatsApp</li><li>Ubicación y horarios</li></ul><a class="btn btn-line" href="#contacto">Lo quiero</a></div>
-<div class="p hot rv d1"><div class="tg">Recomendado</div><h3>Estándar</h3><div class="pr"><b>S/ 499</b> <span>pago único · + S/ 40 al mes</span></div><p class="for">Para negocios conocidos que quieren verse profesionales.</p><ul><li>Web de 3 a 5 secciones con fotos</li><li>Tus servicios o catálogo con precios</li><li>Formulario que llega a tu WhatsApp</li><li>Ficha de Google Maps</li></ul><a class="btn btn-t" href="#contacto">Lo quiero</a></div>
-<div class="p rv d2"><div class="tg">Completo</div><h3>Profesional</h3><div class="pr"><b>S/ 899</b> <span>pago único · + S/ 60 al mes</span></div><p class="for">Para negocios que reciben citas o reservas.</p><ul><li>Web profesional completa</li><li>Citas o reservas en línea</li><li>Galería de fotos y opiniones</li><li>Mantenimiento y cambios cada mes</li></ul><a class="btn btn-line" href="#contacto">Lo quiero</a></div>
+<div class="p rv"><div class="tg">Para empezar</div><h3>Básico</h3><div class="pr"><b>S/ 199</b> <span>pago único · + S/ 25 al mes</span></div><p class="for">Para negocios que recién quieren aparecer bien en internet.</p><ul><li>Arreglo de tu ficha de Google Maps</li><li>Página sencilla de una sección</li><li>Botón de WhatsApp</li><li>Ubicación y horarios</li></ul><a class="btn btn-line" href="#contacto">Lo quiero<span class="arw sm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></div>
+<div class="p hot rv d1"><div class="tg">Recomendado</div><h3>Estándar</h3><div class="pr"><b>S/ 499</b> <span>pago único · + S/ 40 al mes</span></div><p class="for">Para negocios conocidos que quieren verse profesionales.</p><ul><li>Web de 3 a 5 secciones con fotos</li><li>Tus servicios o catálogo con precios</li><li>Formulario que llega a tu WhatsApp</li><li>Ficha de Google Maps</li></ul><a class="btn btn-t" href="#contacto">Lo quiero<span class="arw sm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></div>
+<div class="p rv d2"><div class="tg">Completo</div><h3>Profesional</h3><div class="pr"><b>S/ 899</b> <span>pago único · + S/ 60 al mes</span></div><p class="for">Para negocios que reciben citas o reservas.</p><ul><li>Web profesional completa</li><li>Citas o reservas en línea</li><li>Galería de fotos y opiniones</li><li>Mantenimiento y cambios cada mes</li></ul><a class="btn btn-line" href="#contacto">Lo quiero<span class="arw sm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></div>
 </div>
 <div class="cmp rv">
 <h3>Compara los planes</h3>
