@@ -121,6 +121,20 @@ section{padding:90px 0}
 .ex{font-size:14px;color:var(--mut);margin-top:18px;text-align:center}
 .ex a{color:var(--t);font-weight:600}
 
+.cmp{margin-top:46px;background:#fff;border:1px solid var(--line);border-radius:24px;padding:30px}
+.cmp h3{margin:0 0 18px;font-size:24px}
+.tscroll{overflow-x:auto}
+.cmp table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}
+.cmp th,.cmp td{padding:13px 14px;text-align:center;border-bottom:1px solid var(--line)}
+.cmp th{font-family:'Space Grotesk',sans-serif;font-size:17px}
+.cmp td:first-child,.cmp th:first-child{text-align:left;color:var(--ink)}
+.cmp td{color:var(--mut)}
+.cmp .hl{background:var(--tint);color:var(--t);font-weight:600}
+.cmp th.hl{border-radius:12px 12px 0 0}
+.cmp tr.pr td{font-weight:700;color:var(--ink);border-bottom:0}
+.cmp tr.pr td.hl{border-radius:0 0 12px 12px;color:var(--t)}
+.cmp small{font-weight:500;color:var(--mut)}
+.nota{margin:16px 0 0;font-size:14px;color:var(--mut)}
 /* pasos */
 .steps{display:grid;gap:22px;grid-template-columns:repeat(4,1fr);position:relative}
 .steps:before{content:"";position:absolute;top:22px;left:6%;right:6%;height:2px;background:repeating-linear-gradient(90deg,var(--mint) 0 8px,transparent 8px 16px)}
@@ -257,7 +271,28 @@ section{padding:66px 0}
 <div class="p hot rv d1"><div class="tg">Recomendado</div><h3>Estándar</h3><div class="pr"><b>S/ 499</b> <span>pago único · + S/ 40 al mes</span></div><p class="for">Para negocios conocidos que quieren verse profesionales.</p><ul><li>Web de 3 a 5 secciones con fotos</li><li>Tus servicios o catálogo con precios</li><li>Formulario que llega a tu WhatsApp</li><li>Ficha de Google Maps</li></ul><a class="btn btn-t" href="#contacto">Lo quiero</a></div>
 <div class="p rv d2"><div class="tg">Completo</div><h3>Profesional</h3><div class="pr"><b>S/ 899</b> <span>pago único · + S/ 60 al mes</span></div><p class="for">Para negocios que reciben citas o reservas.</p><ul><li>Web profesional completa</li><li>Citas o reservas en línea</li><li>Galería de fotos y opiniones</li><li>Mantenimiento y cambios cada mes</li></ul><a class="btn btn-line" href="#contacto">Lo quiero</a></div>
 </div>
-<p class="ex rv">Las 3 demos de arriba son ejemplos del plan <b>Estándar</b> y <b>Profesional</b>. <a href="#trabajos">Míralas aquí</a>.</p>
+<div class="cmp rv">
+<h3>Compara los planes</h3>
+<div class="tscroll"><table>
+<tr><th></th><th>Básico</th><th class="hl">Estándar</th><th>Profesional</th></tr>
+<tr><td>Ficha de Google Maps arreglada</td><td>✓</td><td class="hl">✓</td><td>✓</td></tr>
+<tr><td>Botón de WhatsApp</td><td>✓</td><td class="hl">✓</td><td>✓</td></tr>
+<tr><td>Se ve perfecto en celular</td><td>✓</td><td class="hl">✓</td><td>✓</td></tr>
+<tr><td>Secciones de la página</td><td>1</td><td class="hl">3 a 5</td><td>6 o más</td></tr>
+<tr><td>Servicios con precios</td><td>—</td><td class="hl">✓</td><td>✓</td></tr>
+<tr><td>Fotos de tu negocio</td><td>Hasta 3</td><td class="hl">Galería</td><td>Galería grande</td></tr>
+<tr><td>Formulario que llega a tu WhatsApp</td><td>—</td><td class="hl">✓</td><td>✓</td></tr>
+<tr><td>Sistema de citas: el cliente elige día y hora libres</td><td>—</td><td class="hl">—</td><td>✓</td></tr>
+<tr><td>Panel privado para ver tus citas</td><td>—</td><td class="hl">—</td><td>✓</td></tr>
+<tr><td>Opiniones reales de Google</td><td>—</td><td class="hl">—</td><td>✓</td></tr>
+<tr><td>Rondas de cambios antes de publicar</td><td>1</td><td class="hl">2</td><td>3</td></tr>
+<tr><td>Cambios al mes incluidos en la cuota</td><td>1</td><td class="hl">2</td><td>3</td></tr>
+<tr><td>Tiempo de entrega</td><td>2 a 3 días</td><td class="hl">5 a 7 días</td><td>10 a 15 días</td></tr>
+<tr class="pr"><td>Precio</td><td>S/ 199<br><small>+ S/ 25 al mes</small></td><td class="hl">S/ 499<br><small>+ S/ 40 al mes</small></td><td>S/ 899<br><small>+ S/ 60 al mes</small></td></tr>
+</table></div>
+<p class="nota">No incluido: dominio propio (como minegocio.com, aprox. S/ 50 al año, lo paga el negocio) y manejo de redes sociales.</p>
+</div>
+<p class="ex rv">Las 3 demos de arriba son ejemplos del plan <b>Estándar</b>. <a href="#trabajos">Míralas aquí</a>.</p>
 </div>
 </section>
 
