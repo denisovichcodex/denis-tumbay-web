@@ -186,6 +186,21 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
 .rv{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}
 .rv.in{opacity:1;transform:none}
 .d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}
+.me{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:start}
+.me-card{background:#fff;border:1px solid var(--line);border-radius:28px;padding:22px;position:sticky;top:96px;box-shadow:0 24px 50px rgba(27,36,48,.07)}
+.me-ph{aspect-ratio:4/4.4;border-radius:20px;background:linear-gradient(150deg,var(--t) 0%,var(--t2) 70%);display:grid;place-items:center;overflow:hidden;position:relative}
+.me-ph:after{content:"";position:absolute;inset:auto -30% -40% auto;width:80%;aspect-ratio:1;border-radius:50%;background:rgba(143,211,201,.25)}
+.me-ph span{font-size:96px;font-weight:800;color:#fff;letter-spacing:-.04em;position:relative;z-index:1}
+.me-ph img{width:100%;height:100%;object-fit:cover}
+.me-id{padding:18px 6px 6px}.me-id b{display:block;font-size:20px}.me-id span{color:var(--mut);font-size:15px}
+.me-links{display:flex;gap:10px;padding:12px 6px 4px;flex-wrap:wrap}.me-links a{font-size:14px;font-weight:700;color:var(--t);text-decoration:none;background:var(--tint);padding:8px 14px;border-radius:999px}
+.me-txt{font-size:18px;line-height:1.7;color:#3A4452;margin:6px 0 28px;max-width:640px}
+.logros{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.lg{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px;display:flex;flex-direction:column;gap:4px}
+.lg .li{font-size:24px;margin-bottom:6px}.lg b{font-size:15px;line-height:1.3}.lg small{color:var(--mut);font-size:13px;line-height:1.45}
+.tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:24px}.tools .tl{font-weight:700;font-size:14px;margin-right:4px}.tools span:not(.tl){background:var(--tint);color:var(--t2);font-weight:600;font-size:13px;padding:7px 12px;border-radius:999px}
+@media(max-width:960px){.me{grid-template-columns:1fr;gap:34px}.me-card{position:static;max-width:380px}.logros{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.logros{grid-template-columns:1fr 1fr;gap:10px}.lg{padding:14px}.lg small{font-size:12px}.me-card{display:grid;grid-template-columns:96px 1fr;gap:4px 14px;align-items:center;padding:14px;max-width:none}.me-ph{aspect-ratio:1;border-radius:50%;grid-row:span 2}.me-ph span{font-size:34px}.me-ph:after{display:none}.me-id{padding:0}.me-links{padding:0;grid-column:2}.me-links a{padding:6px 11px;font-size:13px}}
 @media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}.tag-float,.wa-float{animation:none}}
 
 @media(max-width:960px){
@@ -209,7 +224,7 @@ section{padding:66px 0}
 <header id="hd">
 <div class="wrap nav">
 <a class="brand" href="#"><span class="dt">DT</span>Denis Tumbay</a>
-<nav class="links"><a href="#trabajos">Trabajos</a><a href="#planes">Planes</a><a href="#como">Cómo trabajo</a><a href="#preguntas">Preguntas</a></nav>
+<nav class="links"><a href="#trabajos">Trabajos</a><a href="#sobre-mi">Sobre mí</a><a href="#planes">Planes</a><a href="#como">Cómo trabajo</a><a href="#preguntas">Preguntas</a></nav>
 <a class="btn btn-t" href="#contacto">Pide tu demo gratis</a>
 </div>
 </header>
@@ -272,6 +287,30 @@ section{padding:66px 0}
 <div class="r rv d1"><div class="n">02</div><h3>Soy de Huánuco</h3><p>Conozco la ciudad y a sus clientes. Te atiendo por WhatsApp todo el año y en persona cuando estoy en Huánuco.</p></div>
 <div class="r rv d2"><div class="n">03</div><h3>Rápido y a precio local</h3><p>Trabajo con herramientas modernas, con apoyo de inteligencia artificial, para entregar en días y cobrar menos.</p></div>
 <div class="r rv d3"><div class="n">04</div><h3>Te encuentran en Google</h3><p>Arreglo tu ficha de Google Maps y conecto tu página con tu WhatsApp.</p></div>
+</div>
+</div>
+</section>
+
+<section id="sobre-mi">
+<div class="wrap me">
+<div class="me-card rv">
+<div class="me-ph" aria-label="Foto de Denis Tumbay"><span>DT</span></div>
+<div class="me-id"><b>Denis Tumbay Ponce</b><span>Huánuco · Lima</span></div>
+<div class="me-links"><a href="#trabajos">Ver mis trabajos</a><a href="#contacto">Escríbeme</a></div>
+</div>
+<div>
+<span class="kicker rv">Sobre mí</span>
+<h2 class="h2 rv d1">Quién va a hacer tu página</h2>
+<p class="me-txt rv d2">Soy de Huánuco y estudio <b>Economía en la PUCP</b>. Desde el colegio participo en programas de <b>emprendimiento</b>, y hoy ayudo a negocios de mi ciudad a conseguir más clientes con páginas web profesionales. No solo diseño: pienso en cómo tu página te ayuda a vender.</p>
+<div class="logros">
+<div class="lg rv"><span class="li">🎓</span><b>Economía · PUCP</b><small>Pontificia Universidad Católica del Perú</small></div>
+<div class="lg rv d1"><span class="li">🌐</span><b>Bachillerato Internacional</b><small>Egresado de colegio IB</small></div>
+<div class="lg rv d2"><span class="li">🚀</span><b>Junior Achievement Perú</b><small>“La Compañía” 2022 · “JA School Startup” 2023</small></div>
+<div class="lg rv"><span class="li">📈</span><b>Inversionista 2.0</b><small>Concurso de la Universidad del Pacífico, 2023</small></div>
+<div class="lg rv d1"><span class="li">📰</span><b>Autor publicado</b><small>Artículo de investigación en la revista del JNE</small></div>
+<div class="lg rv d2"><span class="li">👨‍🏫</span><b>Tutor en Epsilon Academy</b><small>Explico paso a paso y con paciencia</small></div>
+</div>
+<div class="tools rv"><span class="tl">Con qué trabajo:</span><span>HTML y CSS</span><span>GitHub</span><span>Vercel</span><span>Supabase</span><span>Inteligencia artificial (Claude)</span></div>
 </div>
 </div>
 </section>
