@@ -3,155 +3,325 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Denis Tumbay — Páginas web en Huánuco</title>
-<meta name="description" content="Páginas web para negocios de Huánuco. Te muestro una demo gratis. Escríbeme por WhatsApp.">
+<title>Denis Tumbay — Páginas web para negocios de Huánuco</title>
+<meta name="description" content="Páginas web modernas para negocios de Huánuco, conectadas a tu WhatsApp. Te muestro una demo gratis.">
+<meta property="og:title" content="Denis Tumbay — Páginas web en Huánuco">
+<meta property="og:description" content="Que tus clientes te encuentren en internet y te escriban por WhatsApp. Demo gratis.">
+<meta property="og:image" content="https://denis-tumbay-web.vercel.app/img/vet.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
+:root{--t:#0F5C55;--t2:#0B4540;--ink:#1B2430;--mut:#55606E;--bg:#F6F4EF;--line:#E6E1D6;--tint:#E5F1EF;--mint:#8FD3C9}
 *{box-sizing:border-box}
-body{margin:0;background:#F6F4EF;font-family:Inter,system-ui,sans-serif;color:#1B2430}
-a{color:#0F5C55}a:hover{color:#0B4540}
-h1,h2,h3{font-family:'Space Grotesk',sans-serif}
-.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
-header{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center;padding:24px 0}
-.brand{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:22px}
-nav{display:flex;flex-wrap:wrap;gap:24px;font-size:15px}
-.hero{display:flex;flex-wrap:wrap;gap:48px;align-items:center;padding:48px 0 72px}
-.hero-text{flex:999 1 520px;min-width:0}
-.eyebrow{margin:0 0 16px;font-size:14px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#0F5C55}
-h1{margin:0 0 20px;font-size:52px;line-height:1.08}
-.lead{margin:0 0 32px;font-size:19px;line-height:1.6;color:#44505E;max-width:600px}
-.btns{display:flex;flex-wrap:wrap;gap:12px}
-.btn{display:inline-block;padding:14px 24px;border-radius:10px;font-weight:600;text-decoration:none}
-.btn-main{background:#0F5C55;color:#fff}.btn-main:hover{color:#fff;background:#0B4540}
-.btn-line{border:2px solid #1B2430;color:#1B2430}
-.logo-box{flex:1 1 300px;max-width:380px;width:100%;aspect-ratio:4/5;border-radius:20px;background:#0F5C55;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:24px}
-.logo-circle{width:190px;height:190px;border-radius:50%;background:#E5F1EF;display:flex;align-items:center;justify-content:center;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:84px;letter-spacing:-.04em;color:#0F5C55}
-.logo-name{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:24px;color:#fff;text-align:center}
-.logo-sub{margin-top:6px;font-size:14px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#8FD3C9;text-align:center}
-section{padding:72px 0}
+html,body{overflow-x:hidden}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg)}
+a{color:inherit}
+img{display:block;max-width:100%}
+h1,h2,h3,.sg{font-family:'Space Grotesk',sans-serif}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+
+header{position:sticky;top:0;z-index:40;background:rgba(246,244,239,.88);backdrop-filter:blur(10px);border-bottom:1px solid transparent;transition:border-color .3s,box-shadow .3s}
+header.scrolled{border-color:var(--line);box-shadow:0 6px 24px rgba(27,36,48,.06)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:20px}
+.dt{width:38px;height:38px;border-radius:50%;background:var(--t);color:var(--tint);display:flex;align-items:center;justify-content:center;font-size:15px;font-weight:700;letter-spacing:-.03em}
+.links{display:flex;gap:26px;font-size:15px;font-weight:500}
+.links a{text-decoration:none;color:#3A4450;position:relative}
+.links a:after{content:"";position:absolute;left:0;bottom:-4px;width:0;height:2px;background:var(--t);transition:width .25s}
+.links a:hover:after{width:100%}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 24px;border-radius:12px;font-weight:600;text-decoration:none;border:0;cursor:pointer;font-family:inherit;font-size:16px;transition:transform .2s,box-shadow .2s,background .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-t{background:var(--t);color:#fff;box-shadow:0 10px 24px rgba(15,92,85,.25)}.btn-t:hover{background:var(--t2)}
+.btn-line{border:2px solid var(--ink);color:var(--ink)}
+.btn-wa{background:#25D366;color:#fff;box-shadow:0 10px 24px rgba(37,211,102,.3)}
+.btn-wa svg{width:20px;height:20px;fill:#fff}
+
+/* hero */
+.hero{padding:56px 0 90px;position:relative;overflow-x:clip}
+.hero:before{content:"";position:absolute;right:-180px;top:-120px;width:620px;height:620px;border-radius:50%;background:radial-gradient(circle,#DDEDEA,transparent 70%);z-index:-1}
+.hero .wrap{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);font-size:13px;font-weight:600;color:var(--t);padding:7px 14px;border-radius:999px;margin-bottom:20px}
+.eyebrow i{width:8px;height:8px;border-radius:50%;background:#22C55E;box-shadow:0 0 0 4px rgba(34,197,94,.2)}
+h1{font-size:56px;line-height:1.05;margin:0 0 20px;letter-spacing:-.02em}
+h1 em{font-style:normal;color:var(--t);background:linear-gradient(transparent 62%,#CDE8E3 62%)}
+.lead{font-size:19px;line-height:1.65;color:var(--mut);margin:0 0 30px;max-width:540px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.mini-proof{display:flex;flex-wrap:wrap;gap:22px;margin-top:30px;font-size:14px;color:var(--mut);font-weight:500}
+.mini-proof span:before{content:"✓ ";color:var(--t);font-weight:700}
+
+.stack{position:relative;height:470px}
+.bw{position:absolute;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 30px 60px rgba(27,36,48,.18);border:1px solid #E5E7EB;transition:transform .4s}
+.bw .bar{height:26px;background:#F3F4F6;display:flex;align-items:center;gap:6px;padding:0 10px;border-bottom:1px solid #E5E7EB}
+.bw .bar i{width:9px;height:9px;border-radius:50%;background:#E5E7EB}
+.bw .bar i:nth-child(1){background:#F87171}.bw .bar i:nth-child(2){background:#FBBF24}.bw .bar i:nth-child(3){background:#34D399}
+.bw .bar span{margin-left:8px;font-size:11px;color:#6B7280;background:#fff;border-radius:6px;padding:2px 10px}
+.bw img{width:100%}
+.s1{width:74%;left:0;top:40px;transform:rotate(-4deg);z-index:1}
+.s2{width:74%;right:0;top:0;transform:rotate(3deg);z-index:2}
+.s3{width:78%;left:11%;top:170px;z-index:3}
+.stack:hover .s1{transform:rotate(-6deg) translateX(-12px)}
+.stack:hover .s2{transform:rotate(5deg) translateX(12px)}
+.tag-float{position:absolute;z-index:5;background:#fff;border-radius:16px;padding:12px 14px;box-shadow:0 16px 36px rgba(27,36,48,.15);display:flex;align-items:center;gap:10px;font-size:14px;animation:bob 4s ease-in-out infinite}
+.tag-float b{display:block;font-size:15px}
+.tag-float .ic{width:38px;height:38px;border-radius:10px;background:var(--tint);display:flex;align-items:center;justify-content:center;font-size:19px}
+.tf1{left:-18px;bottom:20px}.tf2{right:-6px;bottom:90px;animation-delay:1.7s}
+@keyframes bob{50%{transform:translateY(-10px)}}
+
+/* incluye */
+.inc{background:var(--ink);color:#fff}
+.inc .wrap{display:grid;grid-template-columns:repeat(5,1fr);gap:20px;padding:30px 24px}
+.inc div{display:flex;gap:12px;align-items:center;font-size:15px;line-height:1.35}
+.inc .ic{flex:none;width:42px;height:42px;border-radius:12px;background:rgba(143,211,201,.15);display:flex;align-items:center;justify-content:center;font-size:20px}
+
+section{padding:90px 0}
 .white{background:#fff}
-h2{margin:0 0 40px;font-size:36px}
-.grid{display:grid;gap:24px}
-.g240{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
-.g280{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
-.g220{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
-.card{padding:24px;background:#F6F4EF;border-radius:16px}
-.num{font-family:'Space Grotesk',sans-serif;font-size:28px;font-weight:700;color:#0F5C55;margin-bottom:8px}
-.card h3{margin:0 0 8px;font-size:19px}
-.muted{margin:0;font-size:15px;line-height:1.55;color:#44505E}
-.plan{padding:32px;background:#fff;border-radius:20px;border:1px solid #E3DED3;display:flex;flex-direction:column;gap:16px}
-.plan.hi{border:2px solid #0F5C55}
-.tag{font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:.08em;color:#0F5C55}
-.plan h3{margin:0;font-size:26px}
-.price{font-family:'Space Grotesk',sans-serif;font-size:32px;font-weight:700}
-.plan ul{margin:0;padding-left:20px;font-size:15px;line-height:1.8}
-.work{padding:28px;border-radius:16px;display:flex;flex-direction:column;gap:10px}
-.work h3{margin:0;font-size:22px}
-.dark{background:#1B2430;color:#fff}
-.demo{background:#F6F4EF;border:2px dashed #C9C2B3}
-.step-n{width:44px;height:44px;border-radius:50%;background:#0F5C55;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;margin-bottom:12px}
-.guarantee{padding:40px;background:#E5F1EF;border-radius:20px}
-.guarantee h2{margin:0 0 12px;font-size:32px}
-.contact{background:#1B2430;color:#fff}
-.contact-row{display:flex;flex-wrap:wrap;gap:32px;justify-content:space-between;align-items:center}
-.btn-wa{display:inline-block;padding:16px 28px;background:#8FD3C9;color:#1B2430;border-radius:10px;font-weight:700;text-decoration:none}
-footer{margin-top:48px;font-size:14px;color:#9AA4B0}
-@media (max-width:600px){h1{font-size:36px}h2{font-size:28px}.hero{padding-top:16px}}
+.kicker{display:inline-block;color:var(--t);font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:10px}
+.h2{font-size:42px;margin:0 0 12px;line-height:1.1;letter-spacing:-.01em}
+.sub{color:var(--mut);font-size:17px;margin:0 0 44px;max-width:640px;line-height:1.6}
+
+/* trabajos */
+.works{display:grid;gap:26px;grid-template-columns:1fr 1fr}
+.w{background:var(--bg);border:1px solid var(--line);border-radius:22px;padding:18px;display:flex;flex-direction:column;gap:16px;text-decoration:none;transition:transform .25s,box-shadow .25s}
+.w:hover{transform:translateY(-6px);box-shadow:0 24px 48px rgba(27,36,48,.1)}
+.w .bw{position:relative;box-shadow:0 12px 28px rgba(27,36,48,.1)}
+.w .bw img{transition:transform 3s ease}
+.w:hover .bw img{transform:translateY(-6%)}
+.w .bw .shot{overflow:hidden;aspect-ratio:960/577}
+.w .meta{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;padding:0 6px 4px}
+.w h3{margin:0 0 4px;font-size:22px}
+.w p{margin:0;color:var(--mut);font-size:15px;line-height:1.5}
+.w .pill{flex:none;font-size:12px;font-weight:700;padding:6px 12px;border-radius:999px;background:var(--tint);color:var(--t);text-transform:uppercase;letter-spacing:.06em}
+.w .go{font-weight:600;color:var(--t);font-size:15px;white-space:nowrap}
+.w.dark{background:var(--ink);color:#fff;border-color:var(--ink)}
+.w.dark p{color:#C9D1DB}.w.dark .go{color:var(--mint)}.w.dark .pill{background:rgba(143,211,201,.15);color:var(--mint)}
+
+/* razones */
+.reasons{display:grid;gap:20px;grid-template-columns:repeat(4,1fr)}
+.r{background:#fff;border:1px solid var(--line);border-radius:20px;padding:26px;transition:transform .25s,border-color .25s}
+.r:hover{transform:translateY(-4px);border-color:var(--mint)}
+.r .n{font-family:'Space Grotesk',sans-serif;font-size:30px;font-weight:700;color:var(--t);margin-bottom:10px}
+.r h3{margin:0 0 8px;font-size:19px}
+.r p{margin:0;color:var(--mut);font-size:15px;line-height:1.55}
+
+/* planes */
+.plans{display:grid;gap:22px;grid-template-columns:repeat(3,1fr);align-items:stretch}
+.p{background:#fff;border:1px solid var(--line);border-radius:24px;padding:32px;display:flex;flex-direction:column;gap:16px;transition:transform .25s}
+.p:hover{transform:translateY(-6px)}
+.p.hot{border:2px solid var(--t);position:relative;box-shadow:0 24px 50px rgba(15,92,85,.12)}
+.p.hot:before{content:"El más pedido";position:absolute;top:-13px;left:28px;background:var(--t);color:#fff;font-size:12px;font-weight:700;padding:6px 12px;border-radius:999px;text-transform:uppercase;letter-spacing:.06em}
+.p .tg{font-size:13px;font-weight:700;color:var(--t);text-transform:uppercase;letter-spacing:.08em}
+.p h3{margin:0;font-size:26px}
+.p .pr b{font-family:'Space Grotesk',sans-serif;font-size:34px}
+.p .pr span{color:var(--mut);font-size:15px}
+.p .for{margin:0;color:var(--mut);font-size:15px;line-height:1.5}
+.p ul{list-style:none;margin:0;padding:0;display:grid;gap:10px;font-size:15px}
+.p li{display:flex;gap:10px}.p li:before{content:"✓";color:var(--t);font-weight:700}
+.p .btn{margin-top:auto}
+.ex{font-size:14px;color:var(--mut);margin-top:18px;text-align:center}
+.ex a{color:var(--t);font-weight:600}
+
+/* pasos */
+.steps{display:grid;gap:22px;grid-template-columns:repeat(4,1fr);position:relative}
+.steps:before{content:"";position:absolute;top:22px;left:6%;right:6%;height:2px;background:repeating-linear-gradient(90deg,var(--mint) 0 8px,transparent 8px 16px)}
+.st{position:relative}
+.st .c{width:46px;height:46px;border-radius:50%;background:var(--t);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;margin-bottom:14px;box-shadow:0 0 0 6px var(--bg)}
+.white .st .c{box-shadow:0 0 0 6px #fff}
+.st h3{margin:0 0 6px;font-size:18px}
+.st p{margin:0;color:var(--mut);font-size:15px;line-height:1.55}
+
+.guar{background:var(--tint);border-radius:26px;padding:44px;display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:center}
+.guar .shield{width:86px;height:86px;border-radius:24px;background:var(--t);color:#fff;display:flex;align-items:center;justify-content:center;font-size:40px}
+.guar h2{margin:0 0 8px;font-size:32px}
+.guar p{margin:0;font-size:18px;line-height:1.6}
+
+details{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px 24px;margin-bottom:12px;transition:box-shadow .2s}
+details[open]{box-shadow:0 12px 30px rgba(27,36,48,.06)}
+summary{font-weight:600;font-size:17px;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";color:var(--t);font-size:24px;line-height:1;transition:transform .2s}
+details[open] summary:after{transform:rotate(45deg)}
+details p{color:var(--mut);line-height:1.65;margin:12px 0 0}
+
+.contact{background:var(--ink);color:#fff;border-radius:30px;padding:56px;display:flex;flex-wrap:wrap;gap:30px;align-items:center;justify-content:space-between;position:relative;overflow:hidden}
+.contact:after{content:"DT";position:absolute;right:-20px;bottom:-60px;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:260px;color:rgba(143,211,201,.06);line-height:1}
+.contact h2{margin:0 0 10px;font-size:40px}
+.contact p{margin:0;color:#C9D1DB;font-size:18px;line-height:1.6;max-width:520px}
+.contact .btns{display:flex;flex-wrap:wrap;gap:12px;position:relative;z-index:1}
+
+footer{padding:40px 0 34px;color:var(--mut);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
+
+.wa-float{position:fixed;right:18px;bottom:18px;z-index:50;width:62px;height:62px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 28px rgba(0,0,0,.22);animation:ring 3s infinite}
+.wa-float svg{width:32px;height:32px;fill:#fff}
+@keyframes ring{0%,100%{box-shadow:0 10px 28px rgba(0,0,0,.22),0 0 0 0 rgba(37,211,102,.5)}50%{box-shadow:0 10px 28px rgba(0,0,0,.22),0 0 0 14px rgba(37,211,102,0)}}
+
+.rv{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}
+.rv.in{opacity:1;transform:none}
+.d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}.tag-float,.wa-float{animation:none}}
+
+@media(max-width:960px){
+.links{display:none}
+.hero .wrap{grid-template-columns:1fr}
+h1{font-size:40px}.h2{font-size:32px}
+.stack{height:380px;margin-top:10px}
+.inc .wrap{grid-template-columns:1fr 1fr}
+.works,.plans{grid-template-columns:1fr}
+.reasons,.steps{grid-template-columns:1fr 1fr}
+.steps:before{display:none}
+section{padding:66px 0}
+.contact{padding:36px 26px}.contact h2{font-size:30px}
+.guar{grid-template-columns:1fr;padding:30px}
+}
+@media(max-width:560px){.reasons,.steps,.inc .wrap{grid-template-columns:1fr}.stack{height:300px}.tf2{display:none}.nav .btn{padding:11px 16px;font-size:14px}}
 </style>
 </head>
 <body>
 
-<div class="wrap">
-<header>
-<div class="brand">Denis Tumbay</div>
-<nav><a href="#planes">Planes</a><a href="#trabajos">Trabajos</a><a href="#garantia">Garantía</a><a href="#contacto">Contacto</a></nav>
+<header id="hd">
+<div class="wrap nav">
+<a class="brand" href="#"><span class="dt">DT</span>Denis Tumbay</a>
+<nav class="links"><a href="#trabajos">Trabajos</a><a href="#planes">Planes</a><a href="#como">Cómo trabajo</a><a href="#preguntas">Preguntas</a></nav>
+<a class="btn btn-t" href="#contacto">Pide tu demo gratis</a>
+</div>
 </header>
 
 <div class="hero">
-<div class="hero-text">
-<p class="eyebrow">Páginas web para negocios de Huánuco</p>
-<h1>Que tus clientes te encuentren en internet y te escriban por WhatsApp.</h1>
-<p class="lead">Soy huanuqueño y estudio Economía en la PUCP. Ayudo a negocios de Huánuco a conseguir más clientes por internet, con páginas web modernas a precio local.</p>
-<div class="btns">
-<a class="btn btn-main" href="#contacto">Pide tu demo gratis</a>
-<a class="btn btn-line" href="#planes">Ver planes</a>
+<div class="wrap">
+<div>
+<span class="eyebrow rv"><i></i>Páginas web para negocios de Huánuco</span>
+<h1 class="rv d1">Que tus clientes te encuentren en internet y te <em>escriban por WhatsApp</em>.</h1>
+<p class="lead rv d2">Soy huanuqueño y estudio Economía en la PUCP. Hago páginas web modernas para negocios de Huánuco, a precio local y conectadas directo a tu WhatsApp.</p>
+<div class="cta rv d3">
+<a class="btn btn-t" href="#contacto">Pide tu demo gratis</a>
+<a class="btn btn-line" href="#trabajos">Ver ejemplos</a>
 </div>
+<div class="mini-proof rv d3"><span>Demo gratis</span><span>Lista en días</span><span>Pagas 50% al inicio</span></div>
 </div>
-<div class="logo-box" aria-label="Logo de Denis Tumbay">
-<div class="logo-circle">DT</div>
-<div><div class="logo-name">Denis Tumbay</div><div class="logo-sub">Páginas web · Huánuco</div></div>
+<div class="stack rv d2">
+<div class="bw s1"><div class="bar"><i></i><i></i><i></i><span>titangym-demo.vercel.app</span></div><img src="img/gym.jpg" alt="Demo de gimnasio"></div>
+<div class="bw s2"><div class="bar"><i></i><i></i><i></i><span>albadental-huanuco.vercel.app</span></div><img src="img/dental.jpg" alt="Demo de consultorio dental"></div>
+<div class="bw s3"><div class="bar"><i></i><i></i><i></i><span>huellitas-demo.vercel.app</span></div><img src="img/vet.jpg" alt="Demo de veterinaria"></div>
+<div class="tag-float tf1"><div class="ic">📲</div><div><b>Citas por WhatsApp</b>Directo a tu celular</div></div>
+<div class="tag-float tf2"><div class="ic">📍</div><div><b>En Google Maps</b>Te encuentran fácil</div></div>
 </div>
 </div>
 </div>
 
+<div class="inc">
+<div class="wrap">
+<div class="rv"><span class="ic">📱</span>Se ve perfecto en celular</div>
+<div class="rv d1"><span class="ic">💬</span>Formulario que llega a tu WhatsApp</div>
+<div class="rv d2"><span class="ic">📍</span>Ficha de Google Maps arreglada</div>
+<div class="rv d3"><span class="ic">⚡</span>Rápida y segura</div>
+<div class="rv d3"><span class="ic">🛠️</span>Cambios cada mes</div>
+</div>
+</div>
+
+<section id="trabajos">
+<div class="wrap">
+<span class="kicker rv">Trabajos</span>
+<h2 class="h2 rv d1">Así se vería la página de tu negocio</h2>
+<p class="sub rv d2">Ábrelas desde tu celular y prueba el formulario: el mensaje te llega listo por WhatsApp.</p>
+<div class="works">
+<a class="w rv" href="https://huellitas-demo.vercel.app" target="_blank" rel="noopener"><div class="bw"><div class="bar"><i></i><i></i><i></i><span>huellitas-demo.vercel.app</span></div><div class="shot"><img loading="lazy" src="img/vet.jpg" alt="Demo veterinaria"></div></div><div class="meta"><div><h3>Veterinaria Huellitas</h3><p>Servicios con precios, urgencias 24 h y citas por WhatsApp.</p></div><span class="go">Ver demo →</span></div></a>
+<a class="w rv d1" href="https://titangym-demo.vercel.app" target="_blank" rel="noopener"><div class="bw"><div class="bar"><i></i><i></i><i></i><span>titangym-demo.vercel.app</span></div><div class="shot"><img loading="lazy" src="img/gym.jpg" alt="Demo gimnasio"></div></div><div class="meta"><div><h3>Titán Gym</h3><p>Planes, horario de clases, promo con cuenta regresiva y clase gratis.</p></div><span class="go">Ver demo →</span></div></a>
+<a class="w rv" href="https://albadental-huanuco.vercel.app" target="_blank" rel="noopener"><div class="bw"><div class="bar"><i></i><i></i><i></i><span>albadental-huanuco.vercel.app</span></div><div class="shot"><img loading="lazy" src="img/dental.jpg" alt="Demo consultorio dental"></div></div><div class="meta"><div><h3>Alba Dental</h3><p>Tratamientos con filtros, calculadora de cuotas y agenda de citas.</p></div><span class="go">Ver demo →</span></div></a>
+<a class="w dark rv d1" href="https://cerojale.vercel.app" target="_blank" rel="noopener"><div class="bw"><div class="bar"><i></i><i></i><i></i><span>cerojale.vercel.app</span></div><div class="shot"><img loading="lazy" src="img/cerojale.jpg" alt="CeroJale"></div></div><div class="meta"><div><h3>CeroJale <span class="pill">Proyecto propio</span></h3><p>Plataforma con usuarios, pagos con Yape y base de datos, en línea.</p></div><span class="go">Ver →</span></div></a>
+</div>
+</div>
+</section>
+
 <section class="white">
 <div class="wrap">
-<h2>¿Por qué trabajar conmigo?</h2>
-<div class="grid g240">
-<div class="card"><div class="num">01</div><h3>Entiendo tu negocio</h3><p class="muted">Estudio Economía en la PUCP. Antes de diseñar, analizo qué necesita tu negocio para vender más.</p></div>
-<div class="card"><div class="num">02</div><h3>Soy de Huánuco</h3><p class="muted">Conozco la ciudad y a sus clientes. Te atiendo por WhatsApp todo el año y en persona cuando estoy en Huánuco.</p></div>
-<div class="card"><div class="num">03</div><h3>Rápido y a precio local</h3><p class="muted">Trabajo con herramientas modernas, con apoyo de inteligencia artificial, para entregar en días y cobrar menos.</p></div>
-<div class="card"><div class="num">04</div><h3>Te encuentran en Google</h3><p class="muted">Arreglo tu ficha de Google Maps y conecto tu página con tu WhatsApp.</p></div>
+<span class="kicker rv">Por qué trabajar conmigo</span>
+<h2 class="h2 rv d1">Una página que te trae clientes</h2>
+<p class="sub rv d2">No solo se ve bonita: está pensada para que más personas te encuentren y te escriban.</p>
+<div class="reasons">
+<div class="r rv"><div class="n">01</div><h3>Entiendo tu negocio</h3><p>Estudio Economía en la PUCP. Antes de diseñar, analizo qué necesita tu negocio para vender más.</p></div>
+<div class="r rv d1"><div class="n">02</div><h3>Soy de Huánuco</h3><p>Conozco la ciudad y a sus clientes. Te atiendo por WhatsApp todo el año y en persona cuando estoy en Huánuco.</p></div>
+<div class="r rv d2"><div class="n">03</div><h3>Rápido y a precio local</h3><p>Trabajo con herramientas modernas, con apoyo de inteligencia artificial, para entregar en días y cobrar menos.</p></div>
+<div class="r rv d3"><div class="n">04</div><h3>Te encuentran en Google</h3><p>Arreglo tu ficha de Google Maps y conecto tu página con tu WhatsApp.</p></div>
 </div>
 </div>
 </section>
 
 <section id="planes">
 <div class="wrap">
-<h2 style="margin-bottom:12px">Planes</h2>
-<p class="muted" style="font-size:17px;margin-bottom:40px">Pagas una vez por la página y una cuota mensual pequeña por el mantenimiento.</p>
-<div class="grid g280">
-<div class="plan"><div class="tag">Para empezar</div><h3>Básico</h3><div><span class="price">S/ 250–400</span> <span class="muted">+ S/ 30 al mes</span></div><p class="muted">Para negocios que recién quieren aparecer bien en internet.</p><ul><li>Arreglo de tu ficha de Google Maps</li><li>Página sencilla de una sección</li><li>Botón de WhatsApp</li><li>Ubicación y horarios</li></ul></div>
-<div class="plan hi"><div class="tag">El más pedido</div><h3>Estándar</h3><div><span class="price">S/ 600–900</span> <span class="muted">+ S/ 50 al mes</span></div><p class="muted">Para negocios conocidos que quieren verse profesionales.</p><ul><li>Web de 3 a 5 secciones</li><li>Tus servicios o catálogo con precios</li><li>Ficha de Google Maps</li><li>Botón de WhatsApp</li></ul></div>
-<div class="plan"><div class="tag">Completo</div><h3>Profesional</h3><div><span class="price">S/ 1,000–1,500</span> <span class="muted">+ S/ 80 al mes</span></div><p class="muted">Para negocios que reciben citas o reservas.</p><ul><li>Web profesional completa</li><li>Citas o reservas en línea</li><li>Galería de fotos</li><li>Mantenimiento y cambios cada mes</li></ul></div>
+<span class="kicker rv">Planes</span>
+<h2 class="h2 rv d1">Precios claros, sin sorpresas</h2>
+<p class="sub rv d2">Pagas una vez por la página y una cuota mensual pequeña por el mantenimiento.</p>
+<div class="plans">
+<div class="p rv"><div class="tg">Para empezar</div><h3>Básico</h3><div class="pr"><b>S/ 250–400</b> <span>+ S/ 30 al mes</span></div><p class="for">Para negocios que recién quieren aparecer bien en internet.</p><ul><li>Arreglo de tu ficha de Google Maps</li><li>Página sencilla de una sección</li><li>Botón de WhatsApp</li><li>Ubicación y horarios</li></ul><a class="btn btn-line" href="#contacto">Lo quiero</a></div>
+<div class="p hot rv d1"><div class="tg">Recomendado</div><h3>Estándar</h3><div class="pr"><b>S/ 600–900</b> <span>+ S/ 50 al mes</span></div><p class="for">Para negocios conocidos que quieren verse profesionales.</p><ul><li>Web de 3 a 5 secciones con fotos</li><li>Tus servicios o catálogo con precios</li><li>Formulario que llega a tu WhatsApp</li><li>Ficha de Google Maps</li></ul><a class="btn btn-t" href="#contacto">Lo quiero</a></div>
+<div class="p rv d2"><div class="tg">Completo</div><h3>Profesional</h3><div class="pr"><b>S/ 1,000–1,500</b> <span>+ S/ 80 al mes</span></div><p class="for">Para negocios que reciben citas o reservas.</p><ul><li>Web profesional completa</li><li>Citas o reservas en línea</li><li>Galería de fotos y opiniones</li><li>Mantenimiento y cambios cada mes</li></ul><a class="btn btn-line" href="#contacto">Lo quiero</a></div>
 </div>
+<p class="ex rv">Las 3 demos de arriba son ejemplos del plan <b>Estándar</b> y <b>Profesional</b>. <a href="#trabajos">Míralas aquí</a>.</p>
 </div>
 </section>
 
-<section id="trabajos" class="white">
+<section id="como" class="white">
 <div class="wrap">
-<h2>Trabajos</h2>
-<div class="grid g240">
-<div class="work dark"><div class="tag" style="color:#8FD3C9">Proyecto propio · En línea</div><h3>CeroJale</h3><p class="muted" style="color:#D5DAE1">Plataforma para estudiantes de la PUCP: exámenes pasados ordenados por curso y profesor.</p><a href="https://cerojale.vercel.app" style="color:#8FD3C9;font-weight:600">Ver CeroJale</a></div>
-<div class="work" style="background:#E5F1EF"><div class="tag">Demo · En línea</div><h3>Veterinaria Huellitas</h3><p class="muted">Servicios con precios, urgencias 24 h y reserva de citas que llega directo a WhatsApp.</p><a href="https://huellitas-demo.vercel.app" style="font-weight:600">Ver demo</a></div>
-<div class="work" style="background:#E5F1EF"><div class="tag">Demo · En línea</div><h3>Alba Dental</h3><p class="muted">Tratamientos con precios, ortodoncia en cuotas y agenda de citas por WhatsApp.</p><a href="https://albadental-huanuco.vercel.app" style="font-weight:600">Ver demo</a></div>
-<div class="work" style="background:#E5F1EF"><div class="tag">Demo · En línea</div><h3>Titán Gym</h3><p class="muted">Planes y precios, horario de clases y reserva de clase gratis por WhatsApp.</p><a href="https://titangym-demo.vercel.app" style="font-weight:600">Ver demo</a></div>
+<span class="kicker rv">Cómo trabajo</span>
+<h2 class="h2 rv d1">De la idea a tu página en días</h2>
+<p class="sub rv d2">Tú solo me cuentas de tu negocio. Yo me encargo del resto.</p>
+<div class="steps">
+<div class="st rv"><div class="c">1</div><h3>Conversamos</h3><p>Me cuentas de tu negocio por WhatsApp o en persona.</p></div>
+<div class="st rv d1"><div class="c">2</div><h3>Te muestro una demo</h3><p>Preparo una muestra de tu página con tu nombre, gratis.</p></div>
+<div class="st rv d2"><div class="c">3</div><h3>La terminamos juntos</h3><p>Ajustamos textos, fotos y colores hasta que te guste.</p></div>
+<div class="st rv d3"><div class="c">4</div><h3>La publico</h3><p>Tu página queda en internet y yo me encargo del mantenimiento.</p></div>
 </div>
 </div>
 </section>
 
-<section>
+<section id="garantia" style="padding-bottom:0">
 <div class="wrap">
-<h2>Cómo trabajamos</h2>
-<div class="grid g220">
-<div><div class="step-n">1</div><h3 style="margin:0 0 6px;font-size:18px">Conversamos</h3><p class="muted">Me cuentas de tu negocio por WhatsApp o en persona.</p></div>
-<div><div class="step-n">2</div><h3 style="margin:0 0 6px;font-size:18px">Te muestro una demo</h3><p class="muted">Preparo una muestra de tu página, gratis.</p></div>
-<div><div class="step-n">3</div><h3 style="margin:0 0 6px;font-size:18px">La terminamos juntos</h3><p class="muted">Ajustamos textos, fotos y colores hasta que te guste.</p></div>
-<div><div class="step-n">4</div><h3 style="margin:0 0 6px;font-size:18px">La publico</h3><p class="muted">Tu página queda en internet y yo me encargo del mantenimiento.</p></div>
+<div class="guar rv">
+<div class="shield">🤝</div>
+<div><h2>Mi garantía</h2><p>Te muestro la demo de tu página <b>gratis</b>. Si te gusta, pagas 50% para empezar y 50% al entregar. El primer mes de mantenimiento va de regalo.</p></div>
 </div>
 </div>
 </section>
 
-<div class="wrap" id="garantia" style="padding-bottom:72px">
-<div class="guarantee">
-<h2>Mi garantía</h2>
-<p style="margin:0;font-size:18px;line-height:1.6;max-width:780px">Te muestro la demo de tu página gratis. Si te gusta, pagas 50% para empezar y 50% al entregar. El primer mes de mantenimiento va de regalo.</p>
+<section id="preguntas">
+<div class="wrap" style="max-width:860px">
+<span class="kicker rv">Preguntas</span>
+<h2 class="h2 rv d1" style="margin-bottom:30px">Preguntas frecuentes</h2>
+<div class="rv d2">
+<details><summary>¿Cuánto demora en estar lista?</summary><p>Normalmente entre 5 y 7 días desde que me envías tus datos y fotos. La demo gratis te la muestro en 1 o 2 días.</p></details>
+<details><summary>¿Qué necesito darte?</summary><p>El nombre de tu negocio, tu logo (si tienes), algunas fotos, tus servicios con precios, tu horario y tu número de WhatsApp. Si no tienes fotos buenas, te ayudo a resolverlo.</p></details>
+<details><summary>¿Necesito saber de computación?</summary><p>No. Yo me encargo de todo: diseño, publicación y mantenimiento. Si quieres cambiar algo, solo me escribes por WhatsApp.</p></details>
+<details><summary>¿Qué incluye la cuota mensual?</summary><p>Que tu página siga en internet, cambios de precios, fotos o promociones, y que todo funcione bien. El primer mes es gratis.</p></details>
+<details><summary>¿Puedo tener mi propio dominio, como minegocio.com?</summary><p>Sí. Te ayudo a comprarlo y lo conecto a tu página. El dominio cuesta aparte, más o menos S/ 50 al año.</p></details>
 </div>
 </div>
+</section>
 
-<section id="contacto" class="contact">
+<section id="contacto" style="padding-top:0">
 <div class="wrap">
-<div class="contact-row">
-<div style="flex:999 1 480px;min-width:0">
-<h2 style="margin:0 0 12px">¿Hablamos?</h2>
-<p style="margin:0;font-size:18px;line-height:1.6;color:#D5DAE1">Escríbeme por WhatsApp y te preparo una demo de tu página, sin compromiso.</p>
+<div class="contact rv">
+<div style="position:relative;z-index:1"><h2>¿Hablamos?</h2><p>Escríbeme por WhatsApp y te preparo una demo de tu página, gratis y sin compromiso.</p></div>
+<div class="btns">
+<a class="btn btn-wa" href="https://wa.me/51900202072?text=Hola%20Denis%2C%20quiero%20una%20demo%20de%20p%C3%A1gina%20web%20para%20mi%20negocio"><svg viewBox="0 0 32 32"><path d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.2.6 4.4 1.7 6.3L3 29l7.3-1.9c1.8 1 3.8 1.5 5.8 1.5 7 0 12.7-5.6 12.7-12.6S23 3 16 3z"/></svg>Escribir por WhatsApp</a>
 </div>
-<a class="btn-wa" href="https://wa.me/51900202072?text=Hola%20Denis%2C%20quiero%20una%20demo%20de%20p%C3%A1gina%20web%20para%20mi%20negocio">Escribir por WhatsApp</a>
 </div>
-<footer>Denis Tumbay · Huánuco, Perú · WhatsApp 900 202 072</footer>
 </div>
 </section>
 
+<footer>
+<div class="wrap"><span>© Denis Tumbay · Huánuco, Perú</span><span>WhatsApp 900 202 072</span></div>
+</footer>
+
+<a class="wa-float" aria-label="Escribir por WhatsApp" href="https://wa.me/51900202072?text=Hola%20Denis%2C%20quiero%20una%20demo%20de%20p%C3%A1gina%20web%20para%20mi%20negocio">
+<svg viewBox="0 0 32 32"><path d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.2.6 4.4 1.7 6.3L3 29l7.3-1.9c1.8 1 3.8 1.5 5.8 1.5 7 0 12.7-5.6 12.7-12.6S23 3 16 3zm0 23.1c-1.9 0-3.7-.5-5.3-1.4l-.4-.2-4.3 1.1 1.2-4.2-.3-.4c-1-1.7-1.5-3.6-1.5-5.5C5.4 9.8 10.2 5.1 16 5.1s10.6 4.7 10.6 10.5S21.8 26.1 16 26.1zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1c-.3-.2-1.3-.5-2.5-1.6-.9-.8-1.6-1.8-1.7-2.1s0-.5.1-.6l.5-.6c.2-.2.2-.4.3-.6s0-.4 0-.6-.7-1.7-1-2.3c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4s-1.2 1.1-1.2 2.7 1.2 3.1 1.3 3.3c.2.2 2.3 3.5 5.6 4.9.8.3 1.4.5 1.9.7.8.2 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.7-.4z"/></svg>
+</a>
+
+<script>
+var hd=document.getElementById('hd');
+addEventListener('scroll',function(){hd.classList.toggle('scrolled',scrollY>10)},{passive:true});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+</script>
 </body>
 </html>
