@@ -283,6 +283,12 @@ h1 em{font-style:normal;color:var(--g)}
 .cmp small{font-weight:400;color:var(--mut)}
 .nota{margin:16px 0 0;font-size:14px;color:var(--mut)}
 .cmp td:first-child,.cmp th:first-child{position:sticky;left:0;z-index:1;background:#fff}
+.star-q{margin-top:14px;padding:14px 16px;border-radius:14px;background:var(--gt);font-size:15px;line-height:1.55;color:var(--k)}
+.extras{margin-top:22px;background:#fff;border:1px solid var(--line);border-radius:22px;padding:22px 26px}
+.extras h3{margin:0 0 12px;font-size:20px}
+.extras ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:10px 22px}
+.extras li{font-size:15px;line-height:1.45}.extras li b{display:block}.extras li span{color:var(--mut);font-size:14px}
+.soon{font-style:normal;display:inline-block;margin-top:2px;padding:2px 10px;border-radius:999px;background:#EDEDE8;color:var(--k);font-size:12.5px;font-weight:600}
 .swipe{display:none;align-items:center;gap:8px;font-size:14px;color:var(--mut);margin:-6px 0 12px}.swipe .i{width:18px;height:18px;color:var(--gi)}
 
 /* pasos */
@@ -344,6 +350,7 @@ footer a:hover{color:var(--g)}
 .reasons,.steps{grid-template-columns:1fr 1fr}.steps:before{display:none}
 .me{grid-template-columns:1fr;gap:40px}.me-ph{max-width:420px;order:1}
 .plans{grid-template-columns:1fr;max-width:560px;margin:0 auto}
+.extras ul{grid-template-columns:1fr}
 .wk.feat{flex-direction:column}.wk.feat .wk-b{padding:24px 28px 28px}.wk.feat h3{font-size:28px}
 }
 @media(max-width:760px){
@@ -367,6 +374,8 @@ section{padding:72px 0}
 .chip1{left:-8px;top:auto;bottom:118px}.chip2{display:none}
 .chip{padding:8px 12px 8px 8px}.chip .ic{width:32px;height:32px}
 .inc ul{grid-template-columns:1fr;gap:14px}
+.cmp{padding:22px 14px}.cmp table{font-size:14px;min-width:470px}.cmp th,.cmp td{padding:12px 8px}.cmp td:first-child,.cmp th:first-child{width:150px;padding-left:4px}
+.extras{padding:20px}
 .stage{padding:20px 56px 24px 18px}.stage .phone{right:14px;bottom:12px;width:28%}
 .wk-b{padding:22px 22px 24px}.wk h3{font-size:24px}
 .t{padding:24px;border-radius:22px}
@@ -617,9 +626,9 @@ html{scroll-behavior:auto}
 <h2 class="h2 rv d1">Precios claros, <em>sin sorpresas</em></h2>
 <p class="sub rv d2">Pagas una vez por la página y una cuota mensual pequeña por el mantenimiento. <b style="color:var(--k)">Precios de lanzamiento</b> para los primeros negocios de Huánuco.</p>
 <div class="plans">
-<div class="p rv"><div class="tg">Para empezar</div><h3>Básico</h3><div class="pr"><b>S/ 199</b> <span>pago único · + S/ 25 al mes</span></div><p class="for">Para negocios que recién quieren aparecer bien en internet.</p><ul><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Arreglo de tu ficha de Google Maps</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Página sencilla de una sección</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Botón de WhatsApp</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Ubicación y horarios</li></ul><a class="btn btn-l" href="#contacto">Lo quiero<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
-<div class="p hot rv d1"><span class="flag">El más pedido</span><div class="tg">Recomendado</div><h3>Estándar</h3><div class="pr"><b>S/ 499</b> <span>pago único · + S/ 40 al mes</span></div><p class="for">Para negocios conocidos que quieren verse profesionales.</p><ul><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Web de 3 a 5 secciones con fotos</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Tus servicios o catálogo con precios</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Formulario que llega a tu WhatsApp</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Ficha de Google Maps</li></ul><a class="btn btn-g" href="#contacto">Lo quiero<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
-<div class="p rv d2"><div class="tg">Completo</div><h3>Profesional</h3><div class="pr"><b>S/ 899</b> <span>pago único · + S/ 60 al mes</span></div><p class="for">Para negocios que reciben citas o reservas.</p><ul><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Web profesional completa</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Citas o reservas en línea</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Galería de fotos y opiniones</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Mantenimiento y cambios cada mes</li></ul><a class="btn btn-l" href="#contacto">Lo quiero<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+<div class="p rv"><div class="tg">Para empezar</div><h3>Básico</h3><div class="pr"><b>S/ 199</b> <span>pago único · + S/ 25 al mes</span></div><p class="for">Para negocios que recién quieren aparecer en internet.</p><ul><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Página de una sección, con diseño profesional</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Arreglo de tu ficha de Google Maps</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Botón de WhatsApp, ubicación y horario</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>1 cambio al mes</li></ul><a class="btn btn-l" href="#contacto">Lo quiero<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+<div class="p hot rv d1"><span class="flag">El más pedido</span><div class="tg">Recomendado</div><h3>Estándar</h3><div class="pr"><b>S/ 499</b> <span>pago único · + S/ 40 al mes</span></div><p class="for">Para tiendas y negocios que venden.</p><ul><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Web de 3 a 5 secciones con tus fotos</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><span>Una <b>sección estrella</b> hecha para tu negocio (ejemplos: packs con descuento automático, ficha con tallas y stock, comparador de planes)</span></li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Catálogo con precios y pedidos que llegan listos a tu WhatsApp</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Mini análisis de tu competencia</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>2 cambios al mes (en tiendas: hasta 10 prendas nuevas por semana)</li></ul><a class="btn btn-g" href="#contacto">Lo quiero<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+<div class="p rv d2"><div class="tg">Completo</div><h3>Profesional</h3><div class="pr"><b>S/ 899</b> <span>pago único · + S/ 60 al mes</span></div><p class="for">Para negocios con citas o mucho movimiento.</p><ul><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Todo lo del Estándar, con 2 secciones estrella</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Reservas en línea: el cliente ve los horarios libres y agenda solo</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Catálogo que tú mismo actualizas desde tu celular</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Tarjeta de sellos digital incluida (tus clientes juntan sellos y vuelven)</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Reporte mensual de visitas</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>3 cambios al mes</li></ul><a class="btn btn-l" href="#contacto">Lo quiero<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
 </div>
 <div class="cmp rv">
 <h3>Compara los planes</h3>
@@ -632,16 +641,28 @@ html{scroll-behavior:auto}
 <tr><td>Secciones de la página</td><td>1</td><td class="hl">3 a 5</td><td>6 o más</td></tr>
 <tr><td>Servicios con precios</td><td><svg class="i n" role="img" aria-label="No incluido"><use href="#i-minus"/></svg></td><td class="hl"><svg class="i y" role="img" aria-label="Incluido"><use href="#i-check"/></svg></td><td><svg class="i y" role="img" aria-label="Incluido"><use href="#i-check"/></svg></td></tr>
 <tr><td>Fotos de tu negocio</td><td>Hasta 3</td><td class="hl">Galería</td><td>Galería grande</td></tr>
-<tr><td>Formulario que llega a tu WhatsApp</td><td><svg class="i n" role="img" aria-label="No incluido"><use href="#i-minus"/></svg></td><td class="hl"><svg class="i y" role="img" aria-label="Incluido"><use href="#i-check"/></svg></td><td><svg class="i y" role="img" aria-label="Incluido"><use href="#i-check"/></svg></td></tr>
-<tr><td>Sistema de citas: el cliente elige día y hora libres</td><td><svg class="i n" role="img" aria-label="No incluido"><use href="#i-minus"/></svg></td><td class="hl"><svg class="i n" role="img" aria-label="No incluido"><use href="#i-minus"/></svg></td><td><svg class="i y" role="img" aria-label="Incluido"><use href="#i-check"/></svg></td></tr>
-<tr><td>Panel privado para ver tus citas</td><td><svg class="i n" role="img" aria-label="No incluido"><use href="#i-minus"/></svg></td><td class="hl"><svg class="i n" role="img" aria-label="No incluido"><use href="#i-minus"/></svg></td><td><svg class="i y" role="img" aria-label="Incluido"><use href="#i-check"/></svg></td></tr>
-<tr><td>Opiniones reales de Google</td><td><svg class="i n" role="img" aria-label="No incluido"><use href="#i-minus"/></svg></td><td class="hl"><svg class="i n" role="img" aria-label="No incluido"><use href="#i-minus"/></svg></td><td><svg class="i y" role="img" aria-label="Incluido"><use href="#i-check"/></svg></td></tr>
+<tr><td>Sección estrella para tu negocio</td><td><svg class="i n" role="img" aria-label="No incluido"><use href="#i-minus"/></svg></td><td class="hl">1</td><td>2</td></tr>
+<tr><td>Pedidos que llegan listos a tu WhatsApp</td><td><svg class="i n" role="img" aria-label="No incluido"><use href="#i-minus"/></svg></td><td class="hl"><svg class="i y" role="img" aria-label="Incluido"><use href="#i-check"/></svg></td><td><svg class="i y" role="img" aria-label="Incluido"><use href="#i-check"/></svg></td></tr>
+<tr><td>Catálogo que actualizas tú mismo</td><td><svg class="i n" role="img" aria-label="No incluido"><use href="#i-minus"/></svg></td><td class="hl"><svg class="i n" role="img" aria-label="No incluido"><use href="#i-minus"/></svg></td><td><svg class="i y" role="img" aria-label="Incluido"><use href="#i-check"/></svg></td></tr>
+<tr><td>Reservas en línea (ve horarios libres y agenda)</td><td><svg class="i n" role="img" aria-label="No incluido"><use href="#i-minus"/></svg></td><td class="hl"><svg class="i n" role="img" aria-label="No incluido"><use href="#i-minus"/></svg></td><td><svg class="i y" role="img" aria-label="Incluido"><use href="#i-check"/></svg></td></tr>
+<tr><td>Tarjeta de sellos digital</td><td><svg class="i n" role="img" aria-label="No incluido"><use href="#i-minus"/></svg></td><td class="hl">Extra</td><td>Incluida</td></tr>
+<tr><td>Análisis de tu competencia</td><td><svg class="i n" role="img" aria-label="No incluido"><use href="#i-minus"/></svg></td><td class="hl">Mini</td><td><svg class="i y" role="img" aria-label="Incluido"><use href="#i-check"/></svg></td></tr>
+<tr><td>Reporte mensual de visitas</td><td><svg class="i n" role="img" aria-label="No incluido"><use href="#i-minus"/></svg></td><td class="hl"><svg class="i n" role="img" aria-label="No incluido"><use href="#i-minus"/></svg></td><td><svg class="i y" role="img" aria-label="Incluido"><use href="#i-check"/></svg></td></tr>
 <tr><td>Rondas de cambios antes de publicar</td><td>1</td><td class="hl">2</td><td>3</td></tr>
 <tr><td>Cambios al mes incluidos en la cuota</td><td>1</td><td class="hl">2</td><td>3</td></tr>
 <tr><td>Tiempo de entrega</td><td>2 a 3 días</td><td class="hl">5 a 7 días</td><td>10 a 15 días</td></tr>
 <tr class="pr"><td>Precio</td><td>S/ 199<br><small>+ S/ 25 al mes</small></td><td class="hl">S/ 499<br><small>+ S/ 40 al mes</small></td><td>S/ 899<br><small>+ S/ 60 al mes</small></td></tr>
 </table></div>
-<p class="nota">No incluido: dominio propio (como minegocio.com, aprox. S/ 50 al año, lo paga el negocio) y manejo de redes sociales.</p>
+<p class="nota">No incluido: manejo de redes sociales.</p>
+<div class="star-q"><b>¿Qué es la sección estrella?</b> Una parte de tu página hecha a la medida de tu negocio, que resuelve lo que más te preguntan tus clientes. Por ejemplo, en una tienda con promos, la bolsa calcula el descuento sola.</div>
+</div>
+<div class="extras rv">
+<h3>Extras</h3>
+<ul>
+<li><b>Tarjeta de sellos digital</b><span>S/ 35 al mes · para Básico y Estándar</span></li>
+<li><b>Asistente de WhatsApp con IA</b><span><em class="soon">Próximamente</em></span></li>
+<li><b>Dominio propio (minegocio.com)</b><span>Lo paga el negocio · aprox. S/ 50 al año</span></li>
+</ul>
 </div>
 <p class="ex rv">Las demos de arriba son ejemplos del plan <b>Estándar</b>. <a href="#trabajos">Míralas aquí</a>.</p>
 </div>
@@ -670,10 +691,10 @@ html{scroll-behavior:auto}
 <span class="kicker rv">Preguntas</span>
 <h2 class="h2 rv d1" style="margin-bottom:34px">Preguntas frecuentes</h2>
 <div class="rv d2">
-<details><summary>¿Cuánto demora en estar lista?<span class="pm" aria-hidden="true"></span></summary><p>Normalmente entre 5 y 7 días desde que me envías tus datos y fotos. La demo gratis te la muestro en 1 o 2 días.</p></details>
+<details><summary>¿Cuánto demora en estar lista?<span class="pm" aria-hidden="true"></span></summary><p>Depende del plan, desde que me envías tus datos y fotos: Básico, 2 a 3 días; Estándar, 5 a 7 días; Profesional, 10 a 15 días. La demo gratis te la muestro en 1 o 2 días.</p></details>
 <details><summary>¿Qué necesito darte?<span class="pm" aria-hidden="true"></span></summary><p>El nombre de tu negocio, tu logo (si tienes), algunas fotos, tus servicios con precios, tu horario y tu número de WhatsApp. Si no tienes fotos buenas, te ayudo a resolverlo.</p></details>
 <details><summary>¿Necesito saber de computación?<span class="pm" aria-hidden="true"></span></summary><p>No. Yo me encargo de todo: diseño, publicación y mantenimiento. Si quieres cambiar algo, solo me escribes por WhatsApp.</p></details>
-<details><summary>¿Qué incluye la cuota mensual?<span class="pm" aria-hidden="true"></span></summary><p>Que tu página siga en internet, cambios de precios, fotos o promociones, y que todo funcione bien. El primer mes es gratis.</p></details>
+<details><summary>¿Qué incluye la cuota mensual?<span class="pm" aria-hidden="true"></span></summary><p>Que tu página siga en internet, que todo funcione bien y tus cambios del mes (precios, fotos o promociones): 1 en Básico, 2 en Estándar y 3 en Profesional. El primer mes es gratis.</p></details>
 <details><summary>¿Puedo tener mi propio dominio, como minegocio.com?<span class="pm" aria-hidden="true"></span></summary><p>Sí. Te ayudo a comprarlo y lo conecto a tu página. El dominio cuesta aparte, más o menos S/ 50 al año.</p></details>
 </div>
 </div>
