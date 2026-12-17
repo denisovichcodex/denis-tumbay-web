@@ -24,16 +24,18 @@
 <meta name="twitter:title" content="nuByte — Agencia digital en Huánuco">
 <meta name="twitter:description" content="Que tus clientes te encuentren en internet y te escriban por WhatsApp. Páginas web para negocios, con demo gratis.">
 <meta name="twitter:image" content="https://denis-tumbay-web.vercel.app/img/og-nubyte.jpg">
-<link rel="preload" as="image" href="img/h-nativa-d.webp" type="image/webp" fetchpriority="high">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/h-nativa-d.webp" imagesrcset="img/h-nativa-d-s.webp 560w, img/h-nativa-d.webp 1120w" imagesizes="(max-width:1060px) 92vw, 560px" type="image/webp" fetchpriority="high">
+<link rel="preload" href="fonts/archivo-black-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <style>
+@font-face{font-family:"Archivo Black";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/archivo-black-latin.woff2) format("woff2")}
+@font-face{font-family:Inter;font-style:normal;font-weight:400 600;font-display:swap;src:url(fonts/inter-latin.woff2) format("woff2")}
+@font-face{font-family:"Inter Fallback";src:local("Arial"),local("Roboto");size-adjust:107%;ascent-override:90%;descent-override:22.5%;line-gap-override:0%}
 :root{--k:#111111;--k2:#1B1B1B;--k3:#262626;--g:#1DB954;--g2:#19A84B;--gi:#0E7A36;--gt:#E8F8EE;--w:#FFFFFF;--bg:#F5F5F2;--line:#E6E6E1;--mut:#5C5C5C;--ease:cubic-bezier(.2,.7,.2,1)}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
 html,body{overflow-x:hidden}
-body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;font-weight:400;color:var(--k);background:var(--w);line-height:1.5}
+body{margin:0;font-family:Inter,"Inter Fallback",system-ui,-apple-system,"Segoe UI",sans-serif;font-weight:400;color:var(--k);background:var(--w);line-height:1.5}
 body.lock{overflow:hidden}
 b,strong{font-weight:600}
 a{color:inherit}
@@ -454,11 +456,11 @@ html{scroll-behavior:auto}
 <div class="show" id="show">
 <div class="bwin"><div class="bar"><i></i><i></i><i></i><span id="showUrl">nativa-demo.vercel.app</span></div>
 <div class="scr" id="showD">
-<img class="on" src="img/h-nativa-d.webp" width="1120" height="700" fetchpriority="high" alt="Página demo de Nativa, tienda de ropa, vista en computadora">
-<img data-src="img/h-titan-d.webp" width="1120" height="700" alt="Página demo de Titán Gym, vista en computadora">
-<img data-src="img/h-alba-d.webp" width="1120" height="700" alt="Página demo de Alba Dental, vista en computadora">
-<img data-src="img/h-filo-d.webp" width="1120" height="700" alt="Página demo de Filo Barber Studio, vista en computadora">
-<img data-src="img/h-huellitas-d.webp" width="1120" height="700" alt="Página demo de Veterinaria Huellitas, vista en computadora">
+<img class="on" src="img/h-nativa-d.webp" srcset="img/h-nativa-d-s.webp 560w, img/h-nativa-d.webp 1120w" sizes="(max-width:1060px) 92vw, 560px" width="1120" height="700" fetchpriority="high" alt="Página demo de Nativa, tienda de ropa, vista en computadora">
+<img data-src="img/h-titan-d.webp" data-srcset="img/h-titan-d-s.webp 560w, img/h-titan-d.webp 1120w" sizes="(max-width:1060px) 92vw, 560px" width="1120" height="700" alt="Página demo de Titán Gym, vista en computadora">
+<img data-src="img/h-alba-d.webp" data-srcset="img/h-alba-d-s.webp 560w, img/h-alba-d.webp 1120w" sizes="(max-width:1060px) 92vw, 560px" width="1120" height="700" alt="Página demo de Alba Dental, vista en computadora">
+<img data-src="img/h-filo-d.webp" data-srcset="img/h-filo-d-s.webp 560w, img/h-filo-d.webp 1120w" sizes="(max-width:1060px) 92vw, 560px" width="1120" height="700" alt="Página demo de Filo Barber Studio, vista en computadora">
+<img data-src="img/h-huellitas-d.webp" data-srcset="img/h-huellitas-d-s.webp 560w, img/h-huellitas-d.webp 1120w" sizes="(max-width:1060px) 92vw, 560px" width="1120" height="700" alt="Página demo de Veterinaria Huellitas, vista en computadora">
 </div></div>
 <div class="phone"><div class="scr" id="showM">
 <img class="on" src="img/h-nativa-m.webp" width="320" height="624" alt="La misma demo de Nativa vista en celular">
@@ -497,23 +499,23 @@ html{scroll-behavior:auto}
 <p class="sub rv d2">Ábrelas desde tu celular y prueba el formulario: el mensaje te llega listo por WhatsApp. Cada una tiene una sección estrella pensada para su rubro.</p>
 <div class="works">
 <article class="wk feat rv">
-<div class="stage" style="--st:#E9DFD2"><div class="bwin"><div class="bar"><i></i><i></i><i></i><span>nativa-demo.vercel.app</span></div><div class="scr"><img loading="lazy" src="img/w-nativa-d.webp" width="960" height="600" alt="Ficha de producto de Nativa: fotos de la prenda, colores, tallas con stock y botón para pedir por WhatsApp"></div></div><div class="phone"><div class="scr"><img loading="lazy" src="img/w-nativa-m.webp" width="320" height="624" alt="La ficha de producto de Nativa en celular"></div></div></div>
+<div class="stage" style="--st:#E9DFD2"><div class="bwin"><div class="bar"><i></i><i></i><i></i><span>nativa-demo.vercel.app</span></div><div class="scr"><img loading="lazy" src="img/w-nativa-d.webp" srcset="img/w-nativa-d-s.webp 480w, img/w-nativa-d.webp 960w" sizes="(max-width:760px) 82vw, 600px" width="960" height="600" alt="Ficha de producto de Nativa: fotos de la prenda, colores, tallas con stock y botón para pedir por WhatsApp"></div></div><div class="phone"><div class="scr"><img loading="lazy" src="img/w-nativa-m.webp" width="320" height="624" alt="La ficha de producto de Nativa en celular"></div></div></div>
 <div class="wk-b"><span class="star"><svg class="i" aria-hidden="true"><use href="#i-tag"/></svg>Sección estrella: ficha de producto</span><h3>Nativa · Tienda de ropa</h3><p>Cada prenda con fotos, colores, tallas y stock por talla. El cliente arma su bolsa y te manda el pedido completo por WhatsApp.</p><a class="go" href="https://nativa-demo.vercel.app" target="_blank" rel="noopener">Ver demo en vivo<svg class="i" aria-hidden="true"><use href="#i-out"/></svg><span class="sr"> (se abre en otra pestaña)</span></a></div>
 </article>
 <article class="wk rv">
-<div class="stage" style="--st:#1C1E24"><div class="bwin"><div class="bar"><i></i><i></i><i></i><span>titangym-demo.vercel.app</span></div><div class="scr"><img loading="lazy" src="img/w-titan-d.webp" width="960" height="600" alt="Comparador de planes de Titán Gym: dos planes lado a lado con lo que incluye cada uno"></div></div><div class="phone"><div class="scr"><img loading="lazy" src="img/w-titan-m.webp" width="320" height="624" alt="El comparador de planes de Titán Gym en celular"></div></div></div>
+<div class="stage" style="--st:#1C1E24"><div class="bwin"><div class="bar"><i></i><i></i><i></i><span>titangym-demo.vercel.app</span></div><div class="scr"><img loading="lazy" src="img/w-titan-d.webp" srcset="img/w-titan-d-s.webp 480w, img/w-titan-d.webp 960w" sizes="(max-width:760px) 82vw, 600px" width="960" height="600" alt="Comparador de planes de Titán Gym: dos planes lado a lado con lo que incluye cada uno"></div></div><div class="phone"><div class="scr"><img loading="lazy" src="img/w-titan-m.webp" width="320" height="624" alt="El comparador de planes de Titán Gym en celular"></div></div></div>
 <div class="wk-b"><span class="star"><svg class="i" aria-hidden="true"><use href="#i-columns"/></svg>Sección estrella: comparador de planes</span><h3>Titán Gym</h3><p>El cliente elige dos planes y ve al toque en qué se diferencian. Además: horario de clases y clase gratis por WhatsApp.</p><a class="go" href="https://titangym-demo.vercel.app" target="_blank" rel="noopener">Ver demo en vivo<svg class="i" aria-hidden="true"><use href="#i-out"/></svg><span class="sr"> (se abre en otra pestaña)</span></a></div>
 </article>
 <article class="wk rv d1">
-<div class="stage" style="--st:#DCEEF5"><div class="bwin"><div class="bar"><i></i><i></i><i></i><span>albadental-huanuco.vercel.app</span></div><div class="scr"><img loading="lazy" src="img/w-alba-d.webp" width="960" height="600" alt="Antes y después de Alba Dental: una foto con una línea que se desliza para comparar"></div></div><div class="phone"><div class="scr"><img loading="lazy" src="img/w-alba-m.webp" width="320" height="624" alt="El antes y después de Alba Dental en celular"></div></div></div>
+<div class="stage" style="--st:#DCEEF5"><div class="bwin"><div class="bar"><i></i><i></i><i></i><span>albadental-huanuco.vercel.app</span></div><div class="scr"><img loading="lazy" src="img/w-alba-d.webp" srcset="img/w-alba-d-s.webp 480w, img/w-alba-d.webp 960w" sizes="(max-width:760px) 82vw, 600px" width="960" height="600" alt="Antes y después de Alba Dental: una foto con una línea que se desliza para comparar"></div></div><div class="phone"><div class="scr"><img loading="lazy" src="img/w-alba-m.webp" width="320" height="624" alt="El antes y después de Alba Dental en celular"></div></div></div>
 <div class="wk-b"><span class="star"><svg class="i" aria-hidden="true"><use href="#i-sliders"/></svg>Sección estrella: antes y después</span><h3>Alba Dental</h3><p>Desliza la línea sobre la foto y mira el cambio de cada tratamiento. Además: calculadora de cuotas y agenda de citas.</p><a class="go" href="https://albadental-huanuco.vercel.app" target="_blank" rel="noopener">Ver demo en vivo<svg class="i" aria-hidden="true"><use href="#i-out"/></svg><span class="sr"> (se abre en otra pestaña)</span></a></div>
 </article>
 <article class="wk rv">
-<div class="stage" style="--st:#12261C"><div class="bwin"><div class="bar"><i></i><i></i><i></i><span>filobarber-demo.vercel.app</span></div><div class="scr"><img loading="lazy" src="img/w-filo-d.webp" width="960" height="600" alt="Catálogo de cortes de Filo Barber Studio con filtros por estilo y botón Lo quiero"></div></div><div class="phone"><div class="scr"><img loading="lazy" src="img/w-filo-m.webp" width="320" height="624" alt="El catálogo de cortes de Filo Barber en celular"></div></div></div>
+<div class="stage" style="--st:#12261C"><div class="bwin"><div class="bar"><i></i><i></i><i></i><span>filobarber-demo.vercel.app</span></div><div class="scr"><img loading="lazy" src="img/w-filo-d.webp" srcset="img/w-filo-d-s.webp 480w, img/w-filo-d.webp 960w" sizes="(max-width:760px) 82vw, 600px" width="960" height="600" alt="Catálogo de cortes de Filo Barber Studio con filtros por estilo y botón Lo quiero"></div></div><div class="phone"><div class="scr"><img loading="lazy" src="img/w-filo-m.webp" width="320" height="624" alt="El catálogo de cortes de Filo Barber en celular"></div></div></div>
 <div class="wk-b"><span class="star"><svg class="i" aria-hidden="true"><use href="#i-scissors"/></svg>Sección estrella: catálogo de cortes</span><h3>Filo Barber Studio</h3><p>Filtros por estilo y botón «Lo quiero»: el corte elegido pasa directo a la reserva, con barbero y hora libre.</p><a class="go" href="https://filobarber-demo.vercel.app" target="_blank" rel="noopener">Ver demo en vivo<svg class="i" aria-hidden="true"><use href="#i-out"/></svg><span class="sr"> (se abre en otra pestaña)</span></a></div>
 </article>
 <article class="wk rv d1">
-<div class="stage" style="--st:#F8E4D2"><div class="bwin"><div class="bar"><i></i><i></i><i></i><span>huellitas-demo.vercel.app</span></div><div class="scr"><img loading="lazy" src="img/w-huellitas-d.webp" width="960" height="600" alt="Citas de Veterinaria Huellitas: formulario para reservar y botón de emergencia 24 horas"></div></div><div class="phone"><div class="scr"><img loading="lazy" src="img/w-huellitas-m.webp" width="320" height="624" alt="El formulario de citas de Huellitas en celular, con el botón de emergencia"></div></div></div>
+<div class="stage" style="--st:#F8E4D2"><div class="bwin"><div class="bar"><i></i><i></i><i></i><span>huellitas-demo.vercel.app</span></div><div class="scr"><img loading="lazy" src="img/w-huellitas-d.webp" srcset="img/w-huellitas-d-s.webp 480w, img/w-huellitas-d.webp 960w" sizes="(max-width:760px) 82vw, 600px" width="960" height="600" alt="Citas de Veterinaria Huellitas: formulario para reservar y botón de emergencia 24 horas"></div></div><div class="phone"><div class="scr"><img loading="lazy" src="img/w-huellitas-m.webp" width="320" height="624" alt="El formulario de citas de Huellitas en celular, con el botón de emergencia"></div></div></div>
 <div class="wk-b"><span class="star"><svg class="i" aria-hidden="true"><use href="#i-calendar"/></svg>Sección estrella: citas y urgencias</span><h3>Veterinaria Huellitas</h3><p>Reserva de cita en un minuto por WhatsApp y botón de emergencia 24 h siempre a mano. Además: servicios con precios.</p><a class="go" href="https://huellitas-demo.vercel.app" target="_blank" rel="noopener">Ver demo en vivo<svg class="i" aria-hidden="true"><use href="#i-out"/></svg><span class="sr"> (se abre en otra pestaña)</span></a></div>
 </article>
 </div>
@@ -714,11 +716,12 @@ gio.observe(document.getElementById('gauges'));
 /* demos del inicio */
 (function(){var urls=['nativa-demo.vercel.app','titangym-demo.vercel.app','albadental-huanuco.vercel.app','filobarber-demo.vercel.app','huellitas-demo.vercel.app'];
 var D=document.querySelectorAll('#showD img'),M=document.querySelectorAll('#showM img'),B=document.querySelectorAll('#picker button'),u=document.getElementById('showUrl'),cur=0,t,show=document.getElementById('show');
-function ver(i){[D,M].forEach(function(L){L.forEach(function(im,k){im.classList.toggle('on',k===i)})});B.forEach(function(b,k){b.setAttribute('aria-pressed',k===i)});u.textContent=urls[i];cur=i}
+function carga(i){[D[i],M[i]].forEach(function(im){if(im&&im.dataset.src){if(im.dataset.srcset)im.srcset=im.dataset.srcset;im.src=im.dataset.src;im.removeAttribute('data-src');im.removeAttribute('data-srcset')}})}
+function ver(i){carga(i);carga((i+1)%urls.length);[D,M].forEach(function(L){L.forEach(function(im,k){im.classList.toggle('on',k===i)})});B.forEach(function(b,k){b.setAttribute('aria-pressed',k===i)});u.textContent=urls[i];cur=i}
 function auto(){clearInterval(t);if(!RM)t=setInterval(function(){ver((cur+1)%urls.length)},4500)}
 B.forEach(function(b){b.onclick=function(){ver(+b.dataset.i);auto()}});
 show.addEventListener('mouseenter',function(){clearInterval(t)});show.addEventListener('mouseleave',auto);
-addEventListener('load',function(){setTimeout(function(){document.querySelectorAll('#show img[data-src]').forEach(function(im){im.src=im.dataset.src;im.removeAttribute('data-src')});auto()},300)});
+addEventListener('load',function(){setTimeout(function(){carga(1);auto()},1500)});
 })();
 /* anclas: la sección aterriza con su título visible bajo el menú fijo, aunque carguen fotos en el camino */
 (function(){
