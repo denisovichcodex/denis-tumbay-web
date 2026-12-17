@@ -5,290 +5,581 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#111111">
 <title>nuByte — Agencia digital en Huánuco · Páginas web para negocios</title>
 <meta name="description" content="nuByte, agencia digital en Huánuco: páginas web modernas para negocios, conectadas a tu WhatsApp. Te muestro una demo gratis.">
 <link rel="canonical" href="https://denis-tumbay-web.vercel.app/">
-<meta property="og:title" content="nuByte — Agencia digital">
-<meta property="og:description" content="Que tus clientes te encuentren en internet y te escriban por WhatsApp. Demo gratis.">
-<meta property="og:image" content="https://denis-tumbay-web.vercel.app/img/og-nubyte.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="nuByte">
+<meta property="og:locale" content="es_PE">
+<meta property="og:url" content="https://denis-tumbay-web.vercel.app/">
+<meta property="og:title" content="nuByte — Agencia digital en Huánuco">
+<meta property="og:description" content="Que tus clientes te encuentren en internet y te escriban por WhatsApp. Páginas web para negocios, con demo gratis.">
+<meta property="og:image" content="https://denis-tumbay-web.vercel.app/img/og-nubyte.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="nuByte, agencia digital: páginas web para negocios de Huánuco">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="nuByte — Agencia digital en Huánuco">
+<meta name="twitter:description" content="Que tus clientes te encuentren en internet y te escriban por WhatsApp. Páginas web para negocios, con demo gratis.">
+<meta name="twitter:image" content="https://denis-tumbay-web.vercel.app/img/og-nubyte.jpg">
+<link rel="preload" as="image" href="img/h-nativa-d.webp" type="image/webp" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;600&display=swap" rel="stylesheet">
 <style>
-:root{--t:#0F5C55;--t2:#0B4540;--ink:#1B2430;--mut:#55606E;--bg:#F6F4EF;--line:#E6E1D6;--tint:#E5F1EF;--mint:#8FD3C9}
+:root{--k:#111111;--k2:#1B1B1B;--k3:#262626;--g:#1DB954;--g2:#19A84B;--gi:#0E7A36;--gt:#E8F8EE;--w:#FFFFFF;--bg:#F5F5F2;--line:#E6E6E1;--mut:#5C5C5C;--ease:cubic-bezier(.2,.7,.2,1)}
 *{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
 html,body{overflow-x:hidden}
-html{scroll-behavior:smooth}
-body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg)}
+body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;font-weight:400;color:var(--k);background:var(--w);line-height:1.5}
+body.lock{overflow:hidden}
+b,strong{font-weight:600}
 a{color:inherit}
-img{display:block;max-width:100%}
-h1,h2,h3,.sg{font-family:'Space Grotesk',sans-serif}
-.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3,.ab{font-family:'Archivo Black',Inter,sans-serif;font-weight:400;letter-spacing:-.01em}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.i{width:20px;height:20px;flex:none;display:inline-block;vertical-align:-4px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+section{padding:100px 0;scroll-margin-top:84px}
+:focus-visible{outline:3px solid var(--g);outline-offset:3px}
 
-header{position:sticky;top:0;z-index:40;background:rgba(246,244,239,.88);backdrop-filter:blur(10px);border-bottom:1px solid transparent;transition:border-color .3s,box-shadow .3s}
-header.scrolled{border-color:var(--line);box-shadow:0 6px 24px rgba(27,36,48,.06)}
-.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 22px}
-.brand img{height:34px;width:auto;display:block}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:20px}
-.dt{width:38px;height:38px;border-radius:50%;background:var(--t);color:var(--tint);display:flex;align-items:center;justify-content:center;font-size:15px;font-weight:700;letter-spacing:-.03em}
-.links{display:flex;gap:26px;font-size:15px;font-weight:500}
-.links a{text-decoration:none;color:#3A4450;position:relative}
-.links a:after{content:"";position:absolute;left:0;bottom:-4px;width:0;height:2px;background:var(--t);transition:width .25s}
-.links a:hover:after{width:100%}
-.btn{position:relative;overflow:hidden;isolation:isolate;display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 24px;border-radius:14px;font-weight:600;text-decoration:none;border:0;cursor:pointer;font-family:inherit;font-size:16px;transition:transform .25s,box-shadow .25s,background .25s,color .25s,border-color .25s}
-.btn:hover{transform:translateY(-3px)}
-.btn:active{transform:translateY(0) scale(.98)}
-.btn svg{width:18px;height:18px;flex:none;transition:transform .25s}
-.btn-t{background:linear-gradient(135deg,#13756C,#0F5C55 55%,#0B4540);color:#fff;box-shadow:0 12px 28px -8px rgba(15,92,85,.55),inset 0 1px 0 rgba(255,255,255,.18)}
-.btn-t:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.28) 50%,transparent 70%);transform:translateX(-120%);transition:transform .8s}
-.btn-t:hover:before{transform:translateX(120%)}
-.btn-t:hover{box-shadow:0 18px 36px -10px rgba(15,92,85,.6),inset 0 1px 0 rgba(255,255,255,.18)}
-.btn-t .arw{width:28px;height:28px;border-radius:50%;background:rgba(255,255,255,.16);display:inline-flex;align-items:center;justify-content:center;margin-right:-8px}
-.btn-t:hover .arw svg{transform:translateX(3px)}
-.btn-line{background:rgba(255,255,255,.7);backdrop-filter:blur(6px);border:1.5px solid #D5CFC2;color:var(--ink);box-shadow:0 6px 18px -10px rgba(27,36,48,.3)}
-.btn-line:hover{border-color:var(--t);color:var(--t);background:#fff}
-.btn-line svg{color:var(--t)}
-.btn-line .arw{display:none}.btn .arw.sm{width:24px;height:24px}
-.btn-lg{padding:17px 28px;font-size:17px}
-.btn-wa{background:linear-gradient(135deg,#2FE074,#1EBE5B);color:#fff;box-shadow:0 12px 28px -8px rgba(37,211,102,.55)}
-.btn-wa svg{width:20px;height:20px;fill:#fff}
+/* menú fijo */
+header{position:fixed;top:0;left:0;right:0;z-index:40;background:rgba(17,17,17,.78);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,.06);transition:background .3s,box-shadow .3s}
+header.scrolled{background:rgba(17,17,17,.94);box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
+.brand{display:flex;align-items:center;min-height:44px;text-decoration:none}
+.brand img{height:34px;width:auto}
+.links{display:flex;gap:28px;font-size:15px;font-weight:600}
+.links a{text-decoration:none;color:#D6D6D6;position:relative;padding:12px 0;transition:color .2s}
+.links a:after{content:"";position:absolute;left:0;bottom:6px;width:0;height:2px;background:var(--g);transition:width .25s var(--ease)}
+.links a:hover{color:#fff}.links a:hover:after{width:100%}
+.nav-r{display:flex;align-items:center;gap:10px}
+.burger{display:none;position:relative;width:44px;height:44px;border-radius:50%;border:1.5px solid rgba(255,255,255,.3);background:transparent;color:#fff;cursor:pointer}
+.burger span{position:absolute;left:12px;right:12px;height:2px;border-radius:2px;background:currentColor;transition:transform .3s var(--ease),opacity .2s}
+.burger span:nth-child(1){top:15px}.burger span:nth-child(2){top:21px}.burger span:nth-child(3){top:27px}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+.mnav{position:fixed;inset:0;z-index:39;background:var(--k);color:#fff;display:flex;flex-direction:column;justify-content:center;padding:100px 26px 40px;opacity:0;transition:opacity .3s var(--ease)}
+.mnav[hidden]{display:none}
+.mnav.on{opacity:1}
+.mnav a:not(.btn){font-family:'Archivo Black',sans-serif;font-size:34px;line-height:1.1;text-decoration:none;min-height:60px;border-bottom:1px solid rgba(255,255,255,.1);display:flex;align-items:center;justify-content:space-between;transform:translateY(14px);opacity:0;transition:transform .5s var(--ease),opacity .5s,color .2s}
+.mnav a:not(.btn) .i{color:var(--g)}
+.mnav.on a{transform:none;opacity:1}
+.mnav a:nth-child(2){transition-delay:.04s}.mnav a:nth-child(3){transition-delay:.08s}.mnav a:nth-child(4){transition-delay:.12s}.mnav a:nth-child(5){transition-delay:.16s}.mnav a:nth-child(6){transition-delay:.2s}
+.mnav .btn{margin-top:30px}
+
+/* botones */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:13px 24px;border-radius:999px;font:600 16px/1.2 Inter,sans-serif;text-decoration:none;border:0;cursor:pointer;transition:transform .2s var(--ease),box-shadow .25s,background .2s,color .2s,border-color .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:scale(.98)}
+.btn-g{background:var(--g);color:var(--k);box-shadow:0 12px 30px -10px rgba(29,185,84,.65)}
+.btn-g:hover{background:#22C55E;box-shadow:0 16px 36px -10px rgba(29,185,84,.75)}
+.btn-g .i{transition:transform .2s}.btn-g:hover .i{transform:translateX(3px)}
+.btn-o{border:1.5px solid rgba(255,255,255,.35);color:#fff;background:rgba(255,255,255,.04)}
+.btn-o:hover{border-color:var(--g);color:var(--g)}
+.btn-k{background:var(--k);color:#fff}
+.btn-k:hover{background:#000;box-shadow:0 12px 26px -10px rgba(0,0,0,.5)}
+.btn-l{border:1.5px solid #CFCFC8;color:var(--k);background:#fff}
+.btn-l:hover{border-color:var(--k)}
+.btn-lg{min-height:56px;padding:16px 28px;font-size:17px}
+.btn-sm{min-height:44px;padding:10px 18px;font-size:15px}
+.btn-wa .wa{width:22px;height:22px;fill:currentColor}
 
 /* hero */
-.hero{padding:56px 0 90px;position:relative;overflow-x:clip}
-.hero:before{content:"";position:absolute;right:-180px;top:-120px;width:620px;height:620px;border-radius:50%;background:radial-gradient(circle,#DDEDEA,transparent 70%);z-index:-1}
-.hero .wrap{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
-.eyebrow{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);font-size:13px;font-weight:600;color:var(--t);padding:7px 14px;border-radius:999px;margin-bottom:20px}
-.eyebrow i{width:8px;height:8px;border-radius:50%;background:#22C55E;box-shadow:0 0 0 4px rgba(34,197,94,.2)}
-h1{font-size:56px;line-height:1.05;margin:0 0 20px;letter-spacing:-.02em}
-h1 em{font-style:normal;color:var(--t);background:linear-gradient(transparent 62%,#CDE8E3 62%)}
-.lead{font-size:19px;line-height:1.65;color:var(--mut);margin:0 0 30px;max-width:540px}
+.hero{position:relative;background:var(--k);color:#fff;padding:132px 0 0;overflow:hidden;isolation:isolate}
+.hero:before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(600px 420px at 82% 30%,rgba(29,185,84,.22),transparent 70%),radial-gradient(500px 300px at 0% 100%,rgba(29,185,84,.10),transparent 70%)}
+.hero:after{content:"";position:absolute;inset:0;z-index:-1;background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:56px 56px;-webkit-mask-image:radial-gradient(ellipse at 60% 30%,#000 20%,transparent 75%);mask-image:radial-gradient(ellipse at 60% 30%,#000 20%,transparent 75%)}
+.hero-g{display:grid;grid-template-columns:1.02fr 1fr;gap:48px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.05);font-size:14px;font-weight:600;color:#E6E6E6;padding:8px 16px;border-radius:999px;margin-bottom:24px}
+.eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--g);box-shadow:0 0 0 4px rgba(29,185,84,.25)}
+h1{font-size:clamp(38px,5.1vw,64px);line-height:1.02;margin:0 0 22px;letter-spacing:-.025em}
+h1 em{font-style:normal;color:var(--g)}
+.lead{font-size:19px;line-height:1.65;color:#C9C9C9;margin:0 0 32px;max-width:560px}
+.lead b{color:#fff}
 .cta{display:flex;flex-wrap:wrap;gap:12px}
-.mini-proof{display:flex;flex-wrap:wrap;gap:22px;margin-top:30px;font-size:14px;color:var(--mut);font-weight:500}
-.mini-proof span:before{content:"✓ ";color:var(--t);font-weight:700}
+.proof{display:flex;flex-wrap:wrap;gap:10px 22px;margin:30px 0 0;padding:0;list-style:none;font-size:15px;color:#C9C9C9;font-weight:600}
+.proof li{display:flex;align-items:center;gap:8px}.proof .i{color:var(--g);width:18px;height:18px}
 
-.stack{position:relative;height:470px}
-.bw{position:absolute;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 30px 60px rgba(27,36,48,.18);border:1px solid #E5E7EB;transition:transform .4s}
-.bw .bar{height:26px;background:#F3F4F6;display:flex;align-items:center;gap:6px;padding:0 10px;border-bottom:1px solid #E5E7EB}
-.bw .bar i{width:9px;height:9px;border-radius:50%;background:#E5E7EB}
-.bw .bar i:nth-child(1){background:#F87171}.bw .bar i:nth-child(2){background:#FBBF24}.bw .bar i:nth-child(3){background:#34D399}
-.bw .bar span{margin-left:8px;font-size:11px;color:#6B7280;background:#fff;border-radius:6px;padding:2px 10px}
-.bw img{width:100%}
-.s1{width:74%;left:0;top:40px;transform:rotate(-4deg);z-index:1}
-.s2{width:74%;right:0;top:0;transform:rotate(3deg);z-index:2}
-.s3{width:78%;left:11%;top:170px;z-index:3}
-.stack:hover .s1{transform:rotate(-6deg) translateX(-12px)}
-.stack:hover .s2{transform:rotate(5deg) translateX(12px)}
-.tag-float{position:absolute;z-index:5;background:#fff;border-radius:16px;padding:12px 14px;box-shadow:0 16px 36px rgba(27,36,48,.15);display:flex;align-items:center;gap:10px;font-size:14px;animation:bob 4s ease-in-out infinite}
-.tag-float b{display:block;font-size:15px}
-.tag-float .ic{width:38px;height:38px;border-radius:10px;background:var(--tint);display:flex;align-items:center;justify-content:center;font-size:19px}
-.tf1{left:-18px;bottom:20px}.tf2{right:-6px;bottom:90px;animation-delay:1.7s}
-@keyframes bob{50%{transform:translateY(-10px)}}
+.show{position:relative;padding:0 0 70px 0}
+.bwin{position:relative;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 40px 80px -20px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.08)}
+.bar{height:30px;background:#ECECE8;display:flex;align-items:center;gap:6px;padding:0 12px}
+.bar i{width:10px;height:10px;border-radius:50%;background:#D4D4CE}
+.bar span{margin-left:10px;font-size:12px;color:#555;background:#fff;border-radius:6px;padding:3px 12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.scr{position:relative;aspect-ratio:16/10;background:#ddd;overflow:hidden}
+.scr img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top;opacity:0;transition:opacity .8s ease}
+.scr img.on{opacity:1}
+.phone{position:absolute;right:-10px;bottom:0;width:31%;max-width:190px;background:#0A0A0A;border-radius:28px;padding:7px;box-shadow:0 30px 60px -12px rgba(0,0,0,.7),0 0 0 1px rgba(255,255,255,.12)}
+.phone .scr{aspect-ratio:320/624;border-radius:22px}
+.chip{position:absolute;z-index:3;display:flex;align-items:center;gap:10px;background:#fff;color:var(--k);border-radius:16px;padding:10px 14px 10px 10px;font-size:13px;line-height:1.3;box-shadow:0 18px 40px -10px rgba(0,0,0,.45);animation:bob 5s ease-in-out infinite}
+.chip b{display:block;font-size:15px}
+.chip .ic{width:38px;height:38px;border-radius:11px;background:var(--gt);color:var(--gi);display:grid;place-items:center}
+.chip1{left:-26px;top:38%}
+.chip2{left:22%;bottom:22px;animation-delay:1.6s}
+.chip .sc{font-family:'Archivo Black',sans-serif;font-size:17px;color:var(--gi)}
+@keyframes bob{50%{transform:translateY(-8px)}}
+.picker{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0;padding:0;list-style:none}
+.picker button{min-height:44px;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.04);color:#CFCFCF;border-radius:999px;padding:8px 16px;font:600 14px Inter,sans-serif;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.picker button:hover{border-color:rgba(255,255,255,.4);color:#fff}
+.picker button[aria-pressed="true"]{background:var(--g);border-color:var(--g);color:var(--k)}
 
-/* incluye */
-.inc{background:var(--ink);color:#fff}
-.inc .wrap{display:grid;grid-template-columns:repeat(5,1fr);gap:20px;padding:30px 24px}
-.inc div{display:flex;gap:12px;align-items:center;font-size:15px;line-height:1.35}
-.inc .ic{flex:none;width:42px;height:42px;border-radius:12px;background:rgba(143,211,201,.15);display:flex;align-items:center;justify-content:center;font-size:20px}
+.inc{border-top:1px solid rgba(255,255,255,.08);margin-top:10px}
+.inc ul{list-style:none;margin:0;padding:26px 0;display:grid;grid-template-columns:repeat(5,1fr);gap:18px}
+.inc li{display:flex;gap:12px;align-items:center;font-size:15px;line-height:1.35;color:#E6E6E6;font-weight:600}
+.inc .ic{flex:none;width:42px;height:42px;border-radius:12px;background:rgba(29,185,84,.14);color:var(--g);display:grid;place-items:center}
 
-section{padding:90px 0}
-.white{background:#fff}
-.kicker{display:inline-block;color:var(--t);font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:10px}
-.h2{font-size:42px;margin:0 0 12px;line-height:1.1;letter-spacing:-.01em}
-.sub{color:var(--mut);font-size:17px;margin:0 0 44px;max-width:640px;line-height:1.6}
+/* títulos de sección */
+.kicker{display:inline-flex;align-items:center;gap:10px;color:var(--gi);font-weight:600;font-size:13px;letter-spacing:.16em;text-transform:uppercase;margin-bottom:14px}
+.kicker:before{content:"";width:22px;height:3px;border-radius:3px;background:var(--g)}
+.dark .kicker{color:var(--g)}
+.h2{font-size:clamp(32px,4vw,50px);margin:0 0 14px;line-height:1.05;letter-spacing:-.02em}
+.h2 em{font-style:normal;color:var(--gi)}
+.dark .h2 em{color:var(--g)}
+.sub{color:var(--mut);font-size:18px;margin:0 0 48px;max-width:660px;line-height:1.6}
+.dark{background:var(--k);color:#fff}
+.dark .sub{color:#BDBDBD}
+.soft{background:var(--bg)}
 
 /* trabajos */
-.works{display:grid;gap:26px;grid-template-columns:1fr 1fr}
-.w{background:var(--bg);border:1px solid var(--line);border-radius:22px;padding:18px;display:flex;flex-direction:column;gap:16px;text-decoration:none;transition:transform .25s,box-shadow .25s}
-.w:hover{transform:translateY(-6px);box-shadow:0 24px 48px rgba(27,36,48,.1)}
-.w .bw{position:relative;box-shadow:0 12px 28px rgba(27,36,48,.1)}
-.w .bw img{transition:transform 3s ease}
-.w:hover .bw img{transform:translateY(-6%)}
-.w .bw .shot{overflow:hidden;aspect-ratio:960/577}
-.w .meta{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;padding:0 6px 4px}
-.w h3{margin:0 0 4px;font-size:22px}
-.w p{margin:0;color:var(--mut);font-size:15px;line-height:1.5}
-.w .pill{flex:none;font-size:12px;font-weight:700;padding:6px 12px;border-radius:999px;background:var(--tint);color:var(--t);text-transform:uppercase;letter-spacing:.06em}
-.w .go{font-weight:600;color:var(--t);font-size:15px;white-space:nowrap}
-.w.dark{background:var(--ink);color:#fff;border-color:var(--ink)}
-.w.dark p{color:#C9D1DB}.w.dark .go{color:var(--mint)}.w.dark .pill{background:rgba(143,211,201,.15);color:var(--mint)}
+.works{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.wk{background:var(--bg);border:1px solid var(--line);border-radius:28px;overflow:hidden;display:flex;flex-direction:column;transition:transform .3s var(--ease),box-shadow .3s}
+.wk:hover{transform:translateY(-6px);box-shadow:0 30px 60px -24px rgba(0,0,0,.25)}
+.stage{position:relative;padding:28px 70px 34px 28px;background:var(--st,#222)}
+.stage .bwin{box-shadow:0 24px 50px -18px rgba(0,0,0,.45),0 0 0 1px rgba(0,0,0,.06)}
+.stage .bar{height:24px}.stage .bar i{width:8px;height:8px}.stage .bar span{font-size:11px;padding:2px 10px}
+.stage .scr img{opacity:1;transition:transform 4s ease}
+.wk:hover .stage .bwin .scr img{transform:scale(1.03)}
+.stage .phone{right:20px;bottom:18px;width:25%;max-width:150px;border-radius:22px;padding:5px}
+.stage .phone .scr{border-radius:18px}
+.wk-b{padding:24px 28px 28px;display:flex;flex-direction:column;gap:10px;flex:1}
+.star{align-self:flex-start;display:inline-flex;align-items:center;gap:8px;background:var(--k);color:#fff;font-size:13px;font-weight:600;padding:7px 13px;border-radius:999px}
+.star .i{width:16px;height:16px;color:var(--g)}
+.wk h3{margin:4px 0 0;font-size:26px;line-height:1.1}
+.wk p{margin:0;color:var(--mut);font-size:16px;line-height:1.55}
+.go{margin-top:auto;padding-top:8px;display:inline-flex;align-items:center;gap:8px;font-weight:600;color:var(--k);text-decoration:none;min-height:44px;align-self:flex-start;border-bottom:2px solid var(--g)}
+.go .i{width:18px;height:18px;transition:transform .2s}.go:hover .i{transform:translate(2px,-2px)}
+.wk.feat{grid-column:1/-1;flex-direction:row}
+.wk.feat .stage{flex:1.35;display:flex;align-items:center}
+.wk.feat .stage .bwin{width:100%}
+.wk.feat .wk-b{flex:1;justify-content:center;padding:40px}
+.wk.feat h3{font-size:34px}
+.wk.feat p{font-size:17px}
+.wk.feat .go{margin-top:12px}
+.mini{margin-top:26px;display:flex;align-items:center;gap:20px;background:var(--k);color:#fff;border-radius:22px;padding:14px 22px 14px 14px;text-decoration:none;transition:transform .25s var(--ease)}
+.mini:hover{transform:translateY(-3px)}
+.mini img{width:150px;aspect-ratio:16/10;object-fit:cover;object-position:top;border-radius:12px;flex:none}
+.mini div{flex:1}
+.mini b{font-size:18px;display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.mini small{display:block;color:#BDBDBD;font-size:15px;margin-top:4px}
+.mini .pill{font-size:11px;font-weight:600;padding:4px 10px;border-radius:999px;background:rgba(29,185,84,.16);color:var(--g);text-transform:uppercase;letter-spacing:.08em}
+.mini .i{color:var(--g);width:22px;height:22px}
+
+/* al nivel de las grandes */
+.lv{display:grid;grid-template-columns:repeat(6,1fr);gap:20px}
+.t{background:var(--k2);border:1px solid rgba(255,255,255,.08);border-radius:26px;padding:30px;display:flex;flex-direction:column;gap:12px}
+.t h3{margin:0;font-size:24px;line-height:1.15}
+.t p{margin:0;color:#BDBDBD;font-size:16px;line-height:1.6}
+.t .ic{width:48px;height:48px;border-radius:14px;background:rgba(29,185,84,.14);color:var(--g);display:grid;place-items:center}
+.t .ic .i{width:24px;height:24px}
+.t.speed{grid-column:1/-1;display:grid;grid-template-columns:.9fr 1.4fr;gap:34px;align-items:center}
+.t.half{grid-column:span 2}
+.big{font-family:'Archivo Black',sans-serif;font-size:clamp(52px,7vw,84px);line-height:.95;color:var(--g);letter-spacing:-.03em}
+.big small{font-size:.32em;line-height:1.2;color:#fff;letter-spacing:0;display:block;margin-top:10px}
+.gauges{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin:0;padding:0;list-style:none}
+.gauges a{display:flex;flex-direction:column;align-items:center;gap:8px;text-decoration:none;padding:14px 6px;border-radius:18px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.06);transition:border-color .2s,background .2s;min-height:44px}
+.gauges a:hover{border-color:var(--g);background:rgba(29,185,84,.06)}
+.ring{position:relative;width:86px;height:86px}
+.ring svg{width:100%;height:100%;transform:rotate(-90deg)}
+.ring circle{fill:none;stroke-width:7}
+.ring .bgc{stroke:rgba(255,255,255,.1)}
+.ring .fg{stroke:var(--g);stroke-linecap:round;stroke-dasharray:226.2;stroke-dashoffset:226.2;transition:stroke-dashoffset 1.4s var(--ease)}
+.ring b{position:absolute;inset:0;display:grid;place-items:center;font-family:'Archivo Black',sans-serif;font-weight:400;font-size:24px}
+.gauges span{font-size:14px;font-weight:600;text-align:center;line-height:1.25}
+.gauges small{font-size:12px;color:#9E9E9E;display:inline-flex;align-items:center;gap:4px}
+.gauges small .i{width:13px;height:13px;vertical-align:0}
+.note{font-size:13px;color:#9E9E9E;margin:4px 0 0}
+.ticks{list-style:none;margin:6px 0 0;padding:0;display:grid;gap:10px;font-size:15px;color:#E0E0E0}
+.ticks li{display:flex;gap:10px;align-items:flex-start;line-height:1.45}
+.ticks .i{color:var(--g);width:18px;height:18px;margin-top:2px}
+.wa-mock{margin-top:auto;background:#0B141A;border-radius:18px;padding:16px;display:flex;flex-direction:column;align-items:flex-end;gap:6px}
+.bub{width:min(100%,300px);background:#005C4B;border-radius:12px 4px 12px 12px;padding:4px 4px 6px;color:#E9EDEF;font-size:13px}
+.bub .pv{background:#025144;border-radius:9px;overflow:hidden}
+.bub .pv img{width:100%;aspect-ratio:1200/630;object-fit:cover}
+.bub .pv div{padding:8px 10px}
+.bub .pv b{display:block;font-size:13.5px;color:#fff}
+.bub .pv small{display:block;color:#B7C7C2;font-size:12px;line-height:1.35;margin-top:2px}
+.bub .pv em{display:block;font-style:normal;color:#8FA9A2;font-size:11.5px;margin-top:4px}
+.bub .lk{padding:6px 6px 0;color:#53BDEB;word-break:break-all}
+.bub .tm{display:block;text-align:right;font-size:11px;color:#9FC2BA;padding:0 6px}
+.mock-lab{font-size:12px;color:#8C8C8C;align-self:flex-start}
 
 /* razones */
 .reasons{display:grid;gap:20px;grid-template-columns:repeat(4,1fr)}
-.r{background:#fff;border:1px solid var(--line);border-radius:20px;padding:26px;transition:transform .25s,border-color .25s}
-.r:hover{transform:translateY(-4px);border-color:var(--mint)}
-.r .n{font-family:'Space Grotesk',sans-serif;font-size:30px;font-weight:700;color:var(--t);margin-bottom:10px}
-.r h3{margin:0 0 8px;font-size:19px}
-.r p{margin:0;color:var(--mut);font-size:15px;line-height:1.55}
+.r{background:#fff;border:1px solid var(--line);border-radius:22px;padding:28px;transition:transform .25s var(--ease),border-color .25s}
+.r:hover{transform:translateY(-4px);border-color:var(--g)}
+.r .n{font-family:'Archivo Black',sans-serif;font-size:15px;width:46px;height:46px;border-radius:14px;background:var(--k);color:var(--g);display:grid;place-items:center;margin-bottom:18px}
+.r h3{margin:0 0 8px;font-size:20px;line-height:1.2}
+.r p{margin:0;color:var(--mut);font-size:15.5px;line-height:1.6}
+
+/* sobre mí */
+.me{display:grid;grid-template-columns:.75fr 1.25fr;gap:64px;align-items:center}
+.me-ph{position:relative;margin:0}
+.me-ph img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:28px;background:var(--k)}
+.me-ph figcaption{position:absolute;left:16px;right:16px;bottom:16px;background:rgba(255,255,255,.95);border-radius:18px;padding:14px 18px}
+.me-ph figcaption b{display:block;font-size:17px}
+.me-ph figcaption span{font-size:14px;color:var(--mut)}
+.me-txt{font-size:18px;line-height:1.7;color:#333;margin:0 0 28px;max-width:620px}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:14px}
+.fact{display:flex;gap:14px;align-items:flex-start;background:var(--bg);border:1px solid var(--line);border-radius:20px;padding:18px}
+.fact .ic{flex:none;width:44px;height:44px;border-radius:13px;background:var(--k);color:var(--g);display:grid;place-items:center}
+.fact b{display:block;font-size:16px;line-height:1.3}.fact small{display:block;color:var(--mut);font-size:14px;line-height:1.45;margin-top:2px}
+.cert{display:flex;gap:16px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:20px;padding:12px;text-decoration:none;color:inherit;transition:border-color .2s,transform .2s var(--ease)}
+.cert:hover{border-color:var(--k);transform:translateY(-2px)}
+.cert img{width:104px;aspect-ratio:104/80;object-fit:cover;border-radius:10px;flex:none}
+.cert b{display:block;font-size:16px}.cert small{display:block;color:var(--mut);font-size:13px;margin:2px 0 6px}
+.cert span{color:var(--gi);font-weight:600;font-size:13px;display:inline-flex;align-items:center;gap:4px}
+.cert span .i{width:14px;height:14px;vertical-align:0}
+.me-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
 
 /* planes */
 .plans{display:grid;gap:22px;grid-template-columns:repeat(3,1fr);align-items:stretch}
-.p{background:#fff;border:1px solid var(--line);border-radius:24px;padding:32px;display:flex;flex-direction:column;gap:16px;transition:transform .25s}
+.p{background:#fff;border:1px solid var(--line);border-radius:26px;padding:34px;display:flex;flex-direction:column;gap:16px;transition:transform .25s var(--ease)}
 .p:hover{transform:translateY(-6px)}
-.p.hot{border:2px solid var(--t);position:relative;box-shadow:0 24px 50px rgba(15,92,85,.12)}
-.p.hot:before{content:"El más pedido";position:absolute;top:-13px;left:28px;background:var(--t);color:#fff;font-size:12px;font-weight:700;padding:6px 12px;border-radius:999px;text-transform:uppercase;letter-spacing:.06em}
-.p .tg{font-size:13px;font-weight:700;color:var(--t);text-transform:uppercase;letter-spacing:.08em}
-.p h3{margin:0;font-size:26px}
-.p .pr b{font-family:'Space Grotesk',sans-serif;font-size:34px}
+.p.hot{background:var(--k);color:#fff;border-color:var(--k);position:relative;box-shadow:0 30px 60px -24px rgba(0,0,0,.45)}
+.p.hot .flag{position:absolute;top:-14px;left:30px;background:var(--g);color:var(--k);font-size:12px;font-weight:600;padding:6px 13px;border-radius:999px;text-transform:uppercase;letter-spacing:.08em}
+.p .tg{font-size:13px;font-weight:600;color:var(--gi);text-transform:uppercase;letter-spacing:.1em}
+.p.hot .tg{color:var(--g)}
+.p h3{margin:0;font-size:28px}
+.p .pr b{font-family:'Archivo Black',sans-serif;font-weight:400;font-size:40px;letter-spacing:-.02em}
 .p .pr span{color:var(--mut);font-size:15px;display:block;margin-top:4px}
-.p .for{margin:0;color:var(--mut);font-size:15px;line-height:1.5}
-.p ul{list-style:none;margin:0;padding:0;display:grid;gap:10px;font-size:15px}
-.p li{display:flex;gap:10px}.p li:before{content:"✓";color:var(--t);font-weight:700}
+.p.hot .pr span,.p.hot .for{color:#BDBDBD}
+.p .for{margin:0;color:var(--mut);font-size:15.5px;line-height:1.55}
+.p ul{list-style:none;margin:0;padding:0;display:grid;gap:11px;font-size:15.5px}
+.p li{display:flex;gap:10px;align-items:flex-start;line-height:1.4}
+.p li .i{color:var(--gi);width:18px;height:18px;margin-top:1px}
+.p.hot li .i{color:var(--g)}
 .p .btn{margin-top:auto}
-.ex{font-size:14px;color:var(--mut);margin-top:18px;text-align:center}
-.ex a{color:var(--t);font-weight:600}
-
-.cmp{margin-top:46px;background:#fff;border:1px solid var(--line);border-radius:24px;padding:30px}
-.cmp h3{margin:0 0 18px;font-size:24px}
-.tscroll{overflow-x:auto}
+.ex{font-size:15px;color:var(--mut);margin-top:20px;text-align:center}
+.ex a{color:var(--k);font-weight:600}
+.cmp{margin-top:46px;background:#fff;border:1px solid var(--line);border-radius:26px;padding:30px}
+.cmp h3{margin:0 0 18px;font-size:26px}
+.tscroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
 .cmp table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}
 .cmp th,.cmp td{padding:13px 14px;text-align:center;border-bottom:1px solid var(--line)}
-.cmp th{font-family:'Space Grotesk',sans-serif;font-size:17px}
-.cmp td:first-child,.cmp th:first-child{text-align:left;color:var(--ink)}
+.cmp th{font-family:'Archivo Black',sans-serif;font-weight:400;font-size:17px}
+.cmp td:first-child,.cmp th:first-child{text-align:left;color:var(--k)}
 .cmp td{color:var(--mut)}
-.cmp .hl{background:var(--tint);color:var(--t);font-weight:600}
+.cmp .i{width:20px;height:20px;vertical-align:-5px}
+.cmp .y{color:var(--gi);stroke-width:2.4}
+.cmp .n{color:#B5B5AE}
+.cmp .hl{background:var(--gt);color:var(--k);font-weight:600}
 .cmp th.hl{border-radius:12px 12px 0 0}
-.cmp tr.pr td{font-weight:700;color:var(--ink);border-bottom:0}
-.cmp tr.pr td.hl{border-radius:0 0 12px 12px;color:var(--t)}
-.cmp small{font-weight:500;color:var(--mut)}
+.cmp tr.pr td{font-weight:600;color:var(--k);border-bottom:0}
+.cmp tr.pr td.hl{border-radius:0 0 12px 12px}
+.cmp small{font-weight:400;color:var(--mut)}
 .nota{margin:16px 0 0;font-size:14px;color:var(--mut)}
-/* pasos */
-.steps{display:grid;gap:22px;grid-template-columns:repeat(4,1fr);position:relative}
-.steps:before{content:"";position:absolute;top:22px;left:6%;right:6%;height:2px;background:repeating-linear-gradient(90deg,var(--mint) 0 8px,transparent 8px 16px)}
-.st{position:relative}
-.st .c{width:46px;height:46px;border-radius:50%;background:var(--t);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;margin-bottom:14px;box-shadow:0 0 0 6px var(--bg)}
-.white .st .c{box-shadow:0 0 0 6px #fff}
-.st h3{margin:0 0 6px;font-size:18px}
-.st p{margin:0;color:var(--mut);font-size:15px;line-height:1.55}
+.cmp td:first-child,.cmp th:first-child{position:sticky;left:0;z-index:1;background:#fff}
+.swipe{display:none;align-items:center;gap:8px;font-size:14px;color:var(--mut);margin:-6px 0 12px}.swipe .i{width:18px;height:18px;color:var(--gi)}
 
-.guar{background:var(--tint);border-radius:26px;padding:44px;display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:center}
-.guar .shield{width:86px;height:86px;border-radius:24px;background:var(--t);color:#fff;display:flex;align-items:center;justify-content:center;font-size:40px}
-.guar h2{margin:0 0 8px;font-size:32px}
+/* pasos */
+.steps{display:grid;gap:22px;grid-template-columns:repeat(4,1fr);position:relative;list-style:none;margin:0;padding:0}
+.steps:before{content:"";position:absolute;top:24px;left:6%;right:6%;height:2px;background:repeating-linear-gradient(90deg,#CFCFC8 0 8px,transparent 8px 16px)}
+.st{position:relative}
+.st .c{width:48px;height:48px;border-radius:50%;background:var(--k);color:var(--g);display:grid;place-items:center;font-family:'Archivo Black',sans-serif;font-size:18px;margin-bottom:16px;box-shadow:0 0 0 8px #fff}
+.st h3{margin:0 0 6px;font-size:20px}
+.st p{margin:0;color:var(--mut);font-size:15.5px;line-height:1.6}
+
+.guar{background:var(--g);color:var(--k);border-radius:30px;padding:46px;display:grid;grid-template-columns:auto 1fr;gap:30px;align-items:center}
+.guar .shield{width:88px;height:88px;border-radius:26px;background:var(--k);color:var(--g);display:grid;place-items:center}
+.guar .shield .i{width:44px;height:44px;stroke-width:1.6}
+.guar h2{margin:0 0 8px;font-size:34px}
 .guar p{margin:0;font-size:18px;line-height:1.6}
 
-details{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px 24px;margin-bottom:12px;transition:box-shadow .2s}
-details[open]{box-shadow:0 12px 30px rgba(27,36,48,.06)}
-summary{font-weight:600;font-size:17px;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px}
+/* preguntas */
+details{background:#fff;border:1px solid var(--line);border-radius:20px;padding:0 24px;margin-bottom:12px;transition:box-shadow .2s,border-color .2s}
+details[open]{box-shadow:0 14px 34px -18px rgba(0,0,0,.2);border-color:#D2D2CB}
+summary{font-weight:600;font-size:17px;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:64px;padding:16px 0}
 summary::-webkit-details-marker{display:none}
-summary:after{content:"+";color:var(--t);font-size:24px;line-height:1;transition:transform .2s}
-details[open] summary:after{transform:rotate(45deg)}
-details p{color:var(--mut);line-height:1.65;margin:12px 0 0}
+.pm{flex:none;position:relative;width:30px;height:30px;border-radius:50%;background:var(--k);transition:transform .25s var(--ease)}
+.pm:before,.pm:after{content:"";position:absolute;left:9px;right:9px;top:14px;height:2px;border-radius:2px;background:var(--g)}
+.pm:after{transform:rotate(90deg)}
+details[open] .pm{transform:rotate(45deg)}
+details p{color:var(--mut);line-height:1.7;margin:0 0 20px}
 
-.contact{background:var(--ink);color:#fff;border-radius:30px;padding:56px;display:flex;flex-wrap:wrap;gap:30px;align-items:center;justify-content:space-between;position:relative;overflow:hidden}
-.contact:after{content:"nB";position:absolute;right:-20px;bottom:-60px;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:260px;color:rgba(143,211,201,.06);line-height:1}
-.contact h2{margin:0 0 10px;font-size:40px}
-.contact p{margin:0;color:#C9D1DB;font-size:18px;line-height:1.6;max-width:520px}
-.contact .btns{display:flex;flex-wrap:wrap;gap:12px;position:relative;z-index:1}
+/* contacto */
+.contact{background:var(--k);color:#fff;border-radius:32px;padding:60px;display:flex;flex-wrap:wrap;gap:30px;align-items:center;justify-content:space-between;position:relative;overflow:hidden;isolation:isolate}
+.contact:before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(500px 300px at 90% 100%,rgba(29,185,84,.25),transparent 70%)}
+.contact:after{content:"nB";position:absolute;right:-10px;bottom:-70px;z-index:-1;font-family:'Archivo Black',sans-serif;font-size:280px;color:rgba(255,255,255,.04);line-height:1}
+.contact h2{margin:0 0 10px;font-size:clamp(32px,4vw,46px)}
+.contact p{margin:0;color:#C9C9C9;font-size:18px;line-height:1.6;max-width:520px}
 
-footer{padding:40px 0 34px;color:var(--mut);font-size:14px}
-footer .legal{display:flex;gap:16px;flex-wrap:wrap}footer .legal a{color:var(--mut)}footer .legal a:hover{color:var(--t)}
-footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
+footer{background:var(--k);color:#BDBDBD;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;justify-content:space-between;padding-top:34px;padding-bottom:34px}
+footer img{height:30px;width:auto}
+footer .legal{display:flex;gap:6px 18px;flex-wrap:wrap}
+footer a{color:#D6D6D6;text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
+footer a:hover{color:var(--g)}
 
-.wa-float{position:fixed;right:18px;bottom:18px;z-index:50;width:62px;height:62px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 28px rgba(0,0,0,.22);animation:ring 3s infinite}
+.wa-float{position:fixed;right:18px;bottom:18px;z-index:30;width:60px;height:60px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 10px 28px rgba(0,0,0,.25);animation:ring 3s infinite}
 .wa-float svg{width:32px;height:32px;fill:#fff}
-@keyframes ring{0%,100%{box-shadow:0 10px 28px rgba(0,0,0,.22),0 0 0 0 rgba(37,211,102,.5)}50%{box-shadow:0 10px 28px rgba(0,0,0,.22),0 0 0 14px rgba(37,211,102,0)}}
+@keyframes ring{0%,100%{box-shadow:0 10px 28px rgba(0,0,0,.25),0 0 0 0 rgba(37,211,102,.5)}50%{box-shadow:0 10px 28px rgba(0,0,0,.25),0 0 0 14px rgba(37,211,102,0)}}
 
-.rv{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s var(--ease)}
 .rv.in{opacity:1;transform:none}
-.d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}
-.me{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:start}
-.me-card{background:#fff;border:1px solid var(--line);border-radius:28px;padding:22px;position:sticky;top:96px;box-shadow:0 24px 50px rgba(27,36,48,.07)}
-.me-ph{aspect-ratio:4/4.4;border-radius:20px;background:linear-gradient(150deg,var(--t) 0%,var(--t2) 70%);display:grid;place-items:center;overflow:hidden;position:relative}
-.me-ph:after{content:"";position:absolute;inset:auto -30% -40% auto;width:80%;aspect-ratio:1;border-radius:50%;background:rgba(143,211,201,.25)}
-.me-ph span{font-size:96px;font-weight:800;color:#fff;letter-spacing:-.04em;position:relative;z-index:1}
-.me-ph img{width:100%;height:100%;object-fit:cover}
-.me-id{padding:18px 6px 6px}.me-id b{display:block;font-size:20px}.me-id span{color:var(--mut);font-size:15px}
-.me-links{display:flex;gap:10px;padding:12px 6px 4px;flex-wrap:wrap}.me-links a{font-size:14px;font-weight:700;color:var(--t);text-decoration:none;background:var(--tint);padding:8px 14px;border-radius:999px}
-.me-txt{font-size:18px;line-height:1.7;color:#3A4452;margin:6px 0 28px;max-width:640px}
-.logros{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-.lg{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px;display:flex;flex-direction:column;gap:4px}
-.lg .li{font-size:24px;margin-bottom:6px}.lg b{font-size:15px;line-height:1.3}.lg small{color:var(--mut);font-size:13px;line-height:1.45}
-.tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:24px}.tools .tl{font-weight:700;font-size:14px;margin-right:4px}.tools span:not(.tl){background:var(--tint);color:var(--t2);font-weight:600;font-size:13px;padding:7px 12px;border-radius:999px}
-@media(max-width:960px){.me{grid-template-columns:1fr;gap:34px}.me-card{position:static;max-width:380px}.logros{grid-template-columns:1fr 1fr}}
-@media(max-width:560px){.logros{grid-template-columns:1fr 1fr;gap:10px}.lg{padding:14px}.lg small{font-size:12px}.me-card{display:grid;grid-template-columns:96px 1fr;gap:4px 14px;align-items:center;padding:14px;max-width:none}.me-ph{aspect-ratio:1;border-radius:50%;grid-row:span 2}.me-ph span{font-size:34px}.me-ph:after{display:none}.me-id{padding:0}.me-links{padding:0;grid-column:2}.me-links a{padding:6px 11px;font-size:13px}}
-.ic svg,.li svg{width:22px;height:22px;display:block}.shield svg{width:42px;height:42px}.tag-float .ic{color:var(--t)}.inc .ic{color:var(--mint)}
-.lg .li{width:42px;height:42px;border-radius:12px;background:var(--tint);color:var(--t);display:grid;place-items:center;margin-bottom:8px}
-.certs{margin-top:26px}.cgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}@media(max-width:700px){.cgrid{grid-template-columns:1fr}}.certs .tl{display:block;font-weight:700;font-size:14px;margin-bottom:10px}
-.cert{display:flex;gap:16px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:18px;padding:12px;text-decoration:none;color:inherit;transition:border-color .2s,transform .2s}.cert:hover{border-color:var(--t);transform:translateY(-2px)}
-.cert img{width:104px;border-radius:10px;flex:none}.cert b{display:block;font-size:16px}.cert small{display:block;color:var(--mut);font-size:13px;margin:2px 0 6px}.cert span{color:var(--t);font-weight:700;font-size:13px}
-@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}.tag-float,.wa-float{animation:none}}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}
+.up{animation:up .9s var(--ease) both}
+@keyframes up{from{opacity:0;transform:translateY(30px)}}
 
-@media(max-width:960px){
-.links{display:none}
-.hero .wrap{grid-template-columns:1fr}
-h1{font-size:40px}.h2{font-size:32px}
-.stack{height:380px;margin-top:10px}
-.inc .wrap{grid-template-columns:1fr 1fr}
-.works,.plans{grid-template-columns:1fr}
-.reasons,.steps{grid-template-columns:1fr 1fr}
-.steps:before{display:none}
-section{padding:66px 0}
-.contact{padding:36px 26px}.contact h2{font-size:30px}
-.guar{grid-template-columns:1fr;padding:30px}
+@media(max-width:1060px){
+.links{display:none}.burger{display:inline-block}
+.hero-g{grid-template-columns:1fr;gap:44px}
+.show{max-width:680px}
+.inc ul{grid-template-columns:repeat(3,1fr)}
+.lv{grid-template-columns:1fr 1fr}.t.half{grid-column:span 1}.t.half:last-child{grid-column:1/-1}
+.t.speed{grid-template-columns:1fr;gap:24px}
+.reasons,.steps{grid-template-columns:1fr 1fr}.steps:before{display:none}
+.me{grid-template-columns:1fr;gap:40px}.me-ph{max-width:420px;order:1}
+.plans{grid-template-columns:1fr;max-width:560px;margin:0 auto}
+.wk.feat{flex-direction:column}.wk.feat .wk-b{padding:24px 28px 28px}.wk.feat h3{font-size:28px}
 }
-@media(max-width:560px){.reasons,.steps,.inc .wrap{grid-template-columns:1fr}.stack{height:300px}.tf2{display:none}.nav .btn{padding:11px 16px;font-size:14px}}
+@media(max-width:760px){
+section{padding:72px 0}
+.hero{padding-top:108px}
+.works{grid-template-columns:1fr}
+.lv,.reasons,.steps{grid-template-columns:1fr}.t.half:last-child{grid-column:auto}
+.gauges{grid-template-columns:repeat(3,1fr)}
+.facts{grid-template-columns:1fr}
+.contact{padding:40px 26px;border-radius:26px}
+.guar{grid-template-columns:1fr;padding:32px 26px}
+.inc ul{grid-template-columns:1fr 1fr}
+}
+@media(max-width:560px){
+.wrap{padding:0 20px}
+.nav-r .btn{display:none}
+.lead{font-size:17px}
+.cta .btn{flex:1 1 100%}
+.show{padding-bottom:56px}
+.phone{width:34%;right:-4px}
+.chip1{left:-8px;top:auto;bottom:118px}.chip2{display:none}
+.chip{padding:8px 12px 8px 8px}.chip .ic{width:32px;height:32px}
+.inc ul{grid-template-columns:1fr;gap:14px}
+.stage{padding:20px 56px 24px 18px}.stage .phone{right:14px;bottom:12px;width:28%}
+.wk-b{padding:22px 22px 24px}.wk h3{font-size:24px}
+.t{padding:24px;border-radius:22px}
+.gauges{grid-template-columns:repeat(3,1fr);gap:8px}.gauges a{padding:12px 4px}.ring{width:64px;height:64px}.ring b{font-size:19px}.gauges span{font-size:13px}.wk.feat .wk-b{padding:22px 22px 24px}
+.mini{flex-direction:column;align-items:flex-start;padding:14px}.mini img{width:100%}
+.me-ph figcaption{left:12px;right:12px;bottom:12px}
+.cert img{width:84px}
+.p{padding:28px 24px}
+.cmp{padding:22px 16px}.swipe{display:flex}.cmp td:first-child{min-width:150px;box-shadow:6px 0 8px -6px rgba(0,0,0,.12)}
+details{padding:0 18px}
+}
+@media (prefers-reduced-motion:reduce){
+html{scroll-behavior:auto}
+.rv{opacity:1;transform:none;transition:none}
+.up,.chip,.wa-float{animation:none}
+.scr img{transition:none}
+.ring .fg{transition:none}
+}
 </style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+<symbol id="i-out" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+<symbol id="i-minus" viewBox="0 0 24 24"><path d="M7 12h10"/></symbol>
+<symbol id="i-phone" viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="2.5"/><path d="M11 18h2"/></symbol>
+<symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></symbol>
+<symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+<symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8z"/></symbol>
+<symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4 2.5-2.5z"/></symbol>
+<symbol id="i-gauge" viewBox="0 0 24 24"><path d="M12 14l4-4"/><path d="M3.3 16a9 9 0 1 1 17.4 0"/><circle cx="12" cy="14" r="1.5"/></symbol>
+<symbol id="i-share" viewBox="0 0 24 24"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4"/></symbol>
+<symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6l8-3z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></symbol>
+<symbol id="i-cap" viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5-10-5z"/><path d="M6 11v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/><path d="M22 9v6"/></symbol>
+<symbol id="i-rocket" viewBox="0 0 24 24"><path d="M5 15c-1.5 1.3-2 4-2 6 2 0 4.7-.5 6-2"/><path d="M9 15l-3-3c1-3.5 4-8 12-9-.9 8-5.5 11-9 12z"/><circle cx="15" cy="9" r="1.5"/></symbol>
+<symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3z"/><path d="M19 16l.7 2 2 .7-2 .7-.7 2-.7-2-2-.7 2-.7.7-2z"/></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+<symbol id="i-camera" viewBox="0 0 24 24"><path d="M4 8h3l2-3h6l2 3h3a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"/><circle cx="12" cy="13.5" r="3.5"/></symbol>
+<symbol id="i-link" viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></symbol>
+<symbol id="i-hand" viewBox="0 0 24 24"><path d="M9 11V5a1.5 1.5 0 0 1 3 0v5"/><path d="M12 10V4a1.5 1.5 0 0 1 3 0v6"/><path d="M15 10V6a1.5 1.5 0 0 1 3 0v8a7 7 0 0 1-7 7h-1a6 6 0 0 1-5-2.7L3 15a1.5 1.5 0 0 1 2.4-1.8L9 16v-5"/></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10"/></symbol>
+<symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></symbol>
+<symbol id="i-tag" viewBox="0 0 24 24"><path d="M3 12V4a1 1 0 0 1 1-1h8l9 9-9 9-9-9z"/><circle cx="7.5" cy="7.5" r="1.5"/></symbol>
+<symbol id="i-columns" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M12 4v16M6.5 9h2M15.5 9h2M6.5 13h2M15.5 13h2"/></symbol>
+<symbol id="i-sliders" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M12 4v16"/><circle cx="12" cy="12" r="2.5"/></symbol>
+<symbol id="i-scissors" viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.1 8.1 20 20M8.1 15.9 20 4"/></symbol>
+<symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
+<symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="M8.5 14 7 22l5-3 5 3-1.5-8"/></symbol>
+<symbol id="i-wa" viewBox="0 0 32 32"><path d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.2.6 4.4 1.7 6.3L3 29l7.3-1.9c1.8 1 3.8 1.5 5.8 1.5 7 0 12.7-5.6 12.7-12.6S23 3 16 3zm0 23.1c-1.9 0-3.7-.5-5.3-1.4l-.4-.2-4.3 1.1 1.2-4.2-.3-.4c-1-1.7-1.5-3.6-1.5-5.5C5.4 9.8 10.2 5.1 16 5.1s10.6 4.7 10.6 10.5S21.8 26.1 16 26.1zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1c-.3-.2-1.3-.5-2.5-1.6-.9-.8-1.6-1.8-1.7-2.1s0-.5.1-.6l.5-.6c.2-.2.2-.4.3-.6s0-.4 0-.6-.7-1.7-1-2.3c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4s-1.2 1.1-1.2 2.7 1.2 3.1 1.3 3.3c.2.2 2.3 3.5 5.6 4.9.8.3 1.4.5 1.9.7.8.2 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.7-.4z"/></symbol>
+</defs></svg>
 
 <header id="hd">
 <div class="wrap nav">
-<a class="brand" href="#" aria-label="nuByte, agencia digital"><img src="img/nubyte-logo.svg?v=2" alt="nuByte · Agencia digital" width="150" height="33"></a>
-<nav class="links"><a href="#trabajos">Trabajos</a><a href="#sobre-mi">Sobre mí</a><a href="#planes">Planes</a><a href="#como">Cómo trabajo</a><a href="#preguntas">Preguntas</a></nav>
-<a class="btn btn-t" href="#contacto">Pide tu demo gratis</a>
+<a class="brand" href="#inicio" aria-label="nuByte, agencia digital: ir al inicio"><img src="img/nubyte-logo-blanco.svg" alt="nuByte · Agencia digital" width="123" height="34"></a>
+<nav class="links" aria-label="Principal"><a href="#trabajos">Trabajos</a><a href="#nivel">Calidad</a><a href="#sobre-mi">Sobre mí</a><a href="#planes">Planes</a><a href="#como">Cómo trabajo</a><a href="#preguntas">Preguntas</a></nav>
+<div class="nav-r">
+<a class="btn btn-g btn-sm" href="#contacto">Pide tu demo gratis</a>
+<button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="mnav"><span></span><span></span><span></span></button>
+</div>
 </div>
 </header>
+<nav class="mnav" id="mnav" aria-label="Menú" hidden>
+<a href="#trabajos">Trabajos<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+<a href="#nivel">Calidad<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+<a href="#sobre-mi">Sobre mí<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+<a href="#planes">Planes<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+<a href="#como">Cómo trabajo<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+<a href="#preguntas">Preguntas<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+<a class="btn btn-g btn-lg" href="#contacto">Pide tu demo gratis<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+</nav>
 
-<div class="hero">
-<div class="wrap">
+<main>
+<div class="hero" id="inicio">
+<div class="wrap hero-g">
 <div>
-<span class="eyebrow rv"><i></i>Páginas web para negocios de Huánuco</span>
-<h1 class="rv d1">Que tus clientes te encuentren en internet y te <em>escriban por WhatsApp</em>.</h1>
-<p class="lead rv d2">En nuByte hacemos páginas web modernas para negocios, a precio local y conectadas directo a tu WhatsApp. Te atiende directamente su fundador, Denis Tumbay, huanuqueño y estudiante de Economía en la PUCP.</p>
-<div class="cta rv d3">
-<a class="btn btn-t btn-lg" href="#contacto">Pide tu demo gratis<span class="arw"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
-<a class="btn btn-line btn-lg" href="#trabajos"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>Ver ejemplos</a>
+<span class="eyebrow"><i></i>Agencia digital · Páginas web para negocios de Huánuco</span>
+<h1>Que tus clientes te encuentren en internet y te <em>escriban por WhatsApp</em>.</h1>
+<p class="lead">En nuByte hacemos páginas web modernas para negocios, a precio local y conectadas directo a tu WhatsApp. Te atiende directamente su fundador, <b>Denis Tumbay</b>, huanuqueño y estudiante de Economía en la PUCP.</p>
+<div class="cta">
+<a class="btn btn-g btn-lg" href="#contacto">Pide tu demo gratis<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+<a class="btn btn-o btn-lg" href="#trabajos"><svg class="i" aria-hidden="true"><use href="#i-grid"/></svg>Ver trabajos</a>
 </div>
-<div class="mini-proof rv d3"><span>Demo gratis</span><span>Lista en días</span><span>Pagas 50% al inicio</span></div>
+<ul class="proof"><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Demo gratis</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Lista en días</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Pagas 50% al inicio</li></ul>
 </div>
-<div class="stack rv d2">
-<div class="bw s1"><div class="bar"><i></i><i></i><i></i><span>titangym-demo.vercel.app</span></div><img src="img/gym.jpg" alt="Página demo del gimnasio Titán Gym en un navegador"></div>
-<div class="bw s2"><div class="bar"><i></i><i></i><i></i><span>albadental-huanuco.vercel.app</span></div><img src="img/dental.jpg" alt="Página demo del consultorio Alba Dental en un navegador"></div>
-<div class="bw s3"><div class="bar"><i></i><i></i><i></i><span>huellitas-demo.vercel.app</span></div><img src="img/vet.jpg" alt="Página demo de la Veterinaria Huellitas en un navegador"></div>
-<div class="tag-float tf1"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></div><div><b>Citas por WhatsApp</b>Directo a tu celular</div></div>
-<div class="tag-float tf2"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></div><div><b>En Google Maps</b>Te encuentran fácil</div></div>
+<div class="up">
+<div class="show" id="show">
+<div class="bwin"><div class="bar"><i></i><i></i><i></i><span id="showUrl">nativa-demo.vercel.app</span></div>
+<div class="scr" id="showD">
+<img class="on" src="img/h-nativa-d.webp" width="1120" height="700" fetchpriority="high" alt="Página demo de Nativa, tienda de ropa, vista en computadora">
+<img data-src="img/h-titan-d.webp" width="1120" height="700" alt="Página demo de Titán Gym, vista en computadora">
+<img data-src="img/h-alba-d.webp" width="1120" height="700" alt="Página demo de Alba Dental, vista en computadora">
+<img data-src="img/h-filo-d.webp" width="1120" height="700" alt="Página demo de Filo Barber Studio, vista en computadora">
+<img data-src="img/h-huellitas-d.webp" width="1120" height="700" alt="Página demo de Veterinaria Huellitas, vista en computadora">
+</div></div>
+<div class="phone"><div class="scr" id="showM">
+<img class="on" src="img/h-nativa-m.webp" width="320" height="624" alt="La misma demo de Nativa vista en celular">
+<img data-src="img/h-titan-m.webp" width="320" height="624" alt="Titán Gym vista en celular">
+<img data-src="img/h-alba-m.webp" width="320" height="624" alt="Alba Dental vista en celular">
+<img data-src="img/h-filo-m.webp" width="320" height="624" alt="Filo Barber Studio vista en celular">
+<img data-src="img/h-huellitas-m.webp" width="320" height="624" alt="Veterinaria Huellitas vista en celular">
+</div></div>
+<div class="chip chip1"><span class="ic"><svg class="i" aria-hidden="true"><use href="#i-gauge"/></svg></span><div><span class="sc">94–100</span><br>Velocidad en Google</div></div>
+<div class="chip chip2"><span class="ic"><svg class="i" aria-hidden="true"><use href="#i-chat"/></svg></span><div><b>Pedido listo</b>Llega a tu WhatsApp</div></div>
+</div>
+<ul class="picker" id="picker" aria-label="Elige una demo para verla">
+<li><button type="button" aria-pressed="true" data-i="0">Nativa</button></li>
+<li><button type="button" aria-pressed="false" data-i="1">Titán Gym</button></li>
+<li><button type="button" aria-pressed="false" data-i="2">Alba Dental</button></li>
+<li><button type="button" aria-pressed="false" data-i="3">Filo Barber</button></li>
+<li><button type="button" aria-pressed="false" data-i="4">Huellitas</button></li>
+</ul>
 </div>
 </div>
-</div>
-
-<div class="inc">
-<div class="wrap">
-<div class="rv"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></span>Se ve perfecto en celular</div>
-<div class="rv d1"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></span>Formulario que llega a tu WhatsApp</div>
-<div class="rv d2"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>Ficha de Google Maps arreglada</div>
-<div class="rv d3"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8z"/></svg></span>Rápida y segura</div>
-<div class="rv d3"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4 2.5-2.5z"/></svg></span>Cambios cada mes</div>
+<div class="wrap inc">
+<ul>
+<li><span class="ic"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg></span>Se ve perfecto en celular</li>
+<li><span class="ic"><svg class="i" aria-hidden="true"><use href="#i-chat"/></svg></span>Formulario que llega a tu WhatsApp</li>
+<li><span class="ic"><svg class="i" aria-hidden="true"><use href="#i-pin"/></svg></span>Ficha de Google Maps arreglada</li>
+<li><span class="ic"><svg class="i" aria-hidden="true"><use href="#i-bolt"/></svg></span>Rápida y segura</li>
+<li><span class="ic"><svg class="i" aria-hidden="true"><use href="#i-wrench"/></svg></span>Cambios cada mes</li>
+</ul>
 </div>
 </div>
 
 <section id="trabajos">
 <div class="wrap">
 <span class="kicker rv">Trabajos</span>
-<h2 class="h2 rv d1">Así se vería la página de tu negocio</h2>
-<p class="sub rv d2">Ábrelas desde tu celular y prueba el formulario: el mensaje te llega listo por WhatsApp.</p>
+<h2 class="h2 rv d1">Así se vería la página de <em>tu negocio</em></h2>
+<p class="sub rv d2">Ábrelas desde tu celular y prueba el formulario: el mensaje te llega listo por WhatsApp. Cada una tiene una sección estrella pensada para su rubro.</p>
 <div class="works">
-<a class="w rv" href="https://huellitas-demo.vercel.app" target="_blank" rel="noopener"><div class="bw"><div class="bar"><i></i><i></i><i></i><span>huellitas-demo.vercel.app</span></div><div class="shot"><img loading="lazy" src="img/vet.jpg" alt="Captura de la página demo de Veterinaria Huellitas: servicios, urgencias y citas por WhatsApp"></div></div><div class="meta"><div><h3>Veterinaria Huellitas</h3><p>Servicios con precios, urgencias 24 h y citas por WhatsApp.</p></div><span class="go">Ver demo →</span></div></a>
-<a class="w rv d1" href="https://titangym-demo.vercel.app" target="_blank" rel="noopener"><div class="bw"><div class="bar"><i></i><i></i><i></i><span>titangym-demo.vercel.app</span></div><div class="shot"><img loading="lazy" src="img/gym.jpg" alt="Captura de la página demo de Titán Gym: planes, horario de clases y promociones"></div></div><div class="meta"><div><h3>Titán Gym</h3><p>Planes, horario de clases, promo con cuenta regresiva y clase gratis.</p></div><span class="go">Ver demo →</span></div></a>
-<a class="w rv" href="https://albadental-huanuco.vercel.app" target="_blank" rel="noopener"><div class="bw"><div class="bar"><i></i><i></i><i></i><span>albadental-huanuco.vercel.app</span></div><div class="shot"><img loading="lazy" src="img/dental.jpg" alt="Captura de la página demo de Alba Dental: tratamientos y agenda de citas"></div></div><div class="meta"><div><h3>Alba Dental</h3><p>Tratamientos con filtros, calculadora de cuotas y agenda de citas.</p></div><span class="go">Ver demo →</span></div></a>
-<a class="w rv" href="https://filobarber-demo.vercel.app" target="_blank" rel="noopener"><div class="bw"><div class="bar"><i></i><i></i><i></i><span>filobarber-demo.vercel.app</span></div><div class="shot"><img loading="lazy" src="img/barberia.jpg?v=4" alt="Captura de la página demo de Filo Barber Studio: precios, galería de cortes y reservas"></div></div><div class="meta"><div><h3>Filo Barber Studio</h3><p>Carta de precios, galería de cortes y reserva eligiendo barbero y hora libre.</p></div><span class="go">Ver demo →</span></div></a>
-<a class="w rv d1" href="https://nativa-demo.vercel.app" target="_blank" rel="noopener"><div class="bw"><div class="bar"><i></i><i></i><i></i><span>nativa-demo.vercel.app</span></div><div class="shot"><img loading="lazy" src="img/ropa.jpg" alt="Captura de la página demo de Nativa, tienda de ropa con catálogo y carrito"></div></div><div class="meta"><div><h3>Nativa · Tienda de ropa</h3><p>Catálogo con tallas, carrito de compras y pedido completo por WhatsApp.</p></div><span class="go">Ver demo →</span></div></a>
-<a class="w dark rv" href="https://cerojale.vercel.app" target="_blank" rel="noopener"><div class="bw"><div class="bar"><i></i><i></i><i></i><span>cerojale.vercel.app</span></div><div class="shot"><img loading="lazy" src="img/cerojale.jpg" alt="Captura de CeroJale, plataforma web con usuarios y pagos con Yape"></div></div><div class="meta"><div><h3>CeroJale <span class="pill">Proyecto propio</span></h3><p>Plataforma con usuarios, pagos con Yape y base de datos, en línea.</p></div><span class="go">Ver →</span></div></a>
+<article class="wk feat rv">
+<div class="stage" style="--st:#E9DFD2"><div class="bwin"><div class="bar"><i></i><i></i><i></i><span>nativa-demo.vercel.app</span></div><div class="scr"><img loading="lazy" src="img/w-nativa-d.webp" width="960" height="600" alt="Ficha de producto de Nativa: fotos de la prenda, colores, tallas con stock y botón para pedir por WhatsApp"></div></div><div class="phone"><div class="scr"><img loading="lazy" src="img/w-nativa-m.webp" width="320" height="624" alt="La ficha de producto de Nativa en celular"></div></div></div>
+<div class="wk-b"><span class="star"><svg class="i" aria-hidden="true"><use href="#i-tag"/></svg>Sección estrella: ficha de producto</span><h3>Nativa · Tienda de ropa</h3><p>Cada prenda con fotos, colores, tallas y stock por talla. El cliente arma su bolsa y te manda el pedido completo por WhatsApp.</p><a class="go" href="https://nativa-demo.vercel.app" target="_blank" rel="noopener">Ver demo en vivo<svg class="i" aria-hidden="true"><use href="#i-out"/></svg><span class="sr"> (se abre en otra pestaña)</span></a></div>
+</article>
+<article class="wk rv">
+<div class="stage" style="--st:#1C1E24"><div class="bwin"><div class="bar"><i></i><i></i><i></i><span>titangym-demo.vercel.app</span></div><div class="scr"><img loading="lazy" src="img/w-titan-d.webp" width="960" height="600" alt="Comparador de planes de Titán Gym: dos planes lado a lado con lo que incluye cada uno"></div></div><div class="phone"><div class="scr"><img loading="lazy" src="img/w-titan-m.webp" width="320" height="624" alt="El comparador de planes de Titán Gym en celular"></div></div></div>
+<div class="wk-b"><span class="star"><svg class="i" aria-hidden="true"><use href="#i-columns"/></svg>Sección estrella: comparador de planes</span><h3>Titán Gym</h3><p>El cliente elige dos planes y ve al toque en qué se diferencian. Además: horario de clases y clase gratis por WhatsApp.</p><a class="go" href="https://titangym-demo.vercel.app" target="_blank" rel="noopener">Ver demo en vivo<svg class="i" aria-hidden="true"><use href="#i-out"/></svg><span class="sr"> (se abre en otra pestaña)</span></a></div>
+</article>
+<article class="wk rv d1">
+<div class="stage" style="--st:#DCEEF5"><div class="bwin"><div class="bar"><i></i><i></i><i></i><span>albadental-huanuco.vercel.app</span></div><div class="scr"><img loading="lazy" src="img/w-alba-d.webp" width="960" height="600" alt="Antes y después de Alba Dental: una foto con una línea que se desliza para comparar"></div></div><div class="phone"><div class="scr"><img loading="lazy" src="img/w-alba-m.webp" width="320" height="624" alt="El antes y después de Alba Dental en celular"></div></div></div>
+<div class="wk-b"><span class="star"><svg class="i" aria-hidden="true"><use href="#i-sliders"/></svg>Sección estrella: antes y después</span><h3>Alba Dental</h3><p>Desliza la línea sobre la foto y mira el cambio de cada tratamiento. Además: calculadora de cuotas y agenda de citas.</p><a class="go" href="https://albadental-huanuco.vercel.app" target="_blank" rel="noopener">Ver demo en vivo<svg class="i" aria-hidden="true"><use href="#i-out"/></svg><span class="sr"> (se abre en otra pestaña)</span></a></div>
+</article>
+<article class="wk rv">
+<div class="stage" style="--st:#12261C"><div class="bwin"><div class="bar"><i></i><i></i><i></i><span>filobarber-demo.vercel.app</span></div><div class="scr"><img loading="lazy" src="img/w-filo-d.webp" width="960" height="600" alt="Catálogo de cortes de Filo Barber Studio con filtros por estilo y botón Lo quiero"></div></div><div class="phone"><div class="scr"><img loading="lazy" src="img/w-filo-m.webp" width="320" height="624" alt="El catálogo de cortes de Filo Barber en celular"></div></div></div>
+<div class="wk-b"><span class="star"><svg class="i" aria-hidden="true"><use href="#i-scissors"/></svg>Sección estrella: catálogo de cortes</span><h3>Filo Barber Studio</h3><p>Filtros por estilo y botón «Lo quiero»: el corte elegido pasa directo a la reserva, con barbero y hora libre.</p><a class="go" href="https://filobarber-demo.vercel.app" target="_blank" rel="noopener">Ver demo en vivo<svg class="i" aria-hidden="true"><use href="#i-out"/></svg><span class="sr"> (se abre en otra pestaña)</span></a></div>
+</article>
+<article class="wk rv d1">
+<div class="stage" style="--st:#F8E4D2"><div class="bwin"><div class="bar"><i></i><i></i><i></i><span>huellitas-demo.vercel.app</span></div><div class="scr"><img loading="lazy" src="img/w-huellitas-d.webp" width="960" height="600" alt="Citas de Veterinaria Huellitas: formulario para reservar y botón de emergencia 24 horas"></div></div><div class="phone"><div class="scr"><img loading="lazy" src="img/w-huellitas-m.webp" width="320" height="624" alt="El formulario de citas de Huellitas en celular, con el botón de emergencia"></div></div></div>
+<div class="wk-b"><span class="star"><svg class="i" aria-hidden="true"><use href="#i-calendar"/></svg>Sección estrella: citas y urgencias</span><h3>Veterinaria Huellitas</h3><p>Reserva de cita en un minuto por WhatsApp y botón de emergencia 24 h siempre a mano. Además: servicios con precios.</p><a class="go" href="https://huellitas-demo.vercel.app" target="_blank" rel="noopener">Ver demo en vivo<svg class="i" aria-hidden="true"><use href="#i-out"/></svg><span class="sr"> (se abre en otra pestaña)</span></a></div>
+</article>
+</div>
+<a class="mini rv" href="https://cerojale.vercel.app" target="_blank" rel="noopener"><img loading="lazy" src="img/cerojale.jpg" width="960" height="577" alt="Captura de CeroJale, plataforma web con usuarios y pagos con Yape"><div><b>CeroJale <span class="pill">Proyecto propio</span></b><small>Plataforma con usuarios, pagos con Yape y base de datos, en línea.</small></div><svg class="i" aria-hidden="true"><use href="#i-out"/></svg><span class="sr"> (se abre en otra pestaña)</span></a>
+</div>
+</section>
+
+<section id="nivel" class="dark">
+<div class="wrap">
+<span class="kicker rv">Calidad que puedes comprobar</span>
+<h2 class="h2 rv d1">Tu página, al nivel de <em>las grandes</em></h2>
+<p class="sub rv d2">Nada de testimonios inventados: estos son datos reales de las demos, y puedes medirlos tú mismo.</p>
+<div class="lv">
+<div class="t speed rv">
+<div>
+<span class="ic"><svg class="i" aria-hidden="true"><use href="#i-gauge"/></svg></span>
+<div class="big" style="margin-top:14px">94–100<small>en Google PageSpeed, en celular</small></div>
+<p style="margin-top:14px">La herramienta de Google que mide qué tan rápido carga una página. Una página lenta pierde clientes antes de que la vean.</p>
+<p class="note">Prueba de celular en PageSpeed Insights, diciembre de 2026. Toca una demo para medirla tú mismo.</p>
+</div>
+<ul class="gauges" id="gauges">
+<li><a href="https://pagespeed.web.dev/analysis?url=https%3A%2F%2Fnativa-demo.vercel.app%2F&amp;form_factor=mobile" target="_blank" rel="noopener"><span class="ring"><svg viewBox="0 0 80 80" aria-hidden="true"><circle class="bgc" cx="40" cy="40" r="36"/><circle class="fg" cx="40" cy="40" r="36" data-v="99"/></svg><b>99</b></span><span>Nativa</span><small>Medir<svg class="i" aria-hidden="true"><use href="#i-out"/></svg></small></a></li>
+<li><a href="https://pagespeed.web.dev/analysis?url=https%3A%2F%2Fhuellitas-demo.vercel.app%2F&amp;form_factor=mobile" target="_blank" rel="noopener"><span class="ring"><svg viewBox="0 0 80 80" aria-hidden="true"><circle class="bgc" cx="40" cy="40" r="36"/><circle class="fg" cx="40" cy="40" r="36" data-v="94"/></svg><b>94</b></span><span>Huellitas</span><small>Medir<svg class="i" aria-hidden="true"><use href="#i-out"/></svg></small></a></li>
+<li><a href="https://pagespeed.web.dev/analysis?url=https%3A%2F%2Ftitangym-demo.vercel.app%2F&amp;form_factor=mobile" target="_blank" rel="noopener"><span class="ring"><svg viewBox="0 0 80 80" aria-hidden="true"><circle class="bgc" cx="40" cy="40" r="36"/><circle class="fg" cx="40" cy="40" r="36" data-v="98"/></svg><b>98</b></span><span>Titán Gym</span><small>Medir<svg class="i" aria-hidden="true"><use href="#i-out"/></svg></small></a></li>
+<li><a href="https://pagespeed.web.dev/analysis?url=https%3A%2F%2Falbadental-huanuco.vercel.app%2F&amp;form_factor=mobile" target="_blank" rel="noopener"><span class="ring"><svg viewBox="0 0 80 80" aria-hidden="true"><circle class="bgc" cx="40" cy="40" r="36"/><circle class="fg" cx="40" cy="40" r="36" data-v="99"/></svg><b>99</b></span><span>Alba Dental</span><small>Medir<svg class="i" aria-hidden="true"><use href="#i-out"/></svg></small></a></li>
+<li><a href="https://pagespeed.web.dev/analysis?url=https%3A%2F%2Ffilobarber-demo.vercel.app%2F&amp;form_factor=mobile" target="_blank" rel="noopener"><span class="ring"><svg viewBox="0 0 80 80" aria-hidden="true"><circle class="bgc" cx="40" cy="40" r="36"/><circle class="fg" cx="40" cy="40" r="36" data-v="100"/></svg><b>100</b></span><span>Filo Barber</span><small>Medir<svg class="i" aria-hidden="true"><use href="#i-out"/></svg></small></a></li>
+</ul>
+</div>
+<div class="t half rv">
+<span class="ic"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg></span>
+<h3>Se ve perfecta en celular</h3>
+<p>Casi todos tus clientes te van a ver desde el celular. Por eso cada página se diseña primero para el teléfono.</p>
+<ul class="ticks">
+<li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Probada en pantallas de 375 px, sin nada cortado</li>
+<li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Menú de celular y botones grandes para el dedo</li>
+<li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Botón de WhatsApp siempre a la mano</li>
+</ul>
+</div>
+<div class="t half rv d1">
+<span class="ic"><svg class="i" aria-hidden="true"><use href="#i-share"/></svg></span>
+<h3>Vista previa con foto en WhatsApp</h3>
+<p>Cuando compartes tu página, sale con foto, nombre y descripción, no como un enlace pelado.</p>
+<div class="wa-mock">
+<span class="mock-lab">Así se ve al compartir la demo de Filo Barber:</span>
+<div class="bub"><div class="pv"><img loading="lazy" src="img/wa-filo.webp" width="600" height="315" alt="Imagen de vista previa de Filo Barber Studio"><div><b>Filo Barber Studio — Huánuco</b><small>Cortes, fades y barba. Precios claros y reserva tu turno por WhatsApp, sin colas.</small><em>filobarber-demo.vercel.app</em></div></div><div class="lk">https://filobarber-demo.vercel.app</div><span class="tm">10:24</span></div>
+</div>
+</div>
+<div class="t half rv d2">
+<span class="ic"><svg class="i" aria-hidden="true"><use href="#i-pin"/></svg></span>
+<h3>Ficha de Google Maps</h3>
+<p>Arreglo tu ficha para que te encuentren cuando buscan tu rubro en Huánuco, con todo lo que el cliente necesita para llegar o escribirte.</p>
+<ul class="ticks">
+<li><svg class="i" aria-hidden="true"><use href="#i-clock"/></svg>Dirección y horario correctos</li>
+<li><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg>Fotos de tu local y tus trabajos</li>
+<li><svg class="i" aria-hidden="true"><use href="#i-chat"/></svg>Tu WhatsApp y tu teléfono</li>
+<li><svg class="i" aria-hidden="true"><use href="#i-link"/></svg>Enlace directo a tu página</li>
+</ul>
+</div>
 </div>
 </div>
 </section>
 
-<section class="white">
+<section class="soft">
 <div class="wrap">
 <span class="kicker rv">Por qué trabajar conmigo</span>
-<h2 class="h2 rv d1">Una página que te trae clientes</h2>
+<h2 class="h2 rv d1">Una página que te trae <em>clientes</em></h2>
 <p class="sub rv d2">No solo se ve bonita: está pensada para que más personas te encuentren y te escriban.</p>
 <div class="reasons">
 <div class="r rv"><div class="n">01</div><h3>Entiendo tu negocio</h3><p>Estudio Economía en la PUCP. Antes de diseñar, analizo qué necesita tu negocio para vender más.</p></div>
@@ -301,56 +592,48 @@ section{padding:66px 0}
 
 <section id="sobre-mi">
 <div class="wrap me">
-<div class="me-card rv">
-<div class="me-ph" aria-label="Foto de Denis Tumbay"><span>DT</span></div>
-<div class="me-id"><b>Denis Tumbay Ponce</b><span>Fundador de nuByte · Huánuco y Lima</span></div>
-<div class="me-links"><a href="#trabajos">Ver mis trabajos</a><a href="#contacto">Escríbeme</a></div>
-</div>
+<!-- FOTO: para poner tu foto real, guárdala como img/foto-denis.jpg (vertical 4:5, por ejemplo 800 x 1000, menos de 300 KB) y reemplaza el archivo. -->
+<figure class="me-ph rv"><img loading="lazy" src="img/foto-denis.jpg" width="800" height="1000" alt="Denis Tumbay Ponce, fundador de nuByte"><figcaption><b>Denis Tumbay Ponce</b><span>Fundador de nuByte · Huánuco y Lima</span></figcaption></figure>
 <div>
 <span class="kicker rv">Sobre mí</span>
-<h2 class="h2 rv d1">Quién está detrás de nuByte</h2>
-<p class="me-txt rv d2">Soy de Huánuco y estudio <b>Economía en la PUCP</b>. Desde el colegio participo en programas de <b>emprendimiento</b>, y fundé <b>nuByte</b> para ayudar a negocios a conseguir más clientes con páginas web profesionales. No solo diseño: pienso en cómo tu página te ayuda a vender.</p>
-<div class="logros">
-<div class="lg rv"><span class="li"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9l10-5 10 5-10 5-10-5z"/><path d="M6 11v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/><path d="M22 9v6"/></svg></span><b>Economía · PUCP</b><small>Pontificia Universidad Católica del Perú</small></div>
-<div class="lg rv d1"><span class="li"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg></span><b>Bachillerato Internacional</b><small>Egresado de colegio IB</small></div>
-<div class="lg rv d2"><span class="li"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 15c-1.5 1.3-2 4-2 6 2 0 4.7-.5 6-2"/><path d="M9 15l-3-3c1-3.5 4-8 12-9-.9 8-5.5 11-9 12z"/><circle cx="15" cy="9" r="1.5"/></svg></span><b>Junior Achievement Perú</b><small>“La Compañía” 2022 · “JA School Startup” 2023</small></div>
-<div class="lg rv"><span class="li"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 6-6"/><path d="M16 8h4v4"/></svg></span><b>Inversionista 2.0</b><small>Concurso de la Universidad del Pacífico, 2023</small></div>
-<div class="lg rv d1"><span class="li"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h13v16H6a2 2 0 0 1-2-2V4z"/><path d="M17 8h3v10a2 2 0 0 1-2 2"/><path d="M8 8h5M8 12h5M8 16h3"/></svg></span><b>Autor publicado</b><small>Artículo de investigación en la revista del JNE</small></div>
-<div class="lg rv d2"><span class="li"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M8 20h8M12 16v4M7 9h6M7 12h4"/></svg></span><b>Tutor verificado · Epsilon Academy</b><small>Nivel Plata: identidad, formación y Certificado Único Laboral validados</small></div>
+<h2 class="h2 rv d1">Quién está detrás de <em>nuByte</em></h2>
+<p class="me-txt rv d2">Soy huanuqueño y estudio <b>Economía en la PUCP</b>. Fundé nuByte para que los negocios de Huánuco consigan más clientes con una página web profesional. No solo diseño: pienso en cómo tu página te ayuda a vender.</p>
+<div class="facts">
+<div class="fact rv"><span class="ic"><svg class="i" aria-hidden="true"><use href="#i-cap"/></svg></span><div><b>Economía · PUCP</b><small>Pontificia Universidad Católica del Perú</small></div></div>
+<div class="fact rv d1"><span class="ic"><svg class="i" aria-hidden="true"><use href="#i-rocket"/></svg></span><div><b>Junior Achievement Perú</b><small>“La Compañía” 2022 · “JA School Startup” 2023</small></div></div>
+<a class="cert rv" href="https://academy.claude.com/verify/92716046cf53af8478142313d838f874" target="_blank" rel="noopener"><img loading="lazy" src="img/cert-claude-101.jpg?v=2" width="104" height="80" alt="Certificado Claude 101 de Claude Academy"><div><b>Claude 101</b><small>Claude Academy · Anthropic · Dic. 2026</small><span>Verificar certificado<svg class="i" aria-hidden="true"><use href="#i-out"/></svg></span></div></a>
+<a class="cert rv d1" href="https://academy.claude.com/verify/3eba84b9e0b6a13645abd2ed9547354e" target="_blank" rel="noopener"><img loading="lazy" src="img/cert-claude-code-101.jpg" width="104" height="80" alt="Certificado Claude Code 101 de Claude Academy"><div><b>Claude Code 101</b><small>Claude Academy · Anthropic · Dic. 2026</small><span>Verificar certificado<svg class="i" aria-hidden="true"><use href="#i-out"/></svg></span></div></a>
 </div>
-<div class="certs rv"><span class="tl">Certificaciones</span><div class="cgrid">
-<a class="cert" href="https://academy.claude.com/verify/92716046cf53af8478142313d838f874" target="_blank" rel="noopener"><img loading="lazy" src="img/cert-claude-101.jpg?v=2" alt="Certificado Claude 101 de Claude Academy"><div><b>Claude 101</b><small>Anthropic · Dic. 2026</small><span>Verificar certificado ↗</span></div></a>
-<a class="cert" href="https://academy.claude.com/verify/3eba84b9e0b6a13645abd2ed9547354e" target="_blank" rel="noopener"><img loading="lazy" src="img/cert-claude-code-101.jpg" alt="Certificado Claude Code 101 de Claude Academy"><div><b>Claude Code 101</b><small>Anthropic · Dic. 2026</small><span>Verificar certificado ↗</span></div></a>
-</div></div>
-<div class="tools rv"><span class="tl">Con qué trabajo:</span><span>HTML y CSS</span><span>GitHub</span><span>Vercel</span><span>Supabase</span><span>Inteligencia artificial (Claude)</span></div>
+<div class="me-cta rv"><a class="btn btn-k" href="#contacto">Escríbeme<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a><a class="btn btn-l" href="#trabajos">Ver mis trabajos</a></div>
 </div>
 </div>
 </section>
 
-<section id="planes">
+<section id="planes" class="soft">
 <div class="wrap">
 <span class="kicker rv">Planes</span>
-<h2 class="h2 rv d1">Precios claros, sin sorpresas</h2>
-<p class="sub rv d2">Pagas una vez por la página y una cuota mensual pequeña por el mantenimiento. <b style="color:var(--t)">Precios de lanzamiento</b> para los primeros negocios de Huánuco.</p>
+<h2 class="h2 rv d1">Precios claros, <em>sin sorpresas</em></h2>
+<p class="sub rv d2">Pagas una vez por la página y una cuota mensual pequeña por el mantenimiento. <b style="color:var(--k)">Precios de lanzamiento</b> para los primeros negocios de Huánuco.</p>
 <div class="plans">
-<div class="p rv"><div class="tg">Para empezar</div><h3>Básico</h3><div class="pr"><b>S/ 199</b> <span>pago único · + S/ 25 al mes</span></div><p class="for">Para negocios que recién quieren aparecer bien en internet.</p><ul><li>Arreglo de tu ficha de Google Maps</li><li>Página sencilla de una sección</li><li>Botón de WhatsApp</li><li>Ubicación y horarios</li></ul><a class="btn btn-line" href="#contacto">Lo quiero<span class="arw sm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></div>
-<div class="p hot rv d1"><div class="tg">Recomendado</div><h3>Estándar</h3><div class="pr"><b>S/ 499</b> <span>pago único · + S/ 40 al mes</span></div><p class="for">Para negocios conocidos que quieren verse profesionales.</p><ul><li>Web de 3 a 5 secciones con fotos</li><li>Tus servicios o catálogo con precios</li><li>Formulario que llega a tu WhatsApp</li><li>Ficha de Google Maps</li></ul><a class="btn btn-t" href="#contacto">Lo quiero<span class="arw sm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></div>
-<div class="p rv d2"><div class="tg">Completo</div><h3>Profesional</h3><div class="pr"><b>S/ 899</b> <span>pago único · + S/ 60 al mes</span></div><p class="for">Para negocios que reciben citas o reservas.</p><ul><li>Web profesional completa</li><li>Citas o reservas en línea</li><li>Galería de fotos y opiniones</li><li>Mantenimiento y cambios cada mes</li></ul><a class="btn btn-line" href="#contacto">Lo quiero<span class="arw sm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></div>
+<div class="p rv"><div class="tg">Para empezar</div><h3>Básico</h3><div class="pr"><b>S/ 199</b> <span>pago único · + S/ 25 al mes</span></div><p class="for">Para negocios que recién quieren aparecer bien en internet.</p><ul><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Arreglo de tu ficha de Google Maps</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Página sencilla de una sección</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Botón de WhatsApp</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Ubicación y horarios</li></ul><a class="btn btn-l" href="#contacto">Lo quiero<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+<div class="p hot rv d1"><span class="flag">El más pedido</span><div class="tg">Recomendado</div><h3>Estándar</h3><div class="pr"><b>S/ 499</b> <span>pago único · + S/ 40 al mes</span></div><p class="for">Para negocios conocidos que quieren verse profesionales.</p><ul><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Web de 3 a 5 secciones con fotos</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Tus servicios o catálogo con precios</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Formulario que llega a tu WhatsApp</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Ficha de Google Maps</li></ul><a class="btn btn-g" href="#contacto">Lo quiero<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+<div class="p rv d2"><div class="tg">Completo</div><h3>Profesional</h3><div class="pr"><b>S/ 899</b> <span>pago único · + S/ 60 al mes</span></div><p class="for">Para negocios que reciben citas o reservas.</p><ul><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Web profesional completa</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Citas o reservas en línea</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Galería de fotos y opiniones</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Mantenimiento y cambios cada mes</li></ul><a class="btn btn-l" href="#contacto">Lo quiero<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
 </div>
 <div class="cmp rv">
 <h3>Compara los planes</h3>
+<p class="swipe"><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg>Desliza la tabla para ver los 3 planes</p>
 <div class="tscroll"><table>
-<tr><th></th><th>Básico</th><th class="hl">Estándar</th><th>Profesional</th></tr>
-<tr><td>Ficha de Google Maps arreglada</td><td>✓</td><td class="hl">✓</td><td>✓</td></tr>
-<tr><td>Botón de WhatsApp</td><td>✓</td><td class="hl">✓</td><td>✓</td></tr>
-<tr><td>Se ve perfecto en celular</td><td>✓</td><td class="hl">✓</td><td>✓</td></tr>
+<tr><th scope="col"><span class="sr">Qué incluye</span></th><th scope="col">Básico</th><th scope="col" class="hl">Estándar</th><th scope="col">Profesional</th></tr>
+<tr><td>Ficha de Google Maps arreglada</td><td><svg class="i y" role="img" aria-label="Incluido"><use href="#i-check"/></svg></td><td class="hl"><svg class="i y" role="img" aria-label="Incluido"><use href="#i-check"/></svg></td><td><svg class="i y" role="img" aria-label="Incluido"><use href="#i-check"/></svg></td></tr>
+<tr><td>Botón de WhatsApp</td><td><svg class="i y" role="img" aria-label="Incluido"><use href="#i-check"/></svg></td><td class="hl"><svg class="i y" role="img" aria-label="Incluido"><use href="#i-check"/></svg></td><td><svg class="i y" role="img" aria-label="Incluido"><use href="#i-check"/></svg></td></tr>
+<tr><td>Se ve perfecto en celular</td><td><svg class="i y" role="img" aria-label="Incluido"><use href="#i-check"/></svg></td><td class="hl"><svg class="i y" role="img" aria-label="Incluido"><use href="#i-check"/></svg></td><td><svg class="i y" role="img" aria-label="Incluido"><use href="#i-check"/></svg></td></tr>
 <tr><td>Secciones de la página</td><td>1</td><td class="hl">3 a 5</td><td>6 o más</td></tr>
-<tr><td>Servicios con precios</td><td>—</td><td class="hl">✓</td><td>✓</td></tr>
+<tr><td>Servicios con precios</td><td><svg class="i n" role="img" aria-label="No incluido"><use href="#i-minus"/></svg></td><td class="hl"><svg class="i y" role="img" aria-label="Incluido"><use href="#i-check"/></svg></td><td><svg class="i y" role="img" aria-label="Incluido"><use href="#i-check"/></svg></td></tr>
 <tr><td>Fotos de tu negocio</td><td>Hasta 3</td><td class="hl">Galería</td><td>Galería grande</td></tr>
-<tr><td>Formulario que llega a tu WhatsApp</td><td>—</td><td class="hl">✓</td><td>✓</td></tr>
-<tr><td>Sistema de citas: el cliente elige día y hora libres</td><td>—</td><td class="hl">—</td><td>✓</td></tr>
-<tr><td>Panel privado para ver tus citas</td><td>—</td><td class="hl">—</td><td>✓</td></tr>
-<tr><td>Opiniones reales de Google</td><td>—</td><td class="hl">—</td><td>✓</td></tr>
+<tr><td>Formulario que llega a tu WhatsApp</td><td><svg class="i n" role="img" aria-label="No incluido"><use href="#i-minus"/></svg></td><td class="hl"><svg class="i y" role="img" aria-label="Incluido"><use href="#i-check"/></svg></td><td><svg class="i y" role="img" aria-label="Incluido"><use href="#i-check"/></svg></td></tr>
+<tr><td>Sistema de citas: el cliente elige día y hora libres</td><td><svg class="i n" role="img" aria-label="No incluido"><use href="#i-minus"/></svg></td><td class="hl"><svg class="i n" role="img" aria-label="No incluido"><use href="#i-minus"/></svg></td><td><svg class="i y" role="img" aria-label="Incluido"><use href="#i-check"/></svg></td></tr>
+<tr><td>Panel privado para ver tus citas</td><td><svg class="i n" role="img" aria-label="No incluido"><use href="#i-minus"/></svg></td><td class="hl"><svg class="i n" role="img" aria-label="No incluido"><use href="#i-minus"/></svg></td><td><svg class="i y" role="img" aria-label="Incluido"><use href="#i-check"/></svg></td></tr>
+<tr><td>Opiniones reales de Google</td><td><svg class="i n" role="img" aria-label="No incluido"><use href="#i-minus"/></svg></td><td class="hl"><svg class="i n" role="img" aria-label="No incluido"><use href="#i-minus"/></svg></td><td><svg class="i y" role="img" aria-label="Incluido"><use href="#i-check"/></svg></td></tr>
 <tr><td>Rondas de cambios antes de publicar</td><td>1</td><td class="hl">2</td><td>3</td></tr>
 <tr><td>Cambios al mes incluidos en la cuota</td><td>1</td><td class="hl">2</td><td>3</td></tr>
 <tr><td>Tiempo de entrega</td><td>2 a 3 días</td><td class="hl">5 a 7 días</td><td>10 a 15 días</td></tr>
@@ -362,70 +645,91 @@ section{padding:66px 0}
 </div>
 </section>
 
-<section id="como" class="white">
+<section id="como">
 <div class="wrap">
 <span class="kicker rv">Cómo trabajo</span>
-<h2 class="h2 rv d1">De la idea a tu página en días</h2>
+<h2 class="h2 rv d1">De la idea a tu página <em>en días</em></h2>
 <p class="sub rv d2">Tú solo me cuentas de tu negocio. Yo me encargo del resto.</p>
-<div class="steps">
-<div class="st rv"><div class="c">1</div><h3>Conversamos</h3><p>Me cuentas de tu negocio por WhatsApp o en persona.</p></div>
-<div class="st rv d1"><div class="c">2</div><h3>Te muestro una demo</h3><p>Preparo una muestra de tu página con tu nombre, gratis.</p></div>
-<div class="st rv d2"><div class="c">3</div><h3>La terminamos juntos</h3><p>Ajustamos textos, fotos y colores hasta que te guste.</p></div>
-<div class="st rv d3"><div class="c">4</div><h3>La publico</h3><p>Tu página queda en internet y yo me encargo del mantenimiento.</p></div>
-</div>
-</div>
-</section>
-
-<section id="garantia" style="padding-bottom:0">
-<div class="wrap">
-<div class="guar rv">
-<div class="shield"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6l8-3z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></div>
+<ol class="steps">
+<li class="st rv"><div class="c">1</div><h3>Conversamos</h3><p>Me cuentas de tu negocio por WhatsApp o en persona.</p></li>
+<li class="st rv d1"><div class="c">2</div><h3>Te muestro una demo</h3><p>Preparo una muestra de tu página con tu nombre, gratis.</p></li>
+<li class="st rv d2"><div class="c">3</div><h3>La terminamos juntos</h3><p>Ajustamos textos, fotos y colores hasta que te guste.</p></li>
+<li class="st rv d3"><div class="c">4</div><h3>La publico</h3><p>Tu página queda en internet y yo me encargo del mantenimiento.</p></li>
+</ol>
+<div class="guar rv" id="garantia" style="margin-top:70px">
+<div class="shield"><svg class="i" aria-hidden="true"><use href="#i-shield"/></svg></div>
 <div><h2>Mi garantía</h2><p>Te muestro la demo de tu página <b>gratis</b>. Si te gusta, pagas 50% para empezar y 50% al entregar. El primer mes de mantenimiento va de regalo.</p></div>
 </div>
 </div>
 </section>
 
-<section id="preguntas">
+<section id="preguntas" class="soft">
 <div class="wrap" style="max-width:860px">
 <span class="kicker rv">Preguntas</span>
-<h2 class="h2 rv d1" style="margin-bottom:30px">Preguntas frecuentes</h2>
+<h2 class="h2 rv d1" style="margin-bottom:34px">Preguntas frecuentes</h2>
 <div class="rv d2">
-<details><summary>¿Cuánto demora en estar lista?</summary><p>Normalmente entre 5 y 7 días desde que me envías tus datos y fotos. La demo gratis te la muestro en 1 o 2 días.</p></details>
-<details><summary>¿Qué necesito darte?</summary><p>El nombre de tu negocio, tu logo (si tienes), algunas fotos, tus servicios con precios, tu horario y tu número de WhatsApp. Si no tienes fotos buenas, te ayudo a resolverlo.</p></details>
-<details><summary>¿Necesito saber de computación?</summary><p>No. Yo me encargo de todo: diseño, publicación y mantenimiento. Si quieres cambiar algo, solo me escribes por WhatsApp.</p></details>
-<details><summary>¿Qué incluye la cuota mensual?</summary><p>Que tu página siga en internet, cambios de precios, fotos o promociones, y que todo funcione bien. El primer mes es gratis.</p></details>
-<details><summary>¿Puedo tener mi propio dominio, como minegocio.com?</summary><p>Sí. Te ayudo a comprarlo y lo conecto a tu página. El dominio cuesta aparte, más o menos S/ 50 al año.</p></details>
+<details><summary>¿Cuánto demora en estar lista?<span class="pm" aria-hidden="true"></span></summary><p>Normalmente entre 5 y 7 días desde que me envías tus datos y fotos. La demo gratis te la muestro en 1 o 2 días.</p></details>
+<details><summary>¿Qué necesito darte?<span class="pm" aria-hidden="true"></span></summary><p>El nombre de tu negocio, tu logo (si tienes), algunas fotos, tus servicios con precios, tu horario y tu número de WhatsApp. Si no tienes fotos buenas, te ayudo a resolverlo.</p></details>
+<details><summary>¿Necesito saber de computación?<span class="pm" aria-hidden="true"></span></summary><p>No. Yo me encargo de todo: diseño, publicación y mantenimiento. Si quieres cambiar algo, solo me escribes por WhatsApp.</p></details>
+<details><summary>¿Qué incluye la cuota mensual?<span class="pm" aria-hidden="true"></span></summary><p>Que tu página siga en internet, cambios de precios, fotos o promociones, y que todo funcione bien. El primer mes es gratis.</p></details>
+<details><summary>¿Puedo tener mi propio dominio, como minegocio.com?<span class="pm" aria-hidden="true"></span></summary><p>Sí. Te ayudo a comprarlo y lo conecto a tu página. El dominio cuesta aparte, más o menos S/ 50 al año.</p></details>
 </div>
 </div>
 </section>
 
-<section id="contacto" style="padding-top:0">
+<section id="contacto" class="soft" style="padding-top:0">
 <div class="wrap">
 <div class="contact rv">
-<div style="position:relative;z-index:1"><h2>¿Hablamos?</h2><p>Escríbeme por WhatsApp y te preparo una demo de tu página, gratis y sin compromiso.</p></div>
-<div class="btns">
-<a class="btn btn-wa" href="https://wa.me/51900202072?text=Hola%20nuByte%2C%20quiero%20una%20demo%20de%20p%C3%A1gina%20web%20para%20mi%20negocio"><svg viewBox="0 0 32 32"><path d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.2.6 4.4 1.7 6.3L3 29l7.3-1.9c1.8 1 3.8 1.5 5.8 1.5 7 0 12.7-5.6 12.7-12.6S23 3 16 3z"/></svg>Escribir por WhatsApp</a>
-</div>
+<div><h2>¿Hablamos?</h2><p>Escríbeme por WhatsApp y te preparo una demo de tu página, gratis y sin compromiso.</p></div>
+<a class="btn btn-g btn-lg btn-wa" href="https://wa.me/51900202072?text=Hola%20nuByte%2C%20quiero%20una%20demo%20de%20p%C3%A1gina%20web%20para%20mi%20negocio"><svg class="wa" aria-hidden="true"><use href="#i-wa"/></svg>Escribir por WhatsApp</a>
 </div>
 </div>
 </section>
+</main>
 
 <footer>
-<div class="wrap"><span>© 2026 nuByte · Agencia digital · Huánuco, Perú</span><span class="legal"><a href="/privacidad.html">Política de privacidad</a><a href="/terminos.html">Términos del servicio</a></span><span>WhatsApp 900 202 072</span></div>
+<div class="wrap"><img src="img/nubyte-logo-blanco.svg" alt="nuByte · Agencia digital" width="109" height="30" loading="lazy"><span>© 2026 nuByte · Agencia digital · Huánuco, Perú</span><span class="legal"><a href="/privacidad.html">Política de privacidad</a><a href="/terminos.html">Términos del servicio</a><a href="https://wa.me/51900202072?text=Hola%20nuByte%2C%20quiero%20una%20demo%20de%20p%C3%A1gina%20web%20para%20mi%20negocio">WhatsApp 900 202 072</a></span></div>
 </footer>
 
-<a class="wa-float" aria-label="Escribir por WhatsApp" href="https://wa.me/51900202072?text=Hola%20nuByte%2C%20quiero%20una%20demo%20de%20p%C3%A1gina%20web%20para%20mi%20negocio">
-<svg viewBox="0 0 32 32"><path d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.2.6 4.4 1.7 6.3L3 29l7.3-1.9c1.8 1 3.8 1.5 5.8 1.5 7 0 12.7-5.6 12.7-12.6S23 3 16 3zm0 23.1c-1.9 0-3.7-.5-5.3-1.4l-.4-.2-4.3 1.1 1.2-4.2-.3-.4c-1-1.7-1.5-3.6-1.5-5.5C5.4 9.8 10.2 5.1 16 5.1s10.6 4.7 10.6 10.5S21.8 26.1 16 26.1zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1c-.3-.2-1.3-.5-2.5-1.6-.9-.8-1.6-1.8-1.7-2.1s0-.5.1-.6l.5-.6c.2-.2.2-.4.3-.6s0-.4 0-.6-.7-1.7-1-2.3c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4s-1.2 1.1-1.2 2.7 1.2 3.1 1.3 3.3c.2.2 2.3 3.5 5.6 4.9.8.3 1.4.5 1.9.7.8.2 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.7-.4z"/></svg>
-</a>
+<a class="wa-float" aria-label="Escribir por WhatsApp" href="https://wa.me/51900202072?text=Hola%20nuByte%2C%20quiero%20una%20demo%20de%20p%C3%A1gina%20web%20para%20mi%20negocio"><svg aria-hidden="true"><use href="#i-wa"/></svg></a>
 
 <script>
-var hd=document.getElementById('hd');
+var hd=document.getElementById('hd'),RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
 addEventListener('scroll',function(){hd.classList.toggle('scrolled',scrollY>10)},{passive:true});
+/* menú de celular */
+var bg=document.getElementById('burger'),mn=document.getElementById('mnav');
+function menu(v){bg.setAttribute('aria-expanded',v);bg.setAttribute('aria-label',v?'Cerrar menú':'Abrir menú');document.body.classList.toggle('lock',v);
+if(v){mn.hidden=false;requestAnimationFrame(function(){mn.classList.add('on')});setTimeout(function(){mn.querySelector('a').focus()},60)}
+else{mn.classList.remove('on');setTimeout(function(){if(!mn.classList.contains('on'))mn.hidden=true},300)}}
+bg.onclick=function(){menu(bg.getAttribute('aria-expanded')!=='true')};
+mn.addEventListener('click',function(e){if(e.target.closest('a'))menu(false)});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&bg.getAttribute('aria-expanded')==='true'){menu(false);bg.focus()}});
+addEventListener('resize',function(){if(innerWidth>1060&&bg.getAttribute('aria-expanded')==='true')menu(false)});
+/* aparición al bajar */
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
 document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
-</script>
-<script>
-if(/[?&]static/.test(location.search)){addEventListener('load',function(){document.querySelectorAll('.rv').forEach(function(e){e.classList.add('in')});document.querySelectorAll('.cnt').forEach(function(e){var v=+e.dataset.to;e.textContent=(e.dataset.pre||'')+v.toLocaleString('es-PE')+(e.dataset.suf||'')})});document.querySelectorAll('img[loading=lazy]').forEach(function(i){i.loading='eager'})}
+/* velocímetros */
+var gio=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.querySelectorAll('.fg').forEach(function(c){c.style.strokeDashoffset=(226.2*(1-c.dataset.v/100)).toFixed(1)});gio.unobserve(e.target)}})},{threshold:.3});
+gio.observe(document.getElementById('gauges'));
+/* demos del inicio */
+(function(){var urls=['nativa-demo.vercel.app','titangym-demo.vercel.app','albadental-huanuco.vercel.app','filobarber-demo.vercel.app','huellitas-demo.vercel.app'];
+var D=document.querySelectorAll('#showD img'),M=document.querySelectorAll('#showM img'),B=document.querySelectorAll('#picker button'),u=document.getElementById('showUrl'),cur=0,t,show=document.getElementById('show');
+function ver(i){[D,M].forEach(function(L){L.forEach(function(im,k){im.classList.toggle('on',k===i)})});B.forEach(function(b,k){b.setAttribute('aria-pressed',k===i)});u.textContent=urls[i];cur=i}
+function auto(){clearInterval(t);if(!RM)t=setInterval(function(){ver((cur+1)%urls.length)},4500)}
+B.forEach(function(b){b.onclick=function(){ver(+b.dataset.i);auto()}});
+show.addEventListener('mouseenter',function(){clearInterval(t)});show.addEventListener('mouseleave',auto);
+addEventListener('load',function(){setTimeout(function(){document.querySelectorAll('#show img[data-src]').forEach(function(im){im.src=im.dataset.src;im.removeAttribute('data-src')});auto()},300)});
+})();
+/* anclas: la sección aterriza con su título visible bajo el menú fijo, aunque carguen fotos en el camino */
+(function(){
+function H(){return hd.getBoundingClientRect().bottom+16}
+function ir(el){var beh=RM?'auto':'smooth',n=0,last=-1,quieto=0,t0=Date.now();
+function y(){var m=Math.max(parseFloat(getComputedStyle(el).scrollMarginTop)||0,H());return Math.max(0,Math.round(el.getBoundingClientRect().top+scrollY-m))}
+scrollTo({top:y(),behavior:beh});
+var t=setInterval(function(){if(Math.abs(scrollY-last)<1){if(++quieto>=2){if(Math.abs(y()-scrollY)>3&&n<5){n++;quieto=0;scrollTo({top:y(),behavior:beh})}else clearInterval(t)}}else quieto=0;last=scrollY;if(Date.now()-t0>7000)clearInterval(t)},120)}
+document.addEventListener('click',function(e){if(e.defaultPrevented||e.button||e.metaKey||e.ctrlKey)return;var a=e.target.closest('a[href^="#"]');if(!a)return;var id=a.getAttribute('href');if(id.length<2)return;var el;try{el=document.querySelector(id)}catch(_){return}if(!el)return;e.preventDefault();history.pushState(null,'',id);requestAnimationFrame(function(){ir(el)})});
+})();
+if(/[?&]static/.test(location.search)){addEventListener('load',function(){document.querySelectorAll('.rv').forEach(function(e){e.classList.add('in')})});document.querySelectorAll('img[loading=lazy]').forEach(function(i){i.loading='eager'})}
 </script>
 </body>
 </html>
