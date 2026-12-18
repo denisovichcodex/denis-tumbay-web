@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#111111">
 <title>nuByte — Agencia digital en Huánuco · Páginas web para negocios</title>
-<meta name="description" content="nuByte, agencia digital en Huánuco: páginas web modernas para negocios, conectadas a tu WhatsApp. Te muestro una demo gratis.">
+<meta name="description" content="nuByte, agencia digital en Huánuco: páginas web modernas para negocios, conectadas a tu WhatsApp. Prueba las demos y pide la tuya gratis.">
 <link rel="canonical" href="https://denis-tumbay-web.vercel.app/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="nuByte">
@@ -31,7 +31,8 @@
 @font-face{font-family:"Archivo Black";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/archivo-black-latin.woff2) format("woff2")}
 @font-face{font-family:Inter;font-style:normal;font-weight:400 600;font-display:swap;src:url(fonts/inter-latin.woff2) format("woff2")}
 @font-face{font-family:"Inter Fallback";src:local("Arial"),local("Roboto");size-adjust:107%;ascent-override:90%;descent-override:22.5%;line-gap-override:0%}
-:root{--k:#111111;--k2:#1B1B1B;--k3:#262626;--g:#1DB954;--g2:#19A84B;--gi:#0E7A36;--gt:#E8F8EE;--w:#FFFFFF;--bg:#F5F5F2;--line:#E6E6E1;--mut:#5C5C5C;--ease:cubic-bezier(.2,.7,.2,1)}
+/* Marca: negro #111111 y blanco = base (60/30). Verde #1DB954 = acento (10 %): solo botones principales, "El más pedido", el plan recomendado y la velocidad 94–100. */
+:root{--k:#111111;--k2:#1B1B1B;--k3:#262626;--g:#1DB954;--gi:#0E7A36;--w:#FFFFFF;--bg:#F5F5F2;--line:#E6E6E1;--mut:#5C5C5C;--soft2:#ECECE7;--ease:cubic-bezier(.2,.7,.2,1)}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
 html,body{overflow-x:hidden}
@@ -44,18 +45,18 @@ h1,h2,h3,.ab{font-family:'Archivo Black',Inter,sans-serif;font-weight:400;letter
 .wrap{max-width:1180px;margin:0 auto;padding:0 24px}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .i{width:20px;height:20px;flex:none;display:inline-block;vertical-align:-4px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-section{padding:100px 0;scroll-margin-top:84px}
+section{padding:96px 0;scroll-margin-top:84px}
 :focus-visible{outline:3px solid var(--g);outline-offset:3px}
 
 /* menú fijo */
-header{position:fixed;top:0;left:0;right:0;z-index:40;background:rgba(17,17,17,.78);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,.06);transition:background .3s,box-shadow .3s}
-header.scrolled{background:rgba(17,17,17,.94);box-shadow:0 10px 30px rgba(0,0,0,.25)}
+header{position:fixed;top:0;left:0;right:0;z-index:40;background:rgba(17,17,17,.82);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,.06);transition:background .3s,box-shadow .3s}
+header.scrolled{background:rgba(17,17,17,.95);box-shadow:0 10px 30px rgba(0,0,0,.25)}
 .nav{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
 .brand{display:flex;align-items:center;min-height:44px;text-decoration:none}
 .brand img{height:34px;width:auto}
-.links{display:flex;gap:28px;font-size:15px;font-weight:600}
+.links{display:flex;gap:26px;font-size:15px;font-weight:600}
 .links a{text-decoration:none;color:#D6D6D6;position:relative;padding:12px 0;transition:color .2s}
-.links a:after{content:"";position:absolute;left:0;bottom:6px;width:0;height:2px;background:var(--g);transition:width .25s var(--ease)}
+.links a:after{content:"";position:absolute;left:0;bottom:6px;width:0;height:2px;background:#fff;transition:width .25s var(--ease)}
 .links a:hover{color:#fff}.links a:hover:after{width:100%}
 .nav-r{display:flex;align-items:center;gap:10px}
 .burger{display:none;position:relative;width:44px;height:44px;border-radius:50%;border:1.5px solid rgba(255,255,255,.3);background:transparent;color:#fff;cursor:pointer}
@@ -67,8 +68,8 @@ header.scrolled{background:rgba(17,17,17,.94);box-shadow:0 10px 30px rgba(0,0,0,
 .mnav{position:fixed;inset:0;z-index:39;background:var(--k);color:#fff;display:flex;flex-direction:column;justify-content:center;padding:100px 26px 40px;opacity:0;transition:opacity .3s var(--ease)}
 .mnav[hidden]{display:none}
 .mnav.on{opacity:1}
-.mnav a:not(.btn){font-family:'Archivo Black',sans-serif;font-size:34px;line-height:1.1;text-decoration:none;min-height:60px;border-bottom:1px solid rgba(255,255,255,.1);display:flex;align-items:center;justify-content:space-between;transform:translateY(14px);opacity:0;transition:transform .5s var(--ease),opacity .5s,color .2s}
-.mnav a:not(.btn) .i{color:var(--g)}
+.mnav a:not(.btn){font-family:'Archivo Black',sans-serif;font-size:32px;line-height:1.1;text-decoration:none;min-height:58px;border-bottom:1px solid rgba(255,255,255,.1);display:flex;align-items:center;justify-content:space-between;transform:translateY(14px);opacity:0;transition:transform .5s var(--ease),opacity .5s,color .2s}
+.mnav a:not(.btn) .i{color:#8C8C8C}
 .mnav.on a{transform:none;opacity:1}
 .mnav a:nth-child(2){transition-delay:.04s}.mnav a:nth-child(3){transition-delay:.08s}.mnav a:nth-child(4){transition-delay:.12s}.mnav a:nth-child(5){transition-delay:.16s}.mnav a:nth-child(6){transition-delay:.2s}
 .mnav .btn{margin-top:30px}
@@ -77,35 +78,33 @@ header.scrolled{background:rgba(17,17,17,.94);box-shadow:0 10px 30px rgba(0,0,0,
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:13px 24px;border-radius:999px;font:600 16px/1.2 Inter,sans-serif;text-decoration:none;border:0;cursor:pointer;transition:transform .2s var(--ease),box-shadow .25s,background .2s,color .2s,border-color .2s}
 .btn:hover{transform:translateY(-2px)}
 .btn:active{transform:scale(.98)}
-.btn-g{background:var(--g);color:var(--k);box-shadow:0 12px 30px -10px rgba(29,185,84,.65)}
-.btn-g:hover{background:#22C55E;box-shadow:0 16px 36px -10px rgba(29,185,84,.75)}
-.btn-g .i{transition:transform .2s}.btn-g:hover .i{transform:translateX(3px)}
+.btn-g{background:var(--g);color:var(--k);box-shadow:0 12px 30px -10px rgba(29,185,84,.6)}
+.btn-g:hover{background:#22C55E}
 .btn-o{border:1.5px solid rgba(255,255,255,.35);color:#fff;background:rgba(255,255,255,.04)}
-.btn-o:hover{border-color:var(--g);color:var(--g)}
+.btn-o:hover{border-color:#fff}
 .btn-k{background:var(--k);color:#fff}
-.btn-k:hover{background:#000;box-shadow:0 12px 26px -10px rgba(0,0,0,.5)}
+.btn-k:hover{background:#000}
 .btn-l{border:1.5px solid #CFCFC8;color:var(--k);background:#fff}
 .btn-l:hover{border-color:var(--k)}
 .btn-lg{min-height:56px;padding:16px 28px;font-size:17px}
 .btn-sm{min-height:44px;padding:10px 18px;font-size:15px}
-.btn-wa .wa{width:22px;height:22px;fill:currentColor}
+.wa{width:22px;height:22px;fill:currentColor;flex:none}
 
-/* hero */
-.hero{position:relative;background:var(--k);color:#fff;padding:132px 0 0;overflow:hidden;isolation:isolate}
-.hero:before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(600px 420px at 82% 30%,rgba(29,185,84,.22),transparent 70%),radial-gradient(500px 300px at 0% 100%,rgba(29,185,84,.10),transparent 70%)}
-.hero:after{content:"";position:absolute;inset:0;z-index:-1;background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:56px 56px;-webkit-mask-image:radial-gradient(ellipse at 60% 30%,#000 20%,transparent 75%);mask-image:radial-gradient(ellipse at 60% 30%,#000 20%,transparent 75%)}
+/* inicio */
+.hero{position:relative;background:var(--k);color:#fff;padding:128px 0 72px;overflow:hidden;isolation:isolate}
+.hero:before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(600px 420px at 82% 30%,rgba(255,255,255,.07),transparent 70%)}
+.hero:after{content:"";position:absolute;inset:0;z-index:-1;background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:56px 56px;-webkit-mask-image:radial-gradient(ellipse at 60% 30%,#000 20%,transparent 75%);mask-image:radial-gradient(ellipse at 60% 30%,#000 20%,transparent 75%)}
 .hero-g{display:grid;grid-template-columns:1.02fr 1fr;gap:48px;align-items:center}
 .eyebrow{display:inline-flex;align-items:center;gap:10px;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.05);font-size:14px;font-weight:600;color:#E6E6E6;padding:8px 16px;border-radius:999px;margin-bottom:24px}
-.eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--g);box-shadow:0 0 0 4px rgba(29,185,84,.25)}
-h1{font-size:clamp(38px,5.1vw,64px);line-height:1.02;margin:0 0 22px;letter-spacing:-.025em}
-h1 em{font-style:normal;color:var(--g)}
-.lead{font-size:19px;line-height:1.65;color:#C9C9C9;margin:0 0 32px;max-width:560px}
+.eyebrow i{width:8px;height:8px;border-radius:50%;background:#fff}
+h1{font-size:clamp(34px,5.1vw,64px);line-height:1.03;margin:0 0 20px;letter-spacing:-.025em}
+.lead{font-size:19px;line-height:1.6;color:#C9C9C9;margin:0 0 30px;max-width:540px}
 .lead b{color:#fff}
 .cta{display:flex;flex-wrap:wrap;gap:12px}
-.proof{display:flex;flex-wrap:wrap;gap:10px 22px;margin:30px 0 0;padding:0;list-style:none;font-size:15px;color:#C9C9C9;font-weight:600}
-.proof li{display:flex;align-items:center;gap:8px}.proof .i{color:var(--g);width:18px;height:18px}
+.proof{display:flex;flex-wrap:wrap;gap:10px 22px;margin:26px 0 0;padding:0;list-style:none;font-size:15px;color:#C9C9C9;font-weight:600}
+.proof li{display:flex;align-items:center;gap:8px}.proof .i{color:#fff;width:18px;height:18px}
 
-.show{position:relative;padding:0 0 70px 0}
+.show{position:relative;padding:0 0 40px 0}
 .bwin{position:relative;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 40px 80px -20px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.08)}
 .bar{height:30px;background:#ECECE8;display:flex;align-items:center;gap:6px;padding:0 12px}
 .bar i{width:10px;height:10px;border-radius:50%;background:#D4D4CE}
@@ -116,82 +115,196 @@ h1 em{font-style:normal;color:var(--g)}
 .phone{position:absolute;right:-10px;bottom:0;width:31%;max-width:190px;background:#0A0A0A;border-radius:28px;padding:7px;box-shadow:0 30px 60px -12px rgba(0,0,0,.7),0 0 0 1px rgba(255,255,255,.12)}
 .phone .scr{aspect-ratio:320/624;border-radius:22px}
 .chip{position:absolute;z-index:3;display:flex;align-items:center;gap:10px;background:#fff;color:var(--k);border-radius:16px;padding:10px 14px 10px 10px;font-size:13px;line-height:1.3;box-shadow:0 18px 40px -10px rgba(0,0,0,.45);animation:bob 5s ease-in-out infinite}
-.chip b{display:block;font-size:15px}
-.chip .ic{width:38px;height:38px;border-radius:11px;background:var(--gt);color:var(--gi);display:grid;place-items:center}
+.chip .ic{width:38px;height:38px;border-radius:11px;background:var(--k);color:#fff;display:grid;place-items:center}
 .chip1{left:-26px;top:38%}
-.chip2{left:22%;bottom:22px;animation-delay:1.6s}
 .chip .sc{font-family:'Archivo Black',sans-serif;font-size:17px;color:var(--gi)}
 @keyframes bob{50%{transform:translateY(-8px)}}
 .picker{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0;padding:0;list-style:none}
 .picker button{min-height:44px;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.04);color:#CFCFCF;border-radius:999px;padding:8px 16px;font:600 14px Inter,sans-serif;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
 .picker button:hover{border-color:rgba(255,255,255,.4);color:#fff}
-.picker button[aria-pressed="true"]{background:var(--g);border-color:var(--g);color:var(--k)}
-
-.inc{border-top:1px solid rgba(255,255,255,.08);margin-top:10px}
-.inc ul{list-style:none;margin:0;padding:26px 0;display:grid;grid-template-columns:repeat(5,1fr);gap:18px}
-.inc li{display:flex;gap:12px;align-items:center;font-size:15px;line-height:1.35;color:#E6E6E6;font-weight:600}
-.inc .ic{flex:none;width:42px;height:42px;border-radius:12px;background:rgba(29,185,84,.14);color:var(--g);display:grid;place-items:center}
+.picker button[aria-pressed="true"]{background:#fff;border-color:#fff;color:var(--k)}
 
 /* títulos de sección */
-.kicker{display:inline-flex;align-items:center;gap:10px;color:var(--gi);font-weight:600;font-size:13px;letter-spacing:.16em;text-transform:uppercase;margin-bottom:14px}
-.kicker:before{content:"";width:22px;height:3px;border-radius:3px;background:var(--g)}
-.dark .kicker{color:var(--g)}
-.h2{font-size:clamp(32px,4vw,50px);margin:0 0 14px;line-height:1.05;letter-spacing:-.02em}
-.h2 em{font-style:normal;color:var(--gi)}
-.dark .h2 em{color:var(--g)}
-.sub{color:var(--mut);font-size:18px;margin:0 0 48px;max-width:660px;line-height:1.6}
+.kicker{display:inline-flex;align-items:center;gap:10px;color:var(--mut);font-weight:600;font-size:13px;letter-spacing:.16em;text-transform:uppercase;margin-bottom:14px}
+.kicker:before{content:"";width:22px;height:3px;border-radius:3px;background:currentColor}
+.dark .kicker{color:#A8A8A8}
+.h2{font-size:clamp(30px,4vw,50px);margin:0 0 14px;line-height:1.05;letter-spacing:-.02em}
+.h2 em{font-style:normal}
+.sub{color:var(--mut);font-size:18px;margin:0 0 44px;max-width:660px;line-height:1.6}
 .dark{background:var(--k);color:#fff}
 .dark .sub{color:#BDBDBD}
 .soft{background:var(--bg)}
+.tag{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:600;padding:5px 11px;border-radius:999px;background:var(--soft2);color:var(--k)}
+.tag.k{background:var(--k);color:#fff}
+
+/* pruébalo tú mismo */
+.try{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.tc{background:#fff;border:1px solid var(--line);border-radius:26px;overflow:hidden;display:flex;flex-direction:column;transition:transform .3s var(--ease),box-shadow .3s}
+.tc:hover{transform:translateY(-4px);box-shadow:0 26px 50px -26px rgba(0,0,0,.25)}
+.vis{position:relative;height:200px;background:var(--bg);border-bottom:1px solid var(--line);display:grid;place-items:center;overflow:hidden;padding:18px}
+.tc-b{padding:22px 26px 26px;display:flex;flex-direction:column;gap:10px;flex:1}
+.tc-b .tags{display:flex;flex-wrap:wrap;gap:6px}
+.tc h3{margin:2px 0 0;font-size:23px;line-height:1.15}
+.tc p{margin:0;color:var(--mut);font-size:15.5px;line-height:1.55}
+.go{margin-top:auto;padding-top:6px;display:inline-flex;align-items:center;gap:8px;font-weight:600;color:var(--k);text-decoration:none;min-height:44px;align-self:flex-start;border-bottom:2px solid var(--k)}
+.go .i{width:18px;height:18px;transition:transform .2s}.go:hover .i{transform:translate(2px,-2px)}
+.qr{display:flex;align-items:center;gap:12px;font-size:13.5px;color:var(--mut);line-height:1.35;margin-top:4px}
+.qr img{width:76px;height:76px;flex:none;border-radius:8px;border:1px solid var(--line);padding:3px;background:#fff;image-rendering:pixelated}
+.qr b{display:block;color:var(--k);font-size:14px}
+/* dibujo: tarjeta de sellos */
+.stamp{width:min(100%,300px);background:#0D1F18;color:#fff;border-radius:18px;padding:16px 18px;box-shadow:0 18px 34px -18px rgba(0,0,0,.5)}
+.stamp .top{display:flex;justify-content:space-between;align-items:baseline;font-size:12px;color:#B9C7BF}
+.stamp .top b{font-family:'Archivo Black',sans-serif;font-weight:400;font-size:18px;color:#fff}
+.stamp ol{list-style:none;margin:12px 0 10px;padding:0;display:grid;grid-template-columns:repeat(5,28px);justify-content:space-between;row-gap:8px}
+.stamp li{aspect-ratio:1;border-radius:50%;border:1.5px dashed rgba(255,255,255,.3)}
+.stamp li.on{background:#E9D9B8;border:0;animation:pop .5s var(--ease) both}
+.stamp li.on:nth-child(2){animation-delay:.15s}.stamp li.on:nth-child(3){animation-delay:.3s}.stamp li.on:nth-child(4){animation-delay:.45s}.stamp li.on:nth-child(5){animation-delay:.6s}.stamp li.on:nth-child(6){animation-delay:.75s}
+.stamp .bt{display:flex;justify-content:space-between;font-size:12.5px;color:#B9C7BF}.stamp .bt b{color:#fff}
+@keyframes pop{from{transform:scale(.3);opacity:0}}
+/* dibujo: arma el look */
+.look{display:flex;align-items:center;gap:10px}
+.look .pz{width:74px;background:#fff;border-radius:14px;padding:6px;box-shadow:0 10px 24px -14px rgba(0,0,0,.4);font-size:11px;line-height:1.25;text-align:center;color:var(--mut)}
+.look .pz i{display:block;height:66px;border-radius:10px;margin-bottom:5px}
+.look .plus{font-family:'Archivo Black',sans-serif;color:#9E9E9E}
+.look .tot{margin-left:4px;background:var(--k);color:#fff;border-radius:14px;padding:10px 12px;font-size:12px;line-height:1.3}
+.look .tot b{display:block;font-family:'Archivo Black',sans-serif;font-weight:400;font-size:18px;white-space:nowrap}
+.look .tot{flex:none;white-space:nowrap}
+.look .tot s{color:#9E9E9E}
+/* dibujo: hoja → página */
+.sync{display:grid;grid-template-columns:minmax(0,1.15fr) auto minmax(0,1fr);align-items:center;gap:8px;width:100%;max-width:400px}
+.sheet{background:#fff;border-radius:12px;border:1px solid var(--line);font-size:11.5px;overflow:hidden;box-shadow:0 10px 24px -16px rgba(0,0,0,.35)}
+.sheet .hd{background:#E7F1E9;color:#1E5631;font-weight:600;padding:6px 9px;font-size:11px;white-space:nowrap}
+.sheet table{width:100%;border-collapse:collapse;table-layout:fixed}
+.sheet td{border-top:1px solid #EEE;padding:6px 7px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sheet td.p{text-align:right;font-weight:600;width:38px}
+.sheet tr.hl td{background:#FFF6D6}
+.arrow{color:#9E9E9E}
+.card-p{background:#fff;border-radius:12px;border:1px solid var(--line);padding:8px;font-size:12px;box-shadow:0 10px 24px -16px rgba(0,0,0,.35)}
+.card-p i{display:block;height:58px;border-radius:8px;background:linear-gradient(160deg,#C9E86A,#8DBA2E);margin-bottom:6px}
+.card-p b{display:block;font-size:12px;line-height:1.25}
+.pr2{position:relative;display:inline-block;height:20px;min-width:56px;font-family:'Archivo Black',sans-serif;font-size:15px}
+.pr2 span{position:absolute;left:0;top:0}
+.v1,.n1{animation:swapA 6s infinite}.v2,.n2{animation:swapB 6s infinite}
+@keyframes swapA{0%,40%{opacity:1}50%,90%{opacity:0}100%{opacity:1}}
+@keyframes swapB{0%,40%{opacity:0}50%,90%{opacity:1}100%{opacity:0}}
+.cellv{position:relative;display:inline-block;width:24px;height:14px}.cellv span{position:absolute;right:0;top:0}
+/* dibujo: reservas */
+.cal{background:#fff;border-radius:14px;border:1px solid var(--line);padding:12px 14px;width:min(100%,300px);box-shadow:0 10px 24px -16px rgba(0,0,0,.35)}
+.cal .m{font-size:12px;font-weight:600;margin-bottom:8px;display:flex;justify-content:space-between}
+.cal .m span{color:var(--mut);font-weight:400}
+.cal ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(7,1fr);gap:4px;font-size:11px;text-align:center}
+.cal li{padding:4px 0;border-radius:6px;color:#B5B5AE}
+.cal li.f{background:#EDF4F7;color:#126F8E;font-weight:600}
+.cal li.sel{background:#126F8E;color:#fff}
+.cal .hrs{display:flex;gap:6px;margin-top:10px}
+.cal .hrs span{flex:1;text-align:center;font-size:11px;padding:5px 0;border-radius:7px;border:1px solid #CFE2EA;color:#126F8E;font-weight:600}
+.cal .hrs span.ok{background:#126F8E;color:#fff;border-color:#126F8E}
 
 /* trabajos */
-.works{display:grid;grid-template-columns:1fr 1fr;gap:26px}
-.wk{background:var(--bg);border:1px solid var(--line);border-radius:28px;overflow:hidden;display:flex;flex-direction:column;transition:transform .3s var(--ease),box-shadow .3s}
-.wk:hover{transform:translateY(-6px);box-shadow:0 30px 60px -24px rgba(0,0,0,.25)}
-.stage{position:relative;padding:28px 70px 34px 28px;background:var(--st,#222)}
-.stage .bwin{box-shadow:0 24px 50px -18px rgba(0,0,0,.45),0 0 0 1px rgba(0,0,0,.06)}
-.stage .bar{height:24px}.stage .bar i{width:8px;height:8px}.stage .bar span{font-size:11px;padding:2px 10px}
-.stage .scr img{opacity:1;transition:transform 4s ease}
-.wk:hover .stage .bwin .scr img{transform:scale(1.03)}
-.stage .phone{right:20px;bottom:18px;width:25%;max-width:150px;border-radius:22px;padding:5px}
-.stage .phone .scr{border-radius:18px}
-.wk-b{padding:24px 28px 28px;display:flex;flex-direction:column;gap:10px;flex:1}
-.star{align-self:flex-start;display:inline-flex;align-items:center;gap:8px;background:var(--k);color:#fff;font-size:13px;font-weight:600;padding:7px 13px;border-radius:999px}
-.star .i{width:16px;height:16px;color:var(--g)}
-.wk h3{margin:4px 0 0;font-size:26px;line-height:1.1}
-.wk p{margin:0;color:var(--mut);font-size:16px;line-height:1.55}
-.go{margin-top:auto;padding-top:8px;display:inline-flex;align-items:center;gap:8px;font-weight:600;color:var(--k);text-decoration:none;min-height:44px;align-self:flex-start;border-bottom:2px solid var(--g)}
-.go .i{width:18px;height:18px;transition:transform .2s}.go:hover .i{transform:translate(2px,-2px)}
-.wk.feat{grid-column:1/-1;flex-direction:row}
-.wk.feat .stage{flex:1.35;display:flex;align-items:center}
-.wk.feat .stage .bwin{width:100%}
-.wk.feat .wk-b{flex:1;justify-content:center;padding:40px}
-.wk.feat h3{font-size:34px}
-.wk.feat p{font-size:17px}
-.wk.feat .go{margin-top:12px}
-.mini{margin-top:26px;display:flex;align-items:center;gap:20px;background:var(--k);color:#fff;border-radius:22px;padding:14px 22px 14px 14px;text-decoration:none;transition:transform .25s var(--ease)}
-.mini:hover{transform:translateY(-3px)}
-.mini img{width:150px;aspect-ratio:16/10;object-fit:cover;object-position:top;border-radius:12px;flex:none}
-.mini div{flex:1}
-.mini b{font-size:18px;display:flex;flex-wrap:wrap;align-items:center;gap:10px}
-.mini small{display:block;color:#BDBDBD;font-size:15px;margin-top:4px}
-.mini .pill{font-size:11px;font-weight:600;padding:4px 10px;border-radius:999px;background:rgba(29,185,84,.16);color:var(--g);text-transform:uppercase;letter-spacing:.08em}
-.mini .i{color:var(--g);width:22px;height:22px}
+.works{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.wk{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:22px;overflow:hidden;text-decoration:none;color:inherit;transition:transform .25s var(--ease),box-shadow .25s}
+.wk:hover{transform:translateY(-4px);box-shadow:0 24px 44px -24px rgba(0,0,0,.25)}
+.wk img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;border-bottom:1px solid var(--line)}
+.wk div{padding:16px 18px 18px;display:flex;flex-direction:column;gap:4px;flex:1}
+.wk b{font-size:17px;display:flex;justify-content:space-between;gap:8px;align-items:center}
+.wk b .i{width:18px;height:18px;color:var(--mut)}
+.wk small{color:var(--mut);font-size:14.5px;line-height:1.45}
+.wk .tag{align-self:flex-start;margin-top:6px}
 
-/* al nivel de las grandes */
-.lv{display:grid;grid-template-columns:repeat(6,1fr);gap:20px}
-.t{background:var(--k2);border:1px solid rgba(255,255,255,.08);border-radius:26px;padding:30px;display:flex;flex-direction:column;gap:12px}
-.t h3{margin:0;font-size:24px;line-height:1.15}
-.t p{margin:0;color:#BDBDBD;font-size:16px;line-height:1.6}
-.t .ic{width:48px;height:48px;border-radius:14px;background:rgba(29,185,84,.14);color:var(--g);display:grid;place-items:center}
-.t .ic .i{width:24px;height:24px}
-.t.speed{grid-column:1/-1;display:grid;grid-template-columns:.9fr 1.4fr;gap:34px;align-items:center}
-.t.half{grid-column:span 2}
+/* ¿qué plan necesitas? */
+.quiz{display:grid;grid-template-columns:1.25fr 1fr;gap:28px;align-items:start}
+.qs{display:grid;gap:22px}
+fieldset{border:0;margin:0;padding:0;min-width:0}
+legend{font-family:'Archivo Black',sans-serif;font-size:19px;line-height:1.25;margin-bottom:12px;padding:0;display:flex;gap:10px;align-items:baseline}
+legend span{font-family:Inter,sans-serif;font-weight:600;font-size:13px;color:#A8A8A8;flex:none}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opts label{position:relative;cursor:pointer}
+.opts input{position:absolute;opacity:0;width:1px;height:1px}
+.opts span{display:flex;align-items:center;min-height:46px;padding:10px 16px;border-radius:14px;border:1.5px solid rgba(255,255,255,.2);background:rgba(255,255,255,.03);font-size:15px;line-height:1.35;color:#E6E6E6;transition:background .2s,border-color .2s,color .2s}
+.opts label:hover span{border-color:rgba(255,255,255,.5)}
+.opts input:checked+span{background:#fff;border-color:#fff;color:var(--k);font-weight:600}
+.opts input:focus-visible+span{outline:3px solid var(--g);outline-offset:2px}
+.res{position:sticky;top:96px;background:var(--k2);border:1px solid rgba(255,255,255,.1);border-radius:26px;padding:28px;min-height:260px;display:flex;flex-direction:column;gap:12px}
+.res .wait{color:#BDBDBD;font-size:16px;line-height:1.6;margin:0}
+.res .wait b{color:#fff}
+.res .lbl{font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#A8A8A8}
+.res h3{margin:0;font-size:40px;line-height:1;color:var(--g)}
+.res .pz{font-size:16px;color:#fff;font-weight:600}
+.res .pz span{color:#BDBDBD;font-weight:400}
+.res .why{margin:0;color:#D6D6D6;font-size:15.5px;line-height:1.55}
+.res .add{margin:0;font-size:15px;padding:10px 14px;border-radius:12px;background:rgba(255,255,255,.06);color:#fff}
+.res .btn{align-self:flex-start;margin-top:4px}
+.res .all{color:#BDBDBD;font-size:14px}
+.res .all a{color:#fff;font-weight:600}
+.res.pop{animation:pop2 .4s var(--ease)}
+@keyframes pop2{from{transform:scale(.97);opacity:.6}}
+
+/* planes */
+.plans{display:grid;gap:22px;grid-template-columns:repeat(3,1fr);align-items:stretch}
+.p{background:#fff;border:1px solid var(--line);border-radius:26px;padding:32px;display:flex;flex-direction:column;gap:14px;transition:transform .25s var(--ease)}
+.p:hover{transform:translateY(-4px)}
+.p.hot{background:var(--k);color:#fff;border-color:var(--k);position:relative;box-shadow:0 30px 60px -24px rgba(0,0,0,.45)}
+.p.hot .flag{position:absolute;top:-14px;left:30px;background:var(--g);color:var(--k);font-size:12px;font-weight:600;padding:6px 13px;border-radius:999px;text-transform:uppercase;letter-spacing:.08em}
+.p .tg{font-size:13px;font-weight:600;color:var(--mut);text-transform:uppercase;letter-spacing:.1em}
+.p.hot .tg{color:#A8A8A8}
+.p h3{margin:0;font-size:28px}
+.p .pr b{font-family:'Archivo Black',sans-serif;font-weight:400;font-size:40px;letter-spacing:-.02em}
+.p .pr span{color:var(--mut);font-size:15px;display:block;margin-top:4px}
+.p.hot .pr span,.p.hot .for{color:#BDBDBD}
+.p .for{margin:0;color:var(--mut);font-size:15.5px;line-height:1.55}
+.p ul{list-style:none;margin:0;padding:0;display:grid;gap:10px;font-size:15.5px}
+.p li{display:flex;gap:10px;align-items:flex-start;line-height:1.4}
+.p li .i{color:var(--k);width:18px;height:18px;margin-top:1px}
+.p.hot li .i{color:#fff}
+.p .btn{margin-top:auto}
+.more{margin-top:26px;background:#fff;border:1px solid var(--line);border-radius:22px;padding:0 24px}
+.more>summary{font-weight:600;font-size:17px;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:64px;padding:14px 0}
+.more>summary::-webkit-details-marker{display:none}
+.more[open]>summary{border-bottom:1px solid var(--line)}
+.more .in{padding:18px 0 24px}
+.tscroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.cmp{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}
+.cmp th,.cmp td{padding:12px 14px;text-align:center;border-bottom:1px solid var(--line)}
+.cmp th{font-family:'Archivo Black',sans-serif;font-weight:400;font-size:17px}
+.cmp td:first-child,.cmp th:first-child{text-align:left;color:var(--k);position:sticky;left:0;z-index:1;background:#fff}
+.cmp td{color:var(--mut)}
+.cmp .i{width:20px;height:20px;vertical-align:-5px}
+.cmp .y{color:var(--k);stroke-width:2.4}
+.cmp .n{color:#B5B5AE}
+.cmp .hl{background:var(--bg);color:var(--k);font-weight:600}
+.cmp tr.pr td{font-weight:600;color:var(--k);border-bottom:0}
+.cmp small{font-weight:400;color:var(--mut)}
+.swipe{display:none;align-items:center;gap:8px;font-size:14px;color:var(--mut);margin:0 0 10px}.swipe .i{width:18px;height:18px}
+.nota{margin:14px 0 0;font-size:14.5px;color:var(--mut);line-height:1.55}
+.nota b{color:var(--k)}
+.extras{margin:22px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.extras li{background:var(--bg);border-radius:16px;padding:14px 16px;font-size:15px;line-height:1.4}
+.extras li b{display:block}.extras li span{color:var(--mut);font-size:14px}
+.soon{font-style:normal;display:inline-block;margin-top:2px;padding:2px 10px;border-radius:999px;background:#E3E3DD;color:var(--k);font-size:12.5px;font-weight:600}
+
+/* cómo trabajo */
+.steps{display:grid;gap:22px;grid-template-columns:repeat(4,1fr);position:relative;list-style:none;margin:0;padding:0}
+.steps:before{content:"";position:absolute;top:24px;left:6%;right:6%;height:2px;background:repeating-linear-gradient(90deg,#CFCFC8 0 8px,transparent 8px 16px)}
+.st{position:relative}
+.st .c{width:48px;height:48px;border-radius:50%;background:var(--k);color:#fff;display:grid;place-items:center;font-family:'Archivo Black',sans-serif;font-size:18px;margin-bottom:16px;box-shadow:0 0 0 8px var(--bg)}
+.st h3{margin:0 0 6px;font-size:20px}
+.st p{margin:0;color:var(--mut);font-size:15.5px;line-height:1.6}
+.guar{margin-top:56px;background:var(--k);color:#fff;border-radius:28px;padding:40px;display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:center}
+.guar .shield{width:80px;height:80px;border-radius:24px;background:rgba(255,255,255,.08);color:#fff;display:grid;place-items:center}
+.guar .shield .i{width:40px;height:40px;stroke-width:1.6}
+.guar h3{margin:0 0 8px;font-size:30px}
+.guar p{margin:0;font-size:17.5px;line-height:1.6;color:#D6D6D6}
+.guar p b{color:#fff}
+
+/* calidad */
+.speed{display:grid;grid-template-columns:.9fr 1.4fr;gap:34px;align-items:center;background:var(--k2);border:1px solid rgba(255,255,255,.08);border-radius:26px;padding:32px}
 .big{font-family:'Archivo Black',sans-serif;font-size:clamp(52px,7vw,84px);line-height:.95;color:var(--g);letter-spacing:-.03em}
-.big small{font-size:.32em;line-height:1.2;color:#fff;letter-spacing:0;display:block;margin-top:10px}
+.big small{font-size:.3em;line-height:1.25;color:#fff;letter-spacing:0;display:block;margin-top:10px}
+.speed p{margin:14px 0 0;color:#BDBDBD;font-size:16px;line-height:1.6}
+.note{font-size:13px;color:#9E9E9E}
 .gauges{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin:0;padding:0;list-style:none}
 .gauges a{display:flex;flex-direction:column;align-items:center;gap:8px;text-decoration:none;padding:14px 6px;border-radius:18px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.06);transition:border-color .2s,background .2s;min-height:44px}
-.gauges a:hover{border-color:var(--g);background:rgba(29,185,84,.06)}
+.gauges a:hover{border-color:rgba(255,255,255,.4)}
 .ring{position:relative;width:86px;height:86px}
 .ring svg{width:100%;height:100%;transform:rotate(-90deg)}
 .ring circle{fill:none;stroke-width:7}
@@ -201,124 +314,52 @@ h1 em{font-style:normal;color:var(--g)}
 .gauges span{font-size:14px;font-weight:600;text-align:center;line-height:1.25}
 .gauges small{font-size:12px;color:#9E9E9E;display:inline-flex;align-items:center;gap:4px}
 .gauges small .i{width:13px;height:13px;vertical-align:0}
-.note{font-size:13px;color:#9E9E9E;margin:4px 0 0}
-.ticks{list-style:none;margin:6px 0 0;padding:0;display:grid;gap:10px;font-size:15px;color:#E0E0E0}
-.ticks li{display:flex;gap:10px;align-items:flex-start;line-height:1.45}
-.ticks .i{color:var(--g);width:18px;height:18px;margin-top:2px}
-.wa-mock{margin-top:auto;background:#0B141A;border-radius:18px;padding:16px;display:flex;flex-direction:column;align-items:flex-end;gap:6px}
-.bub{width:min(100%,300px);background:#005C4B;border-radius:12px 4px 12px 12px;padding:4px 4px 6px;color:#E9EDEF;font-size:13px}
-.bub .pv{background:#025144;border-radius:9px;overflow:hidden}
-.bub .pv img{width:100%;aspect-ratio:1200/630;object-fit:cover}
-.bub .pv div{padding:8px 10px}
-.bub .pv b{display:block;font-size:13.5px;color:#fff}
-.bub .pv small{display:block;color:#B7C7C2;font-size:12px;line-height:1.35;margin-top:2px}
-.bub .pv em{display:block;font-style:normal;color:#8FA9A2;font-size:11.5px;margin-top:4px}
-.bub .lk{padding:6px 6px 0;color:#53BDEB;word-break:break-all}
-.bub .tm{display:block;text-align:right;font-size:11px;color:#9FC2BA;padding:0 6px}
-.mock-lab{font-size:12px;color:#8C8C8C;align-self:flex-start}
-
-/* razones */
-.reasons{display:grid;gap:20px;grid-template-columns:repeat(4,1fr)}
-.r{background:#fff;border:1px solid var(--line);border-radius:22px;padding:28px;transition:transform .25s var(--ease),border-color .25s}
-.r:hover{transform:translateY(-4px);border-color:var(--g)}
-.r .n{font-family:'Archivo Black',sans-serif;font-size:15px;width:46px;height:46px;border-radius:14px;background:var(--k);color:var(--g);display:grid;place-items:center;margin-bottom:18px}
-.r h3{margin:0 0 8px;font-size:20px;line-height:1.2}
-.r p{margin:0;color:var(--mut);font-size:15.5px;line-height:1.6}
+.ticks3{list-style:none;margin:22px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.ticks3 li{display:flex;gap:12px;align-items:flex-start;padding:18px;border-radius:20px;border:1px solid rgba(255,255,255,.08);font-size:15px;line-height:1.5;color:#BDBDBD}
+.ticks3 b{display:block;color:#fff;font-size:16px}
+.ticks3 .i{color:#fff;margin-top:2px}
 
 /* sobre mí */
-.me{display:grid;grid-template-columns:.75fr 1.25fr;gap:64px;align-items:center}
-.me-ph{position:relative;margin:0}
-.me-ph img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:28px;background:var(--k)}
-.me-ph figcaption{position:absolute;left:16px;right:16px;bottom:16px;background:rgba(255,255,255,.95);border-radius:18px;padding:14px 18px}
-.me-ph figcaption b{display:block;font-size:17px}
-.me-ph figcaption span{font-size:14px;color:var(--mut)}
-.me-txt{font-size:18px;line-height:1.7;color:#333;margin:0 0 28px;max-width:620px}
-.facts{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:14px}
-.fact{display:flex;gap:14px;align-items:flex-start;background:var(--bg);border:1px solid var(--line);border-radius:20px;padding:18px}
-.fact .ic{flex:none;width:44px;height:44px;border-radius:13px;background:var(--k);color:var(--g);display:grid;place-items:center}
-.fact b{display:block;font-size:16px;line-height:1.3}.fact small{display:block;color:var(--mut);font-size:14px;line-height:1.45;margin-top:2px}
-.cert{display:flex;gap:16px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:20px;padding:12px;text-decoration:none;color:inherit;transition:border-color .2s,transform .2s var(--ease)}
+.me{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:center}
+.me-card{position:relative;background:var(--k);color:#fff;border-radius:28px;overflow:hidden;isolation:isolate;margin:0}
+.me-card:after{content:"nB";position:absolute;right:-8px;bottom:-60px;z-index:-1;font-family:'Archivo Black',sans-serif;font-size:220px;line-height:1;color:rgba(255,255,255,.05)}
+/* FOTO (para después): guarda tu foto como img/foto-denis.jpg (vertical 4:5, 800 x 1000, menos de 300 KB)
+   y quita los signos de comentario de la línea <img class="me-foto"> dentro de .me-card. Nada más cambia. */
+.me-foto{width:100%;aspect-ratio:4/5;object-fit:cover}
+.me-in{padding:36px 32px 32px;display:flex;flex-direction:column;gap:14px}
+.me-in .q{font-family:'Archivo Black',sans-serif;font-size:clamp(28px,3vw,36px);line-height:1.08;margin:0}
+.me-in .who b{display:block;font-size:17px}
+.me-in .who span{color:#BDBDBD;font-size:14.5px}
+.me-in .btn{align-self:flex-start;margin-top:6px}
+.me-txt{font-size:18px;line-height:1.7;color:#333;margin:0 0 24px;max-width:620px}
+.why{list-style:none;margin:0 0 22px;padding:0;display:grid;gap:12px}
+.why li{display:flex;gap:14px;align-items:flex-start;font-size:16px;line-height:1.5;color:var(--mut)}
+.why li b{display:block;color:var(--k);font-size:16.5px}
+.why .n{flex:none;font-family:'Archivo Black',sans-serif;font-size:14px;width:40px;height:40px;border-radius:12px;background:var(--k);color:#fff;display:grid;place-items:center}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.fact,.cert{display:flex;gap:14px;align-items:center;background:var(--bg);border:1px solid var(--line);border-radius:18px;padding:12px;text-decoration:none;color:inherit}
+.fact{grid-column:1/-1;padding:14px 16px}
+.fact .ic{flex:none;width:40px;height:40px;border-radius:12px;background:var(--k);color:#fff;display:grid;place-items:center}
+.fact b,.cert b{display:block;font-size:15.5px;line-height:1.3}.fact small,.cert small{display:block;color:var(--mut);font-size:13.5px;line-height:1.4;margin-top:2px}
+.cert{background:#fff;transition:border-color .2s,transform .2s var(--ease)}
 .cert:hover{border-color:var(--k);transform:translateY(-2px)}
-.cert img{width:104px;aspect-ratio:104/80;object-fit:cover;border-radius:10px;flex:none}
-.cert b{display:block;font-size:16px}.cert small{display:block;color:var(--mut);font-size:13px;margin:2px 0 6px}
-.cert span{color:var(--gi);font-weight:600;font-size:13px;display:inline-flex;align-items:center;gap:4px}
+.cert img{width:84px;aspect-ratio:104/80;object-fit:cover;border-radius:10px;flex:none}
+.cert span{color:var(--k);font-weight:600;font-size:13px;display:inline-flex;align-items:center;gap:4px;margin-top:4px;text-decoration:underline;text-underline-offset:3px}
 .cert span .i{width:14px;height:14px;vertical-align:0}
-.me-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
-
-/* planes */
-.plans{display:grid;gap:22px;grid-template-columns:repeat(3,1fr);align-items:stretch}
-.p{background:#fff;border:1px solid var(--line);border-radius:26px;padding:34px;display:flex;flex-direction:column;gap:16px;transition:transform .25s var(--ease)}
-.p:hover{transform:translateY(-6px)}
-.p.hot{background:var(--k);color:#fff;border-color:var(--k);position:relative;box-shadow:0 30px 60px -24px rgba(0,0,0,.45)}
-.p.hot .flag{position:absolute;top:-14px;left:30px;background:var(--g);color:var(--k);font-size:12px;font-weight:600;padding:6px 13px;border-radius:999px;text-transform:uppercase;letter-spacing:.08em}
-.p .tg{font-size:13px;font-weight:600;color:var(--gi);text-transform:uppercase;letter-spacing:.1em}
-.p.hot .tg{color:var(--g)}
-.p h3{margin:0;font-size:28px}
-.p .pr b{font-family:'Archivo Black',sans-serif;font-weight:400;font-size:40px;letter-spacing:-.02em}
-.p .pr span{color:var(--mut);font-size:15px;display:block;margin-top:4px}
-.p.hot .pr span,.p.hot .for{color:#BDBDBD}
-.p .for{margin:0;color:var(--mut);font-size:15.5px;line-height:1.55}
-.p ul{list-style:none;margin:0;padding:0;display:grid;gap:11px;font-size:15.5px}
-.p li{display:flex;gap:10px;align-items:flex-start;line-height:1.4}
-.p li .i{color:var(--gi);width:18px;height:18px;margin-top:1px}
-.p.hot li .i{color:var(--g)}
-.p .btn{margin-top:auto}
-.ex{font-size:15px;color:var(--mut);margin-top:20px;text-align:center}
-.ex a{color:var(--k);font-weight:600}
-.cmp{margin-top:46px;background:#fff;border:1px solid var(--line);border-radius:26px;padding:30px}
-.cmp h3{margin:0 0 18px;font-size:26px}
-.tscroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
-.cmp table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}
-.cmp th,.cmp td{padding:13px 14px;text-align:center;border-bottom:1px solid var(--line)}
-.cmp th{font-family:'Archivo Black',sans-serif;font-weight:400;font-size:17px}
-.cmp td:first-child,.cmp th:first-child{text-align:left;color:var(--k)}
-.cmp td{color:var(--mut)}
-.cmp .i{width:20px;height:20px;vertical-align:-5px}
-.cmp .y{color:var(--gi);stroke-width:2.4}
-.cmp .n{color:#B5B5AE}
-.cmp .hl{background:var(--gt);color:var(--k);font-weight:600}
-.cmp th.hl{border-radius:12px 12px 0 0}
-.cmp tr.pr td{font-weight:600;color:var(--k);border-bottom:0}
-.cmp tr.pr td.hl{border-radius:0 0 12px 12px}
-.cmp small{font-weight:400;color:var(--mut)}
-.nota{margin:16px 0 0;font-size:14px;color:var(--mut)}
-.cmp td:first-child,.cmp th:first-child{position:sticky;left:0;z-index:1;background:#fff}
-.star-q{margin-top:14px;padding:14px 16px;border-radius:14px;background:var(--gt);font-size:15px;line-height:1.55;color:var(--k)}
-.extras{margin-top:22px;background:#fff;border:1px solid var(--line);border-radius:22px;padding:22px 26px}
-.extras h3{margin:0 0 12px;font-size:20px}
-.extras ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:10px 22px}
-.extras li{font-size:15px;line-height:1.45}.extras li b{display:block}.extras li span{color:var(--mut);font-size:14px}
-.soon{font-style:normal;display:inline-block;margin-top:2px;padding:2px 10px;border-radius:999px;background:#EDEDE8;color:var(--k);font-size:12.5px;font-weight:600}
-.swipe{display:none;align-items:center;gap:8px;font-size:14px;color:var(--mut);margin:-6px 0 12px}.swipe .i{width:18px;height:18px;color:var(--gi)}
-
-/* pasos */
-.steps{display:grid;gap:22px;grid-template-columns:repeat(4,1fr);position:relative;list-style:none;margin:0;padding:0}
-.steps:before{content:"";position:absolute;top:24px;left:6%;right:6%;height:2px;background:repeating-linear-gradient(90deg,#CFCFC8 0 8px,transparent 8px 16px)}
-.st{position:relative}
-.st .c{width:48px;height:48px;border-radius:50%;background:var(--k);color:var(--g);display:grid;place-items:center;font-family:'Archivo Black',sans-serif;font-size:18px;margin-bottom:16px;box-shadow:0 0 0 8px #fff}
-.st h3{margin:0 0 6px;font-size:20px}
-.st p{margin:0;color:var(--mut);font-size:15.5px;line-height:1.6}
-
-.guar{background:var(--g);color:var(--k);border-radius:30px;padding:46px;display:grid;grid-template-columns:auto 1fr;gap:30px;align-items:center}
-.guar .shield{width:88px;height:88px;border-radius:26px;background:var(--k);color:var(--g);display:grid;place-items:center}
-.guar .shield .i{width:44px;height:44px;stroke-width:1.6}
-.guar h2{margin:0 0 8px;font-size:34px}
-.guar p{margin:0;font-size:18px;line-height:1.6}
 
 /* preguntas */
-details{background:#fff;border:1px solid var(--line);border-radius:20px;padding:0 24px;margin-bottom:12px;transition:box-shadow .2s,border-color .2s}
-details[open]{box-shadow:0 14px 34px -18px rgba(0,0,0,.2);border-color:#D2D2CB}
-summary{font-weight:600;font-size:17px;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:64px;padding:16px 0}
-summary::-webkit-details-marker{display:none}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:20px;padding:0 24px;margin-bottom:12px}
+.faq details[open]{box-shadow:0 14px 34px -18px rgba(0,0,0,.2);border-color:#D2D2CB}
+.faq summary{font-weight:600;font-size:17px;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:64px;padding:16px 0}
+.faq summary::-webkit-details-marker{display:none}
 .pm{flex:none;position:relative;width:30px;height:30px;border-radius:50%;background:var(--k);transition:transform .25s var(--ease)}
-.pm:before,.pm:after{content:"";position:absolute;left:9px;right:9px;top:14px;height:2px;border-radius:2px;background:var(--g)}
+.pm:before,.pm:after{content:"";position:absolute;left:9px;right:9px;top:14px;height:2px;border-radius:2px;background:#fff}
 .pm:after{transform:rotate(90deg)}
-details[open] .pm{transform:rotate(45deg)}
-details p{color:var(--mut);line-height:1.7;margin:0 0 20px}
+details[open]>summary .pm{transform:rotate(45deg)}
+.faq details p{color:var(--mut);line-height:1.7;margin:0 0 20px}
 
 /* contacto */
-.contact{background:var(--k);color:#fff;border-radius:32px;padding:60px;display:flex;flex-wrap:wrap;gap:30px;align-items:center;justify-content:space-between;position:relative;overflow:hidden;isolation:isolate}
-.contact:before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(500px 300px at 90% 100%,rgba(29,185,84,.25),transparent 70%)}
+.contact{background:var(--k);color:#fff;border-radius:32px;padding:56px;display:flex;flex-wrap:wrap;gap:28px;align-items:center;justify-content:space-between;position:relative;overflow:hidden;isolation:isolate}
 .contact:after{content:"nB";position:absolute;right:-10px;bottom:-70px;z-index:-1;font-family:'Archivo Black',sans-serif;font-size:280px;color:rgba(255,255,255,.04);line-height:1}
 .contact h2{margin:0 0 10px;font-size:clamp(32px,4vw,46px)}
 .contact p{margin:0;color:#C9C9C9;font-size:18px;line-height:1.6;max-width:520px}
@@ -328,13 +369,15 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;justif
 footer img{height:30px;width:auto}
 footer .legal{display:flex;gap:6px 18px;flex-wrap:wrap}
 footer a{color:#D6D6D6;text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
-footer a:hover{color:var(--g)}
+footer a:hover{color:#fff;text-decoration:underline}
 
-.wa-float{position:fixed;right:18px;bottom:18px;z-index:30;width:60px;height:60px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 10px 28px rgba(0,0,0,.25);animation:ring 3s infinite}
-.wa-float svg{width:32px;height:32px;fill:#fff}
-@keyframes ring{0%,100%{box-shadow:0 10px 28px rgba(0,0,0,.25),0 0 0 0 rgba(37,211,102,.5)}50%{box-shadow:0 10px 28px rgba(0,0,0,.25),0 0 0 14px rgba(37,211,102,0)}}
+/* botón flotante: se reconoce como WhatsApp, pero en negro para no competir con el verde de la marca.
+   Aparece después del inicio y se esconde cuando el contacto está en pantalla. */
+.wa-float{position:fixed;right:18px;bottom:18px;z-index:30;width:58px;height:58px;border-radius:50%;background:var(--k);color:#fff;display:grid;place-items:center;border:2px solid #fff;box-shadow:0 10px 26px rgba(0,0,0,.3);transition:opacity .3s,transform .3s var(--ease)}
+.wa-float svg{width:30px;height:30px;fill:#fff}
+.wa-float.off{opacity:0;transform:translateY(16px) scale(.8);pointer-events:none;visibility:hidden}
 
-.rv{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s var(--ease)}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s var(--ease)}
 .rv.in{opacity:1;transform:none}
 .d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}
 .up{animation:up .9s var(--ease) both}
@@ -342,55 +385,75 @@ footer a:hover{color:var(--g)}
 
 @media(max-width:1060px){
 .links{display:none}.burger{display:inline-block}
-.hero-g{grid-template-columns:1fr;gap:44px}
+.hero-g{grid-template-columns:1fr;gap:40px}
 .show{max-width:680px}
-.inc ul{grid-template-columns:repeat(3,1fr)}
-.lv{grid-template-columns:1fr 1fr}.t.half{grid-column:span 1}.t.half:last-child{grid-column:1/-1}
-.t.speed{grid-template-columns:1fr;gap:24px}
-.reasons,.steps{grid-template-columns:1fr 1fr}.steps:before{display:none}
-.me{grid-template-columns:1fr;gap:40px}.me-ph{max-width:420px;order:1}
+.speed{grid-template-columns:1fr;gap:24px}
+.steps{grid-template-columns:1fr 1fr}.steps:before{display:none}
+.me{grid-template-columns:1fr;gap:36px}.me-card{max-width:520px}
 .plans{grid-template-columns:1fr;max-width:560px;margin:0 auto}
-.extras ul{grid-template-columns:1fr}
-.wk.feat{flex-direction:column}.wk.feat .wk-b{padding:24px 28px 28px}.wk.feat h3{font-size:28px}
+.extras{grid-template-columns:1fr}
+.quiz{grid-template-columns:1fr}.res{position:static}
+.works{grid-template-columns:1fr 1fr}
 }
 @media(max-width:760px){
-section{padding:72px 0}
-.hero{padding-top:108px}
-.works{grid-template-columns:1fr}
-.lv,.reasons,.steps{grid-template-columns:1fr}.t.half:last-child{grid-column:auto}
-.gauges{grid-template-columns:repeat(3,1fr)}
-.facts{grid-template-columns:1fr}
-.contact{padding:40px 26px;border-radius:26px}
-.guar{grid-template-columns:1fr;padding:32px 26px}
-.inc ul{grid-template-columns:1fr 1fr}
+section{padding:68px 0}
+.hero{padding:104px 0 52px}
+.try{grid-template-columns:1fr}
+.ticks3{grid-template-columns:1fr}
+.contact{padding:38px 24px;border-radius:26px}
+.guar{grid-template-columns:1fr;padding:30px 24px;gap:18px;margin-top:40px}
+.st{display:grid;grid-template-columns:48px 1fr;column-gap:16px}.st .c{margin:0;grid-row:span 2}
+.steps{grid-template-columns:1fr;gap:18px}
 }
 @media(max-width:560px){
 .wrap{padding:0 20px}
 .nav-r .btn{display:none}
-.lead{font-size:17px}
+.lead{font-size:17px;margin-bottom:24px}
 .cta .btn{flex:1 1 100%}
-.show{padding-bottom:56px}
+.proof{font-size:14px;gap:8px 16px;margin-top:20px}
+.show{padding-bottom:20px}
 .phone{width:34%;right:-4px}
-.chip1{left:-8px;top:auto;bottom:118px}.chip2{display:none}
+.chip1{left:-8px;top:auto;bottom:70px}
 .chip{padding:8px 12px 8px 8px}.chip .ic{width:32px;height:32px}
-.inc ul{grid-template-columns:1fr;gap:14px}
-.cmp{padding:22px 14px}.cmp table{font-size:14px;min-width:470px}.cmp th,.cmp td{padding:12px 8px}.cmp td:first-child,.cmp th:first-child{width:150px;padding-left:4px}
-.extras{padding:20px}
-.stage{padding:20px 56px 24px 18px}.stage .phone{right:14px;bottom:12px;width:28%}
-.wk-b{padding:22px 22px 24px}.wk h3{font-size:24px}
-.t{padding:24px;border-radius:22px}
-.gauges{grid-template-columns:repeat(3,1fr);gap:8px}.gauges a{padding:12px 4px}.ring{width:64px;height:64px}.ring b{font-size:19px}.gauges span{font-size:13px}.wk.feat .wk-b{padding:22px 22px 24px}
-.mini{flex-direction:column;align-items:flex-start;padding:14px}.mini img{width:100%}
-.me-ph figcaption{left:12px;right:12px;bottom:12px}
-.cert img{width:84px}
-.p{padding:28px 24px}
-.cmp{padding:22px 16px}.swipe{display:flex}.cmp td:first-child{min-width:150px;box-shadow:6px 0 8px -6px rgba(0,0,0,.12)}
-details{padding:0 18px}
+.sub{font-size:16.5px;margin-bottom:32px}
+/* pruébalo: tarjetas que se deslizan de lado */
+.try{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin:0 -20px;padding:4px 20px 14px;scrollbar-width:none}
+.try::-webkit-scrollbar{display:none}
+.tc{flex:0 0 86%;scroll-snap-align:center}
+.tc:hover{transform:none}
+.vis{height:170px}
+.tc-b{padding:18px 20px 20px}.tc h3{font-size:21px}
+.qr{display:none}
+.look{gap:6px}.look .pz{width:60px;padding:5px}.look .pz i{height:56px}.look .tot{padding:9px 10px}.look .tot b{font-size:16px}
+.vis{padding:14px}
+.hint{display:flex!important}
+.works{gap:12px}
+.wk{border-radius:18px}.wk div{padding:12px 12px 14px}.wk b{font-size:15px}.wk small{font-size:13px}.wk b .i{display:none}
+/* planes: también se deslizan de lado; empieza mostrando el Estándar */
+.plans{display:flex;max-width:none;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin:0 -20px;padding:20px 20px 14px;scrollbar-width:none;align-items:stretch}
+.plans::-webkit-scrollbar{display:none}
+.p{flex:0 0 86%;scroll-snap-align:center;padding:26px 22px;gap:12px}
+.p:hover{transform:none}
+.p ul{font-size:15px;gap:8px}
+.more{padding:0 16px}
+.cmp{font-size:14px;min-width:470px}.cmp th,.cmp td{padding:11px 8px}.cmp td:first-child,.cmp th:first-child{min-width:150px;padding-left:4px;box-shadow:6px 0 8px -6px rgba(0,0,0,.12)}
+.swipe{display:flex}
+.speed{padding:22px}
+.gauges{grid-template-columns:repeat(5,1fr);gap:4px}.gauges a{padding:10px 2px;border-radius:14px}.ring{width:52px;height:52px}.ring b{font-size:15px}.gauges span{font-size:11.5px}.gauges small{display:none}
+.me-in{padding:28px 24px 26px}
+.facts{grid-template-columns:1fr}
+.faq details{padding:0 18px}
+legend{font-size:17px}
+.opts span{font-size:14.5px;min-height:44px;padding:9px 14px}
+.res{padding:24px 22px}.res h3{font-size:34px}
+.wa-float{right:14px;bottom:14px;width:54px;height:54px}
 }
+.hint{display:none;align-items:center;gap:8px;font-size:14px;color:var(--mut);margin:-16px 0 14px}.hint .i{width:18px;height:18px}
 @media (prefers-reduced-motion:reduce){
 html{scroll-behavior:auto}
 .rv{opacity:1;transform:none;transition:none}
-.up,.chip,.wa-float{animation:none}
+.up,.chip,.stamp li.on,.v1,.v2,.n1,.n2,.res.pop{animation:none}
+.v1,.n1{opacity:0}.v2,.n2{opacity:1}
 .scr img{transition:none}
 .ring .fg{transition:none}
 }
@@ -403,61 +466,46 @@ html{scroll-behavior:auto}
 <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
 <symbol id="i-minus" viewBox="0 0 24 24"><path d="M7 12h10"/></symbol>
 <symbol id="i-phone" viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="2.5"/><path d="M11 18h2"/></symbol>
-<symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></symbol>
 <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
-<symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8z"/></symbol>
-<symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4 2.5-2.5z"/></symbol>
 <symbol id="i-gauge" viewBox="0 0 24 24"><path d="M12 14l4-4"/><path d="M3.3 16a9 9 0 1 1 17.4 0"/><circle cx="12" cy="14" r="1.5"/></symbol>
 <symbol id="i-share" viewBox="0 0 24 24"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4"/></symbol>
 <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6l8-3z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></symbol>
-<symbol id="i-cap" viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5-10-5z"/><path d="M6 11v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/><path d="M22 9v6"/></symbol>
 <symbol id="i-rocket" viewBox="0 0 24 24"><path d="M5 15c-1.5 1.3-2 4-2 6 2 0 4.7-.5 6-2"/><path d="M9 15l-3-3c1-3.5 4-8 12-9-.9 8-5.5 11-9 12z"/><circle cx="15" cy="9" r="1.5"/></symbol>
-<symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3z"/><path d="M19 16l.7 2 2 .7-2 .7-.7 2-.7-2-2-.7 2-.7.7-2z"/></symbol>
-<symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
-<symbol id="i-camera" viewBox="0 0 24 24"><path d="M4 8h3l2-3h6l2 3h3a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"/><circle cx="12" cy="13.5" r="3.5"/></symbol>
-<symbol id="i-link" viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></symbol>
-<symbol id="i-hand" viewBox="0 0 24 24"><path d="M9 11V5a1.5 1.5 0 0 1 3 0v5"/><path d="M12 10V4a1.5 1.5 0 0 1 3 0v6"/><path d="M15 10V6a1.5 1.5 0 0 1 3 0v8a7 7 0 0 1-7 7h-1a6 6 0 0 1-5-2.7L3 15a1.5 1.5 0 0 1 2.4-1.8L9 16v-5"/></symbol>
-<symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10"/></symbol>
 <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></symbol>
-<symbol id="i-tag" viewBox="0 0 24 24"><path d="M3 12V4a1 1 0 0 1 1-1h8l9 9-9 9-9-9z"/><circle cx="7.5" cy="7.5" r="1.5"/></symbol>
-<symbol id="i-columns" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M12 4v16M6.5 9h2M15.5 9h2M6.5 13h2M15.5 13h2"/></symbol>
-<symbol id="i-sliders" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M12 4v16"/><circle cx="12" cy="12" r="2.5"/></symbol>
-<symbol id="i-scissors" viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.1 8.1 20 20M8.1 15.9 20 4"/></symbol>
-<symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
-<symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="M8.5 14 7 22l5-3 5 3-1.5-8"/></symbol>
+<symbol id="i-hand" viewBox="0 0 24 24"><path d="M9 11V5a1.5 1.5 0 0 1 3 0v5"/><path d="M12 10V4a1.5 1.5 0 0 1 3 0v6"/><path d="M15 10V6a1.5 1.5 0 0 1 3 0v8a7 7 0 0 1-7 7h-1a6 6 0 0 1-5-2.7L3 15a1.5 1.5 0 0 1 2.4-1.8L9 16v-5"/></symbol>
 <symbol id="i-wa" viewBox="0 0 32 32"><path d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.2.6 4.4 1.7 6.3L3 29l7.3-1.9c1.8 1 3.8 1.5 5.8 1.5 7 0 12.7-5.6 12.7-12.6S23 3 16 3zm0 23.1c-1.9 0-3.7-.5-5.3-1.4l-.4-.2-4.3 1.1 1.2-4.2-.3-.4c-1-1.7-1.5-3.6-1.5-5.5C5.4 9.8 10.2 5.1 16 5.1s10.6 4.7 10.6 10.5S21.8 26.1 16 26.1zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1c-.3-.2-1.3-.5-2.5-1.6-.9-.8-1.6-1.8-1.7-2.1s0-.5.1-.6l.5-.6c.2-.2.2-.4.3-.6s0-.4 0-.6-.7-1.7-1-2.3c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4s-1.2 1.1-1.2 2.7 1.2 3.1 1.3 3.3c.2.2 2.3 3.5 5.6 4.9.8.3 1.4.5 1.9.7.8.2 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.7-.4z"/></symbol>
 </defs></svg>
 
 <header id="hd">
 <div class="wrap nav">
 <a class="brand" href="#inicio" aria-label="nuByte, agencia digital: ir al inicio"><img src="img/nubyte-logo-blanco.svg" alt="nuByte · Agencia digital" width="123" height="34"></a>
-<nav class="links" aria-label="Principal"><a href="#trabajos">Trabajos</a><a href="#nivel">Calidad</a><a href="#sobre-mi">Sobre mí</a><a href="#planes">Planes</a><a href="#como">Cómo trabajo</a><a href="#preguntas">Preguntas</a></nav>
+<nav class="links" aria-label="Principal"><a href="#pruebalo">Pruébalo</a><a href="#trabajos">Trabajos</a><a href="#que-plan">¿Qué plan?</a><a href="#planes">Planes</a><a href="#sobre-mi">Sobre mí</a><a href="#preguntas">Preguntas</a></nav>
 <div class="nav-r">
-<a class="btn btn-g btn-sm" href="#contacto">Pide tu demo gratis</a>
+<a class="btn btn-g btn-sm" href="https://wa.me/51900202072?text=Hola%20nuByte%2C%20quiero%20una%20demo%20gratis%20de%20p%C3%A1gina%20web%20para%20mi%20negocio." target="_blank" rel="noopener">Pide tu demo gratis</a>
 <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="mnav"><span></span><span></span><span></span></button>
 </div>
 </div>
 </header>
 <nav class="mnav" id="mnav" aria-label="Menú" hidden>
+<a href="#pruebalo">Pruébalo tú mismo<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
 <a href="#trabajos">Trabajos<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-<a href="#nivel">Calidad<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-<a href="#sobre-mi">Sobre mí<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+<a href="#que-plan">¿Qué plan necesitas?<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
 <a href="#planes">Planes<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-<a href="#como">Cómo trabajo<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+<a href="#sobre-mi">Sobre mí<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
 <a href="#preguntas">Preguntas<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-<a class="btn btn-g btn-lg" href="#contacto">Pide tu demo gratis<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+<a class="btn btn-g btn-lg" href="https://wa.me/51900202072?text=Hola%20nuByte%2C%20quiero%20una%20demo%20gratis%20de%20p%C3%A1gina%20web%20para%20mi%20negocio." target="_blank" rel="noopener"><svg class="wa" aria-hidden="true"><use href="#i-wa"/></svg>Pide tu demo gratis</a>
 </nav>
 
 <main>
 <div class="hero" id="inicio">
 <div class="wrap hero-g">
 <div>
-<span class="eyebrow"><i></i>Agencia digital · Páginas web para negocios de Huánuco</span>
-<h1>Que tus clientes te encuentren en internet y te <em>escriban por WhatsApp</em>.</h1>
-<p class="lead">En nuByte hacemos páginas web modernas para negocios, a precio local y conectadas directo a tu WhatsApp. Te atiende directamente su fundador, <b>Denis Tumbay</b>, huanuqueño y estudiante de Economía en la PUCP (Pontificia Universidad Católica del Perú).</p>
+<span class="eyebrow"><i></i>Agencia digital · Huánuco</span>
+<h1>Que tus clientes te encuentren en internet y te escriban por WhatsApp.</h1>
+<p class="lead">Páginas web modernas para negocios, a precio local y conectadas a tu WhatsApp. Te atiende directamente el fundador, <b>Denis Tumbay</b>.</p>
 <div class="cta">
-<a class="btn btn-g btn-lg" href="#contacto">Pide tu demo gratis<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-<a class="btn btn-o btn-lg" href="#trabajos"><svg class="i" aria-hidden="true"><use href="#i-grid"/></svg>Ver trabajos</a>
+<a class="btn btn-g btn-lg" href="https://wa.me/51900202072?text=Hola%20nuByte%2C%20quiero%20una%20demo%20gratis%20de%20p%C3%A1gina%20web%20para%20mi%20negocio." target="_blank" rel="noopener"><svg class="wa" aria-hidden="true"><use href="#i-wa"/></svg>Pide tu demo gratis</a>
+<a class="btn btn-o btn-lg" href="#pruebalo"><svg class="i" aria-hidden="true"><use href="#i-hand"/></svg>Prueba las demos</a>
 </div>
 <ul class="proof"><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Demo gratis</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Lista en días</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Pagas 50% al inicio</li></ul>
 </div>
@@ -479,7 +527,6 @@ html{scroll-behavior:auto}
 <img data-src="img/h-huellitas-m.webp" width="320" height="624" alt="Veterinaria Huellitas vista en celular">
 </div></div>
 <div class="chip chip1"><span class="ic"><svg class="i" aria-hidden="true"><use href="#i-gauge"/></svg></span><div><span class="sc">94–100</span><br>Velocidad en Google</div></div>
-<div class="chip chip2"><span class="ic"><svg class="i" aria-hidden="true"><use href="#i-chat"/></svg></span><div><b>Pedido listo</b>Llega a tu WhatsApp</div></div>
 </div>
 <ul class="picker" id="picker" aria-label="Elige una demo para verla">
 <li><button type="button" aria-pressed="true" data-i="0">Nativa</button></li>
@@ -490,150 +537,157 @@ html{scroll-behavior:auto}
 </ul>
 </div>
 </div>
-<div class="wrap inc">
-<ul>
-<li><span class="ic"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg></span>Se ve perfecto en celular</li>
-<li><span class="ic"><svg class="i" aria-hidden="true"><use href="#i-chat"/></svg></span>Formulario que llega a tu WhatsApp</li>
-<li><span class="ic"><svg class="i" aria-hidden="true"><use href="#i-pin"/></svg></span>Ficha de Google Maps arreglada</li>
-<li><span class="ic"><svg class="i" aria-hidden="true"><use href="#i-bolt"/></svg></span>Rápida y segura</li>
-<li><span class="ic"><svg class="i" aria-hidden="true"><use href="#i-wrench"/></svg></span>Cambios cada mes</li>
-</ul>
-</div>
 </div>
 
-<section id="trabajos">
+<section id="pruebalo">
+<div class="wrap">
+<span class="kicker rv">Demos que funcionan</span>
+<h2 class="h2 rv d1">Pruébalo tú mismo</h2>
+<p class="sub rv d2">No son dibujos: ábrelas y úsalas como lo haría tu cliente. Cualquiera de estas funciones puede ir en tu página.</p>
+<p class="hint"><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg>Desliza para ver las 4</p>
+<div class="try">
+
+<article class="tc rv">
+<div class="vis" aria-hidden="true">
+<div class="stamp"><div class="top"><b>Filo.</b>Tarjeta de sellos</div>
+<ol><li class="on"></li><li class="on"></li><li class="on"></li><li class="on"></li><li class="on"></li><li class="on"></li><li></li><li></li><li></li><li></li></ol>
+<div class="bt"><span><b>6/10</b> sellos</span><span>Premio: <b>corte gratis</b></span></div></div>
+</div>
+<div class="tc-b">
+<div class="tags"><span class="tag k">Filo Barber</span><span class="tag">Incluida en Profesional</span></div>
+<h3>Tarjeta de sellos</h3>
+<p>Tus clientes juntan sellos en su celular y vuelven por su premio. Sin apps y sin cartoncitos que se pierden.</p>
+<div class="qr"><img src="img/qr-filo.svg" width="76" height="76" loading="lazy" alt="Código QR que abre la tarjeta de sellos de Filo Barber"><span><b>Escanéalo con tu celular</b>y suma sellos como un cliente.</span></div>
+<a class="go" href="https://filobarber-demo.vercel.app/#tarjeta" target="_blank" rel="noopener">Pruébala<svg class="i" aria-hidden="true"><use href="#i-out"/></svg><span class="sr"> (se abre en otra pestaña)</span></a>
+</div>
+</article>
+
+<article class="tc rv d1">
+<div class="vis" aria-hidden="true">
+<div class="look">
+<div class="pz"><i style="background:linear-gradient(160deg,#C9E86A,#8DBA2E)"></i>Polera</div><span class="plus">+</span>
+<div class="pz"><i style="background:linear-gradient(160deg,#A9C4DE,#6F90B5)"></i>Jean</div>
+<div class="tot"><s>S/ 249</s><b>S/ 224</b>look −10%</div>
+</div>
+</div>
+<div class="tc-b">
+<div class="tags"><span class="tag k">Nativa</span><span class="tag">Sección estrella · Estándar</span></div>
+<h3>Arma el look</h3>
+<p>Prendas que combinan, listas para llevar. El cliente elige su talla de cada una y el descuento del look completo se aplica solo.</p>
+<a class="go" href="https://nativa-demo.vercel.app/#looks" target="_blank" rel="noopener">Pruébalo<svg class="i" aria-hidden="true"><use href="#i-out"/></svg><span class="sr"> (se abre en otra pestaña)</span></a>
+</div>
+</article>
+
+<article class="tc rv">
+<div class="vis">
+<div class="sync" role="img" aria-label="Ejemplo: cambias el precio de una prenda en tu hoja de Google y la página muestra el precio nuevo">
+<div class="sheet" aria-hidden="true"><div class="hd">Hoja de Google</div><table><tr><td>Polo</td><td class="p">35</td></tr><tr class="hl"><td>Polera</td><td class="p"><span class="cellv"><span class="v1">95</span><span class="v2">79</span></span></td></tr><tr><td>Casaca</td><td class="p">149</td></tr></table></div>
+<svg class="i arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+<div class="card-p" aria-hidden="true"><i></i><b>Polera verde neón</b><span class="pr2"><span class="n1">S/ 95</span><span class="n2">S/ 79</span></span></div>
+</div>
+</div>
+<div class="tc-b">
+<div class="tags"><span class="tag k">Nativa</span><span class="tag">Profesional</span></div>
+<h3>Catálogo que actualizas tú</h3>
+<p>Cambias un precio, una talla o una foto en una hoja de Google desde tu celular, y tu página se actualiza sola. Sin esperar a nadie.</p>
+<a class="go" href="https://nativa-demo.vercel.app/#catalogo" target="_blank" rel="noopener">Ver el catálogo de Nativa<svg class="i" aria-hidden="true"><use href="#i-out"/></svg><span class="sr"> (se abre en otra pestaña)</span></a>
+</div>
+</article>
+
+<article class="tc rv d1">
+<div class="vis" aria-hidden="true">
+<div class="cal"><div class="m">Diciembre <span>Elige un día</span></div>
+<ol><li>14</li><li>15</li><li>16</li><li>17</li><li class="f">18</li><li class="f">19</li><li>20</li><li class="f sel">21</li><li class="f">22</li><li class="f">23</li><li class="f">24</li><li>25</li><li class="f">26</li><li>27</li></ol>
+<div class="hrs"><span>9:00</span><span class="ok">10:30 ✓</span><span>4:00</span></div></div>
+</div>
+<div class="tc-b">
+<div class="tags"><span class="tag k">Alba Dental</span><span class="tag">Profesional</span></div>
+<h3>Reservas en línea</h3>
+<p>El paciente ve los días y horas libres y agenda solo, a cualquier hora. La cita te llega confirmada.</p>
+<a class="go" href="https://albadental-huanuco.vercel.app/#citas" target="_blank" rel="noopener">Pruébalo<svg class="i" aria-hidden="true"><use href="#i-out"/></svg><span class="sr"> (se abre en otra pestaña)</span></a>
+</div>
+</article>
+
+</div>
+</div>
+</section>
+
+<section id="trabajos" class="soft">
 <div class="wrap">
 <span class="kicker rv">Trabajos</span>
-<h2 class="h2 rv d1">Así se vería la página de <em>tu negocio</em></h2>
-<p class="sub rv d2">Ábrelas desde tu celular y prueba el formulario: el mensaje te llega listo por WhatsApp. Cada una tiene una sección estrella pensada para su rubro.</p>
+<h2 class="h2 rv d1">Así se vería la página de tu negocio</h2>
+<p class="sub rv d2">Páginas completas, una por rubro. Ábrelas desde tu celular: el pedido o la cita llega listo por WhatsApp.</p>
 <div class="works">
-<article class="wk feat rv">
-<div class="stage" style="--st:#E9DFD2"><div class="bwin"><div class="bar"><i></i><i></i><i></i><span>nativa-demo.vercel.app</span></div><div class="scr"><img loading="lazy" src="img/w-nativa-d.webp" srcset="img/w-nativa-d-s.webp 480w, img/w-nativa-d.webp 960w" sizes="(max-width:760px) 82vw, 600px" width="960" height="600" alt="Ficha de producto de Nativa: fotos de la prenda, colores, tallas con stock y botón para pedir por WhatsApp"></div></div><div class="phone"><div class="scr"><img loading="lazy" src="img/w-nativa-m.webp" width="320" height="624" alt="La ficha de producto de Nativa en celular"></div></div></div>
-<div class="wk-b"><span class="star"><svg class="i" aria-hidden="true"><use href="#i-tag"/></svg>Sección estrella: ficha de producto</span><h3>Nativa · Tienda de ropa</h3><p>Cada prenda con fotos, colores, tallas y stock por talla. El cliente arma su bolsa y te manda el pedido completo por WhatsApp.</p><a class="go" href="https://nativa-demo.vercel.app" target="_blank" rel="noopener">Ver demo en vivo<svg class="i" aria-hidden="true"><use href="#i-out"/></svg><span class="sr"> (se abre en otra pestaña)</span></a></div>
-</article>
-<article class="wk rv">
-<div class="stage" style="--st:#1C1E24"><div class="bwin"><div class="bar"><i></i><i></i><i></i><span>titangym-demo.vercel.app</span></div><div class="scr"><img loading="lazy" src="img/w-titan-d.webp" srcset="img/w-titan-d-s.webp 480w, img/w-titan-d.webp 960w" sizes="(max-width:760px) 82vw, 600px" width="960" height="600" alt="Comparador de planes de Titán Gym: dos planes lado a lado con lo que incluye cada uno"></div></div><div class="phone"><div class="scr"><img loading="lazy" src="img/w-titan-m.webp" width="320" height="624" alt="El comparador de planes de Titán Gym en celular"></div></div></div>
-<div class="wk-b"><span class="star"><svg class="i" aria-hidden="true"><use href="#i-columns"/></svg>Sección estrella: comparador de planes</span><h3>Titán Gym</h3><p>El cliente elige dos planes y ve al toque en qué se diferencian. Además: horario de clases y clase gratis por WhatsApp.</p><a class="go" href="https://titangym-demo.vercel.app" target="_blank" rel="noopener">Ver demo en vivo<svg class="i" aria-hidden="true"><use href="#i-out"/></svg><span class="sr"> (se abre en otra pestaña)</span></a></div>
-</article>
-<article class="wk rv d1">
-<div class="stage" style="--st:#DCEEF5"><div class="bwin"><div class="bar"><i></i><i></i><i></i><span>albadental-huanuco.vercel.app</span></div><div class="scr"><img loading="lazy" src="img/w-alba-d.webp" srcset="img/w-alba-d-s.webp 480w, img/w-alba-d.webp 960w" sizes="(max-width:760px) 82vw, 600px" width="960" height="600" alt="Antes y después de Alba Dental: una foto con una línea que se desliza para comparar"></div></div><div class="phone"><div class="scr"><img loading="lazy" src="img/w-alba-m.webp" width="320" height="624" alt="El antes y después de Alba Dental en celular"></div></div></div>
-<div class="wk-b"><span class="star"><svg class="i" aria-hidden="true"><use href="#i-sliders"/></svg>Sección estrella: antes y después</span><h3>Alba Dental</h3><p>Desliza la línea sobre la foto y mira el cambio de cada tratamiento. Además: calculadora de cuotas y agenda de citas.</p><a class="go" href="https://albadental-huanuco.vercel.app" target="_blank" rel="noopener">Ver demo en vivo<svg class="i" aria-hidden="true"><use href="#i-out"/></svg><span class="sr"> (se abre en otra pestaña)</span></a></div>
-</article>
-<article class="wk rv">
-<div class="stage" style="--st:#12261C"><div class="bwin"><div class="bar"><i></i><i></i><i></i><span>filobarber-demo.vercel.app</span></div><div class="scr"><img loading="lazy" src="img/w-filo-d.webp" srcset="img/w-filo-d-s.webp 480w, img/w-filo-d.webp 960w" sizes="(max-width:760px) 82vw, 600px" width="960" height="600" alt="Catálogo de cortes de Filo Barber Studio con filtros por estilo y botón Lo quiero"></div></div><div class="phone"><div class="scr"><img loading="lazy" src="img/w-filo-m.webp" width="320" height="624" alt="El catálogo de cortes de Filo Barber en celular"></div></div></div>
-<div class="wk-b"><span class="star"><svg class="i" aria-hidden="true"><use href="#i-scissors"/></svg>Sección estrella: catálogo de cortes</span><h3>Filo Barber Studio</h3><p>Filtros por estilo y botón «Lo quiero»: el corte elegido pasa directo a la reserva, con barbero y hora libre.</p><a class="go" href="https://filobarber-demo.vercel.app" target="_blank" rel="noopener">Ver demo en vivo<svg class="i" aria-hidden="true"><use href="#i-out"/></svg><span class="sr"> (se abre en otra pestaña)</span></a></div>
-</article>
-<article class="wk rv d1">
-<div class="stage" style="--st:#F8E4D2"><div class="bwin"><div class="bar"><i></i><i></i><i></i><span>huellitas-demo.vercel.app</span></div><div class="scr"><img loading="lazy" src="img/w-huellitas-d.webp" srcset="img/w-huellitas-d-s.webp 480w, img/w-huellitas-d.webp 960w" sizes="(max-width:760px) 82vw, 600px" width="960" height="600" alt="Citas de Veterinaria Huellitas: formulario para reservar y botón de emergencia 24 horas"></div></div><div class="phone"><div class="scr"><img loading="lazy" src="img/w-huellitas-m.webp" width="320" height="624" alt="El formulario de citas de Huellitas en celular, con el botón de emergencia"></div></div></div>
-<div class="wk-b"><span class="star"><svg class="i" aria-hidden="true"><use href="#i-calendar"/></svg>Sección estrella: citas y urgencias</span><h3>Veterinaria Huellitas</h3><p>Reserva de cita en un minuto por WhatsApp y botón de emergencia 24 h siempre a mano. Además: servicios con precios.</p><a class="go" href="https://huellitas-demo.vercel.app" target="_blank" rel="noopener">Ver demo en vivo<svg class="i" aria-hidden="true"><use href="#i-out"/></svg><span class="sr"> (se abre en otra pestaña)</span></a></div>
-</article>
+<a class="wk rv" href="https://nativa-demo.vercel.app" target="_blank" rel="noopener"><img loading="lazy" src="img/w-nativa-d-s.webp" width="480" height="300" alt="Página de Nativa: ficha de producto con fotos, colores, tallas y botón para pedir por WhatsApp"><div><b>Nativa<svg class="i" aria-hidden="true"><use href="#i-out"/></svg></b><small>Tienda de ropa · ficha con tallas y stock</small></div><span class="sr"> (se abre en otra pestaña)</span></a>
+<a class="wk rv d1" href="https://albadental-huanuco.vercel.app" target="_blank" rel="noopener"><img loading="lazy" src="img/w-alba-d-s.webp" width="480" height="300" alt="Página de Alba Dental: antes y después con una línea que se desliza"><div><b>Alba Dental<svg class="i" aria-hidden="true"><use href="#i-out"/></svg></b><small>Consultorio dental · antes y después</small></div><span class="sr"> (se abre en otra pestaña)</span></a>
+<a class="wk rv d2" href="https://filobarber-demo.vercel.app" target="_blank" rel="noopener"><img loading="lazy" src="img/w-filo-d-s.webp" width="480" height="300" alt="Página de Filo Barber Studio: catálogo de cortes con filtros"><div><b>Filo Barber<svg class="i" aria-hidden="true"><use href="#i-out"/></svg></b><small>Barbería · catálogo de cortes</small></div><span class="sr"> (se abre en otra pestaña)</span></a>
+<a class="wk rv" href="https://titangym-demo.vercel.app" target="_blank" rel="noopener"><img loading="lazy" src="img/w-titan-d-s.webp" width="480" height="300" alt="Página de Titán Gym: comparador de planes lado a lado"><div><b>Titán Gym<svg class="i" aria-hidden="true"><use href="#i-out"/></svg></b><small>Gimnasio · comparador de planes</small></div><span class="sr"> (se abre en otra pestaña)</span></a>
+<a class="wk rv d1" href="https://huellitas-demo.vercel.app" target="_blank" rel="noopener"><img loading="lazy" src="img/w-huellitas-d-s.webp" width="480" height="300" alt="Página de Veterinaria Huellitas: reserva de citas y botón de emergencia"><div><b>Huellitas<svg class="i" aria-hidden="true"><use href="#i-out"/></svg></b><small>Veterinaria · citas y urgencias 24 h</small></div><span class="sr"> (se abre en otra pestaña)</span></a>
+<a class="wk rv d2" href="https://cerojale.vercel.app" target="_blank" rel="noopener"><img loading="lazy" src="img/cerojale.jpg" width="960" height="577" alt="CeroJale: plataforma web con usuarios y pagos con Yape"><div><b>CeroJale<svg class="i" aria-hidden="true"><use href="#i-out"/></svg></b><small>Plataforma con usuarios y pagos con Yape</small><span class="tag">Proyecto propio</span></div><span class="sr"> (se abre en otra pestaña)</span></a>
 </div>
-<a class="mini rv" href="https://cerojale.vercel.app" target="_blank" rel="noopener"><img loading="lazy" src="img/cerojale.jpg" width="960" height="577" alt="Captura de CeroJale, plataforma web con usuarios y pagos con Yape"><div><b>CeroJale <span class="pill">Proyecto propio</span></b><small>Plataforma con usuarios, pagos con Yape y base de datos, en línea.</small></div><svg class="i" aria-hidden="true"><use href="#i-out"/></svg><span class="sr"> (se abre en otra pestaña)</span></a>
 </div>
 </section>
 
-<section id="nivel" class="dark">
+<section id="que-plan" class="dark">
 <div class="wrap">
-<span class="kicker rv">Calidad que puedes comprobar</span>
-<h2 class="h2 rv d1">Tu página, al nivel de <em>las grandes</em></h2>
-<p class="sub rv d2">Nada de testimonios inventados: estos son datos reales de las demos, y puedes medirlos tú mismo.</p>
-<div class="lv">
-<div class="t speed rv">
-<div>
-<span class="ic"><svg class="i" aria-hidden="true"><use href="#i-gauge"/></svg></span>
-<div class="big" style="margin-top:14px">94–100<small>en Google PageSpeed, en celular</small></div>
-<p style="margin-top:14px">La herramienta de Google que mide qué tan rápido carga una página. Una página lenta pierde clientes antes de que la vean.</p>
-<p class="note">Prueba de celular en PageSpeed Insights, diciembre de 2026. Toca una demo para medirla tú mismo.</p>
+<span class="kicker rv">En 3 toques</span>
+<h2 class="h2 rv d1">¿Qué plan necesitas?</h2>
+<p class="sub rv d2">Responde 3 preguntas simples y te digo qué plan le conviene a tu negocio.</p>
+<div class="quiz">
+<form class="qs" id="quiz" onsubmit="return false">
+<fieldset class="rv">
+<legend><span>1/3</span>¿Qué quieres que haga tu página?</legend>
+<div class="opts">
+<label><input type="radio" name="q1" value="1"><span>Que me encuentren en Google y me escriban</span></label>
+<label><input type="radio" name="q1" value="2"><span>Mostrar mis productos o servicios con precios y recibir pedidos</span></label>
+<label><input type="radio" name="q1" value="3"><span>Que mis clientes reserven su cita solos, en línea</span></label>
 </div>
-<ul class="gauges" id="gauges">
-<li><a href="https://pagespeed.web.dev/analysis?url=https%3A%2F%2Fnativa-demo.vercel.app%2F&amp;form_factor=mobile" target="_blank" rel="noopener"><span class="ring"><svg viewBox="0 0 80 80" aria-hidden="true"><circle class="bgc" cx="40" cy="40" r="36"/><circle class="fg" cx="40" cy="40" r="36" data-v="99"/></svg><b>99</b></span><span>Nativa</span><small>Medir<svg class="i" aria-hidden="true"><use href="#i-out"/></svg></small></a></li>
-<li><a href="https://pagespeed.web.dev/analysis?url=https%3A%2F%2Fhuellitas-demo.vercel.app%2F&amp;form_factor=mobile" target="_blank" rel="noopener"><span class="ring"><svg viewBox="0 0 80 80" aria-hidden="true"><circle class="bgc" cx="40" cy="40" r="36"/><circle class="fg" cx="40" cy="40" r="36" data-v="94"/></svg><b>94</b></span><span>Huellitas</span><small>Medir<svg class="i" aria-hidden="true"><use href="#i-out"/></svg></small></a></li>
-<li><a href="https://pagespeed.web.dev/analysis?url=https%3A%2F%2Ftitangym-demo.vercel.app%2F&amp;form_factor=mobile" target="_blank" rel="noopener"><span class="ring"><svg viewBox="0 0 80 80" aria-hidden="true"><circle class="bgc" cx="40" cy="40" r="36"/><circle class="fg" cx="40" cy="40" r="36" data-v="98"/></svg><b>98</b></span><span>Titán Gym</span><small>Medir<svg class="i" aria-hidden="true"><use href="#i-out"/></svg></small></a></li>
-<li><a href="https://pagespeed.web.dev/analysis?url=https%3A%2F%2Falbadental-huanuco.vercel.app%2F&amp;form_factor=mobile" target="_blank" rel="noopener"><span class="ring"><svg viewBox="0 0 80 80" aria-hidden="true"><circle class="bgc" cx="40" cy="40" r="36"/><circle class="fg" cx="40" cy="40" r="36" data-v="99"/></svg><b>99</b></span><span>Alba Dental</span><small>Medir<svg class="i" aria-hidden="true"><use href="#i-out"/></svg></small></a></li>
-<li><a href="https://pagespeed.web.dev/analysis?url=https%3A%2F%2Ffilobarber-demo.vercel.app%2F&amp;form_factor=mobile" target="_blank" rel="noopener"><span class="ring"><svg viewBox="0 0 80 80" aria-hidden="true"><circle class="bgc" cx="40" cy="40" r="36"/><circle class="fg" cx="40" cy="40" r="36" data-v="100"/></svg><b>100</b></span><span>Filo Barber</span><small>Medir<svg class="i" aria-hidden="true"><use href="#i-out"/></svg></small></a></li>
-</ul>
+</fieldset>
+<fieldset class="rv d1">
+<legend><span>2/3</span>¿Cuántos productos o servicios ofreces?</legend>
+<div class="opts">
+<label><input type="radio" name="q2" value="1"><span>Pocos, menos de 10</span></label>
+<label><input type="radio" name="q2" value="2"><span>Entre 10 y 30</span></label>
+<label><input type="radio" name="q2" value="2b"><span>Más de 30, o cambian cada semana, y prefiero que tú los subas</span></label>
+<label><input type="radio" name="q2" value="3"><span>Más de 30, o cambian cada semana, y quiero cambiarlos yo</span></label>
 </div>
-<div class="t half rv">
-<span class="ic"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg></span>
-<h3>Se ve perfecta en celular</h3>
-<p>Casi todos tus clientes te van a ver desde el celular. Por eso cada página se diseña primero para el teléfono.</p>
-<ul class="ticks">
-<li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Probada en pantallas de 375 px, sin nada cortado</li>
-<li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Menú de celular y botones grandes para el dedo</li>
-<li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Botón de WhatsApp siempre a la mano</li>
-</ul>
+</fieldset>
+<fieldset class="rv d2">
+<legend><span>3/3</span>¿Quieres una tarjeta de sellos para que tus clientes vuelvan?</legend>
+<div class="opts">
+<label><input type="radio" name="q3" value="si"><span>Sí</span></label>
+<label><input type="radio" name="q3" value="no"><span>No, por ahora</span></label>
 </div>
-<div class="t half rv d1">
-<span class="ic"><svg class="i" aria-hidden="true"><use href="#i-share"/></svg></span>
-<h3>Vista previa con foto en WhatsApp</h3>
-<p>Cuando compartes tu página, sale con foto, nombre y descripción, no como un enlace pelado.</p>
-<div class="wa-mock">
-<span class="mock-lab">Así se ve al compartir la demo de Filo Barber:</span>
-<div class="bub"><div class="pv"><img loading="lazy" src="img/wa-filo.webp" width="600" height="315" alt="Imagen de vista previa de Filo Barber Studio"><div><b>Filo Barber Studio — Huánuco</b><small>Cortes, fades y barba. Precios claros y reserva tu turno por WhatsApp, sin colas.</small><em>filobarber-demo.vercel.app</em></div></div><div class="lk">https://filobarber-demo.vercel.app</div><span class="tm">10:24</span></div>
-</div>
-</div>
-<div class="t half rv d2">
-<span class="ic"><svg class="i" aria-hidden="true"><use href="#i-pin"/></svg></span>
-<h3>Ficha de Google Maps</h3>
-<p>Arreglo tu ficha para que te encuentren cuando buscan tu rubro en Huánuco, con todo lo que el cliente necesita para llegar o escribirte.</p>
-<ul class="ticks">
-<li><svg class="i" aria-hidden="true"><use href="#i-clock"/></svg>Dirección y horario correctos</li>
-<li><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg>Fotos de tu local y tus trabajos</li>
-<li><svg class="i" aria-hidden="true"><use href="#i-chat"/></svg>Tu WhatsApp y tu teléfono</li>
-<li><svg class="i" aria-hidden="true"><use href="#i-link"/></svg>Enlace directo a tu página</li>
-</ul>
+</fieldset>
+</form>
+<div class="res rv d1" id="res" aria-live="polite">
+<p class="wait"><b>Tu plan aparece aquí.</b><br>Responde las 3 preguntas. Si prefieres verlos todos, están <a href="#planes" style="color:#fff">aquí abajo</a>.</p>
 </div>
 </div>
 </div>
 </section>
 
-<section class="soft">
-<div class="wrap">
-<span class="kicker rv">Por qué trabajar conmigo</span>
-<h2 class="h2 rv d1">Una página que te trae <em>clientes</em></h2>
-<p class="sub rv d2">No solo se ve bonita: está pensada para que más personas te encuentren y te escriban.</p>
-<div class="reasons">
-<div class="r rv"><div class="n">01</div><h3>Entiendo tu negocio</h3><p>Estudio Economía en la PUCP. Antes de diseñar, analizo qué necesita tu negocio para vender más.</p></div>
-<div class="r rv d1"><div class="n">02</div><h3>Soy de Huánuco</h3><p>Conozco la ciudad y a sus clientes. Te atiendo por WhatsApp todo el año y en persona cuando estoy en Huánuco.</p></div>
-<div class="r rv d2"><div class="n">03</div><h3>Rápido y a precio local</h3><p>Trabajo con herramientas modernas, con apoyo de inteligencia artificial, para entregar en días y cobrar menos.</p></div>
-<div class="r rv d3"><div class="n">04</div><h3>Te encuentran en Google</h3><p>Arreglo tu ficha de Google Maps y conecto tu página con tu WhatsApp.</p></div>
-</div>
-</div>
-</section>
-
-<section id="sobre-mi">
-<div class="wrap me">
-<!-- FOTO: para poner tu foto real, guárdala como img/foto-denis.jpg (vertical 4:5, por ejemplo 800 x 1000, menos de 300 KB) y reemplaza el archivo. -->
-<figure class="me-ph rv"><img loading="lazy" src="img/foto-denis.jpg" width="800" height="1000" alt="Denis Tumbay Ponce, fundador de nuByte"><figcaption><b>Denis Tumbay Ponce</b><span>Fundador de nuByte · Huánuco y Lima</span></figcaption></figure>
-<div>
-<span class="kicker rv">Sobre mí</span>
-<h2 class="h2 rv d1">Quién está detrás de <em>nuByte</em></h2>
-<p class="me-txt rv d2">Soy huanuqueño y estudio <b>Economía en la PUCP</b> (Pontificia Universidad Católica del Perú). Fundé nuByte para que los negocios de Huánuco consigan más clientes con una página web profesional. No solo diseño: pienso en cómo tu página te ayuda a vender.</p>
-<div class="facts">
-<div class="fact rv"><span class="ic"><svg class="i" aria-hidden="true"><use href="#i-cap"/></svg></span><div><b>Economía · PUCP</b><small>Pontificia Universidad Católica del Perú</small></div></div>
-<div class="fact rv d1"><span class="ic"><svg class="i" aria-hidden="true"><use href="#i-rocket"/></svg></span><div><b>Junior Achievement Perú</b><small>“La Compañía” 2022 · “JA School Startup” 2023</small></div></div>
-<a class="cert rv" href="https://academy.claude.com/verify/92716046cf53af8478142313d838f874" target="_blank" rel="noopener"><img loading="lazy" src="img/cert-claude-101.jpg?v=2" width="104" height="80" alt="Certificado Claude 101 de Claude Academy"><div><b>Claude 101</b><small>Claude Academy · Anthropic · Dic. 2026</small><span>Verificar certificado<svg class="i" aria-hidden="true"><use href="#i-out"/></svg></span></div></a>
-<a class="cert rv d1" href="https://academy.claude.com/verify/3eba84b9e0b6a13645abd2ed9547354e" target="_blank" rel="noopener"><img loading="lazy" src="img/cert-claude-code-101.jpg" width="104" height="80" alt="Certificado Claude Code 101 de Claude Academy"><div><b>Claude Code 101</b><small>Claude Academy · Anthropic · Dic. 2026</small><span>Verificar certificado<svg class="i" aria-hidden="true"><use href="#i-out"/></svg></span></div></a>
-</div>
-<div class="me-cta rv"><a class="btn btn-k" href="#contacto">Escríbeme<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a><a class="btn btn-l" href="#trabajos">Ver mis trabajos</a></div>
-</div>
-</div>
-</section>
-
-<section id="planes" class="soft">
+<section id="planes">
 <div class="wrap">
 <span class="kicker rv">Planes</span>
-<h2 class="h2 rv d1">Precios claros, <em>sin sorpresas</em></h2>
+<h2 class="h2 rv d1">Precios claros, sin sorpresas</h2>
 <p class="sub rv d2">Pagas una vez por la página y una cuota mensual pequeña por el mantenimiento. <b style="color:var(--k)">Precios de lanzamiento</b> para los primeros negocios de Huánuco.</p>
-<div class="plans">
-<div class="p rv"><div class="tg">Para empezar</div><h3>Básico</h3><div class="pr"><b>S/ 199</b> <span>pago único · + S/ 25 al mes</span></div><p class="for">Para negocios que recién quieren aparecer en internet.</p><ul><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Página de una sección, con diseño profesional</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Arreglo de tu ficha de Google Maps</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Botón de WhatsApp, ubicación y horario</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>1 cambio al mes</li></ul><a class="btn btn-l" href="#contacto">Lo quiero<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
-<div class="p hot rv d1"><span class="flag">El más pedido</span><div class="tg">Recomendado</div><h3>Estándar</h3><div class="pr"><b>S/ 499</b> <span>pago único · + S/ 40 al mes</span></div><p class="for">Para tiendas y negocios que venden.</p><ul><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Web de 3 a 5 secciones con tus fotos</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><span>Una <b>sección estrella</b> hecha para tu negocio (ejemplos: packs con descuento automático, ficha con tallas y stock, comparador de planes)</span></li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Catálogo con precios y pedidos que llegan listos a tu WhatsApp</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Mini análisis de tu competencia</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>2 cambios al mes (en tiendas: hasta 10 prendas nuevas por semana)</li></ul><a class="btn btn-g" href="#contacto">Lo quiero<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
-<div class="p rv d2"><div class="tg">Completo</div><h3>Profesional</h3><div class="pr"><b>S/ 899</b> <span>pago único · + S/ 60 al mes</span></div><p class="for">Para negocios con citas o mucho movimiento.</p><ul><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Todo lo del Estándar, con 2 secciones estrella</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Reservas en línea: el cliente ve los horarios libres y agenda solo</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Catálogo que tú mismo actualizas desde tu celular</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Tarjeta de sellos digital incluida (tus clientes juntan sellos y vuelven)</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Reporte mensual de visitas</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>3 cambios al mes</li></ul><a class="btn btn-l" href="#contacto">Lo quiero<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+<p class="hint"><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg>Desliza para ver los 3 planes</p>
+<div class="plans" id="plans">
+<div class="p rv"><div class="tg">Para empezar</div><h3>Básico</h3><div class="pr"><b>S/ 199</b> <span>pago único · + S/ 25 al mes</span></div><p class="for">Para negocios que recién quieren aparecer en internet.</p><ul><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Página de una sección, con diseño profesional</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Arreglo de tu ficha de Google Maps</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Botón de WhatsApp, ubicación y horario</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>1 cambio al mes</li></ul><a class="btn btn-l" href="https://wa.me/51900202072?text=Hola%20nuByte%2C%20me%20interesa%20el%20plan%20B%C3%A1sico%20%28S%2F%20199%20%2B%20S%2F%2025%20al%20mes%29.%20%C2%BFMe%20cuentas%20m%C3%A1s%3F" target="_blank" rel="noopener">Lo quiero<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+<div class="p hot rv d1"><span class="flag">El más pedido</span><div class="tg">Recomendado</div><h3>Estándar</h3><div class="pr"><b>S/ 499</b> <span>pago único · + S/ 40 al mes</span></div><p class="for">Para tiendas y negocios que venden.</p><ul><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Web de 3 a 5 secciones con tus fotos</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><span>Una <b>sección estrella</b> hecha para tu negocio (como «Arma el look» o la ficha con tallas y stock)</span></li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Catálogo con precios y pedidos que llegan listos a tu WhatsApp</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Mini análisis de tu competencia</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>2 cambios al mes (en tiendas: hasta 10 prendas nuevas por semana)</li></ul><a class="btn btn-g" href="https://wa.me/51900202072?text=Hola%20nuByte%2C%20me%20interesa%20el%20plan%20Est%C3%A1ndar%20%28S%2F%20499%20%2B%20S%2F%2040%20al%20mes%29.%20%C2%BFMe%20cuentas%20m%C3%A1s%3F" target="_blank" rel="noopener">Lo quiero<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+<div class="p rv d2"><div class="tg">Completo</div><h3>Profesional</h3><div class="pr"><b>S/ 899</b> <span>pago único · + S/ 60 al mes</span></div><p class="for">Para negocios con citas o mucho movimiento.</p><ul><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Todo lo del Estándar, con 2 secciones estrella</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Reservas en línea: el cliente ve los horarios libres y agenda solo</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Catálogo que tú mismo actualizas desde tu celular</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Tarjeta de sellos digital incluida</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Reporte mensual de visitas</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>3 cambios al mes</li></ul><a class="btn btn-l" href="https://wa.me/51900202072?text=Hola%20nuByte%2C%20me%20interesa%20el%20plan%20Profesional%20%28S%2F%20899%20%2B%20S%2F%2060%20al%20mes%29.%20%C2%BFMe%20cuentas%20m%C3%A1s%3F" target="_blank" rel="noopener">Lo quiero<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
 </div>
-<div class="cmp rv">
-<h3>Compara los planes</h3>
+<ul class="extras rv">
+<li><b>Tarjeta de sellos digital</b><span>S/ 35 al mes en Básico y Estándar · incluida en Profesional</span></li>
+<li><b>Dominio propio (minegocio.com)</b><span>Lo paga el negocio · aprox. S/ 50 al año</span></li>
+<li><b>Asistente de WhatsApp con IA</b><span><em class="soon">Próximamente</em></span></li>
+</ul>
+<details class="more rv">
+<summary>Ver la comparación completa<span class="pm" aria-hidden="true"></span></summary>
+<div class="in">
 <p class="swipe"><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg>Desliza la tabla para ver los 3 planes</p>
-<div class="tscroll"><table>
+<div class="tscroll"><table class="cmp">
 <tr><th scope="col"><span class="sr">Qué incluye</span></th><th scope="col">Básico</th><th scope="col" class="hl">Estándar</th><th scope="col">Profesional</th></tr>
 <tr><td>Ficha de Google Maps arreglada</td><td><svg class="i y" role="img" aria-label="Incluido"><use href="#i-check"/></svg></td><td class="hl"><svg class="i y" role="img" aria-label="Incluido"><use href="#i-check"/></svg></td><td><svg class="i y" role="img" aria-label="Incluido"><use href="#i-check"/></svg></td></tr>
 <tr><td>Botón de WhatsApp</td><td><svg class="i y" role="img" aria-label="Incluido"><use href="#i-check"/></svg></td><td class="hl"><svg class="i y" role="img" aria-label="Incluido"><use href="#i-check"/></svg></td><td><svg class="i y" role="img" aria-label="Incluido"><use href="#i-check"/></svg></td></tr>
@@ -645,7 +699,7 @@ html{scroll-behavior:auto}
 <tr><td>Pedidos que llegan listos a tu WhatsApp</td><td><svg class="i n" role="img" aria-label="No incluido"><use href="#i-minus"/></svg></td><td class="hl"><svg class="i y" role="img" aria-label="Incluido"><use href="#i-check"/></svg></td><td><svg class="i y" role="img" aria-label="Incluido"><use href="#i-check"/></svg></td></tr>
 <tr><td>Catálogo que actualizas tú mismo</td><td><svg class="i n" role="img" aria-label="No incluido"><use href="#i-minus"/></svg></td><td class="hl"><svg class="i n" role="img" aria-label="No incluido"><use href="#i-minus"/></svg></td><td><svg class="i y" role="img" aria-label="Incluido"><use href="#i-check"/></svg></td></tr>
 <tr><td>Reservas en línea (ve horarios libres y agenda)</td><td><svg class="i n" role="img" aria-label="No incluido"><use href="#i-minus"/></svg></td><td class="hl"><svg class="i n" role="img" aria-label="No incluido"><use href="#i-minus"/></svg></td><td><svg class="i y" role="img" aria-label="Incluido"><use href="#i-check"/></svg></td></tr>
-<tr><td>Tarjeta de sellos digital</td><td><svg class="i n" role="img" aria-label="No incluido"><use href="#i-minus"/></svg></td><td class="hl">Extra</td><td>Incluida</td></tr>
+<tr><td>Tarjeta de sellos digital</td><td>Extra</td><td class="hl">Extra</td><td>Incluida</td></tr>
 <tr><td>Análisis de tu competencia</td><td><svg class="i n" role="img" aria-label="No incluido"><use href="#i-minus"/></svg></td><td class="hl">Mini</td><td><svg class="i y" role="img" aria-label="Incluido"><use href="#i-check"/></svg></td></tr>
 <tr><td>Reporte mensual de visitas</td><td><svg class="i n" role="img" aria-label="No incluido"><use href="#i-minus"/></svg></td><td class="hl"><svg class="i n" role="img" aria-label="No incluido"><use href="#i-minus"/></svg></td><td><svg class="i y" role="img" aria-label="Incluido"><use href="#i-check"/></svg></td></tr>
 <tr><td>Rondas de cambios antes de publicar</td><td>1</td><td class="hl">2</td><td>3</td></tr>
@@ -653,25 +707,16 @@ html{scroll-behavior:auto}
 <tr><td>Tiempo de entrega</td><td>2 a 3 días</td><td class="hl">5 a 7 días</td><td>10 a 15 días</td></tr>
 <tr class="pr"><td>Precio</td><td>S/ 199<br><small>+ S/ 25 al mes</small></td><td class="hl">S/ 499<br><small>+ S/ 40 al mes</small></td><td>S/ 899<br><small>+ S/ 60 al mes</small></td></tr>
 </table></div>
-<p class="nota">No incluido: manejo de redes sociales.</p>
-<div class="star-q"><b>¿Qué es la sección estrella?</b> Una parte de tu página hecha a la medida de tu negocio, que resuelve lo que más te preguntan tus clientes. Por ejemplo, en una tienda con promos, la bolsa calcula el descuento sola.</div>
+<p class="nota"><b>¿Qué es la sección estrella?</b> Una parte de tu página hecha a la medida de tu negocio, que resuelve lo que más te preguntan tus clientes. No incluido en ningún plan: manejo de redes sociales.</p>
 </div>
-<div class="extras rv">
-<h3>Extras</h3>
-<ul>
-<li><b>Tarjeta de sellos digital</b><span>S/ 35 al mes · para Básico y Estándar</span></li>
-<li><b>Asistente de WhatsApp con IA</b><span><em class="soon">Próximamente</em></span></li>
-<li><b>Dominio propio (minegocio.com)</b><span>Lo paga el negocio · aprox. S/ 50 al año</span></li>
-</ul>
-</div>
-<p class="ex rv">Las demos de arriba son ejemplos del plan <b>Estándar</b>. <a href="#trabajos">Míralas aquí</a>.</p>
+</details>
 </div>
 </section>
 
-<section id="como">
+<section id="como" class="soft">
 <div class="wrap">
 <span class="kicker rv">Cómo trabajo</span>
-<h2 class="h2 rv d1">De la idea a tu página <em>en días</em></h2>
+<h2 class="h2 rv d1">De la idea a tu página en días</h2>
 <p class="sub rv d2">Tú solo me cuentas de tu negocio. Yo me encargo del resto.</p>
 <ol class="steps">
 <li class="st rv"><div class="c">1</div><h3>Conversamos</h3><p>Me cuentas de tu negocio por WhatsApp o en persona.</p></li>
@@ -679,21 +724,76 @@ html{scroll-behavior:auto}
 <li class="st rv d2"><div class="c">3</div><h3>La terminamos juntos</h3><p>Ajustamos textos, fotos y colores hasta que te guste.</p></li>
 <li class="st rv d3"><div class="c">4</div><h3>La publico</h3><p>Tu página queda en internet y yo me encargo del mantenimiento.</p></li>
 </ol>
-<div class="guar rv" id="garantia" style="margin-top:70px">
+<div class="guar rv" id="garantia">
 <div class="shield"><svg class="i" aria-hidden="true"><use href="#i-shield"/></svg></div>
-<div><h2>Mi garantía</h2><p>Te muestro la demo de tu página <b>gratis</b>. Si te gusta, pagas 50% para empezar y 50% al entregar. El primer mes de mantenimiento va de regalo.</p></div>
+<div><h3>Mi garantía</h3><p>Te muestro la demo de tu página <b>gratis</b>. Si te gusta, pagas 50% para empezar y 50% al entregar. El primer mes de mantenimiento va de regalo.</p></div>
+</div>
+</div>
+</section>
+
+<section id="calidad" class="dark">
+<div class="wrap">
+<span class="kicker rv">Calidad que puedes comprobar</span>
+<h2 class="h2 rv d1">Rápidas como las páginas grandes</h2>
+<p class="sub rv d2">Nada de testimonios inventados: son datos reales de las demos y puedes medirlos tú mismo.</p>
+<div class="speed rv">
+<div>
+<div class="big">94–100<small>en Google PageSpeed, en celular</small></div>
+<p>La herramienta de Google que mide qué tan rápido carga una página. Una página lenta pierde clientes antes de que la vean. <span class="note">Medido en diciembre de 2026. Toca una demo para medirla.</span></p>
+</div>
+<ul class="gauges" id="gauges">
+<li><a href="https://pagespeed.web.dev/analysis?url=https%3A%2F%2Fnativa-demo.vercel.app%2F&amp;form_factor=mobile" target="_blank" rel="noopener"><span class="ring"><svg viewBox="0 0 80 80" aria-hidden="true"><circle class="bgc" cx="40" cy="40" r="36"/><circle class="fg" cx="40" cy="40" r="36" data-v="99"/></svg><b>99</b></span><span>Nativa</span><small>Medir<svg class="i" aria-hidden="true"><use href="#i-out"/></svg></small></a></li>
+<li><a href="https://pagespeed.web.dev/analysis?url=https%3A%2F%2Fhuellitas-demo.vercel.app%2F&amp;form_factor=mobile" target="_blank" rel="noopener"><span class="ring"><svg viewBox="0 0 80 80" aria-hidden="true"><circle class="bgc" cx="40" cy="40" r="36"/><circle class="fg" cx="40" cy="40" r="36" data-v="94"/></svg><b>94</b></span><span>Huellitas</span><small>Medir<svg class="i" aria-hidden="true"><use href="#i-out"/></svg></small></a></li>
+<li><a href="https://pagespeed.web.dev/analysis?url=https%3A%2F%2Ftitangym-demo.vercel.app%2F&amp;form_factor=mobile" target="_blank" rel="noopener"><span class="ring"><svg viewBox="0 0 80 80" aria-hidden="true"><circle class="bgc" cx="40" cy="40" r="36"/><circle class="fg" cx="40" cy="40" r="36" data-v="98"/></svg><b>98</b></span><span>Titán Gym</span><small>Medir<svg class="i" aria-hidden="true"><use href="#i-out"/></svg></small></a></li>
+<li><a href="https://pagespeed.web.dev/analysis?url=https%3A%2F%2Falbadental-huanuco.vercel.app%2F&amp;form_factor=mobile" target="_blank" rel="noopener"><span class="ring"><svg viewBox="0 0 80 80" aria-hidden="true"><circle class="bgc" cx="40" cy="40" r="36"/><circle class="fg" cx="40" cy="40" r="36" data-v="99"/></svg><b>99</b></span><span>Alba Dental</span><small>Medir<svg class="i" aria-hidden="true"><use href="#i-out"/></svg></small></a></li>
+<li><a href="https://pagespeed.web.dev/analysis?url=https%3A%2F%2Ffilobarber-demo.vercel.app%2F&amp;form_factor=mobile" target="_blank" rel="noopener"><span class="ring"><svg viewBox="0 0 80 80" aria-hidden="true"><circle class="bgc" cx="40" cy="40" r="36"/><circle class="fg" cx="40" cy="40" r="36" data-v="100"/></svg><b>100</b></span><span>Filo Barber</span><small>Medir<svg class="i" aria-hidden="true"><use href="#i-out"/></svg></small></a></li>
+</ul>
+</div>
+<ul class="ticks3">
+<li class="rv"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg><span><b>Perfecta en celular</b>Probada en pantallas de 375 px, con botones grandes para el dedo.</span></li>
+<li class="rv d1"><svg class="i" aria-hidden="true"><use href="#i-share"/></svg><span><b>Vista previa en WhatsApp</b>Al compartirla sale con foto, nombre y descripción.</span></li>
+<li class="rv d2"><svg class="i" aria-hidden="true"><use href="#i-pin"/></svg><span><b>Ficha de Google Maps</b>Dirección, horario, fotos y tu WhatsApp, para que te encuentren.</span></li>
+</ul>
+</div>
+</section>
+
+<section id="sobre-mi">
+<div class="wrap me">
+<figure class="me-card rv">
+<!-- FOTO: cuando tengas tu foto real, guárdala como img/foto-denis.jpg y quita los signos de comentario de la línea de abajo. -->
+<!-- <img class="me-foto" src="img/foto-denis.jpg" width="800" height="1000" loading="lazy" alt="Denis Tumbay Ponce, fundador de nuByte"> -->
+<figcaption class="me-in">
+<p class="q">Hablas directo conmigo, no con un intermediario.</p>
+<div class="who"><b>Denis Tumbay Ponce</b><span>Fundador de nuByte · Huánuco y Lima</span></div>
+<a class="btn btn-g" href="https://wa.me/51900202072?text=Hola%20nuByte%2C%20quiero%20una%20demo%20gratis%20de%20p%C3%A1gina%20web%20para%20mi%20negocio." target="_blank" rel="noopener"><svg class="wa" aria-hidden="true"><use href="#i-wa"/></svg>Pide tu demo gratis</a>
+</figcaption>
+</figure>
+<div>
+<span class="kicker rv">Sobre mí</span>
+<h2 class="h2 rv d1">Quién está detrás de nuByte</h2>
+<p class="me-txt rv d2">Soy huanuqueño y estudio Economía en la <b>Pontificia Universidad Católica del Perú (PUCP)</b>. Fundé nuByte para que los negocios de Huánuco consigan más clientes con una página web profesional. No solo diseño: pienso en cómo tu página te ayuda a vender.</p>
+<ul class="why">
+<li class="rv"><span class="n">01</span><span><b>Entiendo tu negocio</b>Antes de diseñar, analizo qué necesitas para vender más.</span></li>
+<li class="rv d1"><span class="n">02</span><span><b>Soy de Huánuco</b>Conozco la ciudad y a sus clientes. Te atiendo por WhatsApp todo el año.</span></li>
+<li class="rv d2"><span class="n">03</span><span><b>Rápido y a precio local</b>Uso herramientas modernas, con apoyo de inteligencia artificial, para entregar en días.</span></li>
+</ul>
+<div class="facts">
+<div class="fact rv"><span class="ic"><svg class="i" aria-hidden="true"><use href="#i-rocket"/></svg></span><div><b>Junior Achievement Perú</b><small>“La Compañía” 2022 · “JA School Startup” 2023</small></div></div>
+<a class="cert rv" href="https://academy.claude.com/verify/92716046cf53af8478142313d838f874" target="_blank" rel="noopener"><img loading="lazy" src="img/cert-claude-101.jpg?v=2" width="104" height="80" alt="Certificado Claude 101 de Claude Academy"><div><b>Claude 101</b><small>Claude Academy · Dic. 2026</small><span>Verificar<svg class="i" aria-hidden="true"><use href="#i-out"/></svg></span></div></a>
+<a class="cert rv d1" href="https://academy.claude.com/verify/3eba84b9e0b6a13645abd2ed9547354e" target="_blank" rel="noopener"><img loading="lazy" src="img/cert-claude-code-101.jpg" width="104" height="80" alt="Certificado Claude Code 101 de Claude Academy"><div><b>Claude Code 101</b><small>Claude Academy · Dic. 2026</small><span>Verificar<svg class="i" aria-hidden="true"><use href="#i-out"/></svg></span></div></a>
+</div>
 </div>
 </div>
 </section>
 
 <section id="preguntas" class="soft">
-<div class="wrap" style="max-width:860px">
+<div class="wrap faq" style="max-width:860px">
 <span class="kicker rv">Preguntas</span>
-<h2 class="h2 rv d1" style="margin-bottom:34px">Preguntas frecuentes</h2>
+<h2 class="h2 rv d1" style="margin-bottom:30px">Preguntas frecuentes</h2>
 <div class="rv d2">
 <details><summary>¿Cuánto demora en estar lista?<span class="pm" aria-hidden="true"></span></summary><p>Depende del plan, desde que me envías tus datos y fotos: Básico, 2 a 3 días; Estándar, 5 a 7 días; Profesional, 10 a 15 días. La demo gratis te la muestro en 1 o 2 días.</p></details>
 <details><summary>¿Qué necesito darte?<span class="pm" aria-hidden="true"></span></summary><p>El nombre de tu negocio, tu logo (si tienes), algunas fotos, tus servicios con precios, tu horario y tu número de WhatsApp. Si no tienes fotos buenas, te ayudo a resolverlo.</p></details>
-<details><summary>¿Necesito saber de computación?<span class="pm" aria-hidden="true"></span></summary><p>No. Yo me encargo de todo: diseño, publicación y mantenimiento. Si quieres cambiar algo, solo me escribes por WhatsApp.</p></details>
+<details><summary>¿Necesito saber de computación?<span class="pm" aria-hidden="true"></span></summary><p>No. Yo me encargo de todo: diseño, publicación y mantenimiento. Si quieres cambiar algo, solo me escribes por WhatsApp. En el plan Profesional, además, puedes cambiar tu catálogo tú mismo desde una hoja de Google.</p></details>
 <details><summary>¿Qué incluye la cuota mensual?<span class="pm" aria-hidden="true"></span></summary><p>Que tu página siga en internet, que todo funcione bien y tus cambios del mes (precios, fotos o promociones): 1 en Básico, 2 en Estándar y 3 en Profesional. El primer mes es gratis.</p></details>
 <details><summary>¿Puedo tener mi propio dominio, como minegocio.com?<span class="pm" aria-hidden="true"></span></summary><p>Sí. Te ayudo a comprarlo y lo conecto a tu página. El dominio cuesta aparte, más o menos S/ 50 al año.</p></details>
 </div>
@@ -703,18 +803,18 @@ html{scroll-behavior:auto}
 <section id="contacto" class="soft" style="padding-top:0">
 <div class="wrap">
 <div class="contact rv">
-<div><h2>¿Hablamos?</h2><p>Escríbeme por WhatsApp y te preparo una demo de tu página, gratis y sin compromiso.</p></div>
-<a class="btn btn-g btn-lg btn-wa" href="https://wa.me/51900202072?text=Hola%20nuByte%2C%20quiero%20una%20demo%20de%20p%C3%A1gina%20web%20para%20mi%20negocio"><svg class="wa" aria-hidden="true"><use href="#i-wa"/></svg>Escribir por WhatsApp</a>
+<div><h2>¿Hablamos?</h2><p>Escríbeme por WhatsApp al 900 202 072 y te preparo una demo de tu página, gratis y sin compromiso.</p></div>
+<a class="btn btn-g btn-lg" href="https://wa.me/51900202072?text=Hola%20nuByte%2C%20quiero%20una%20demo%20gratis%20de%20p%C3%A1gina%20web%20para%20mi%20negocio." target="_blank" rel="noopener"><svg class="wa" aria-hidden="true"><use href="#i-wa"/></svg>Pide tu demo gratis</a>
 </div>
 </div>
 </section>
 </main>
 
 <footer>
-<div class="wrap"><img src="img/nubyte-logo-blanco.svg" alt="nuByte · Agencia digital" width="109" height="30" loading="lazy"><span>© 2026 nuByte · Agencia digital · Huánuco, Perú</span><span class="legal"><a href="/privacidad.html">Política de privacidad</a><a href="/terminos.html">Términos del servicio</a><a href="https://wa.me/51900202072?text=Hola%20nuByte%2C%20quiero%20una%20demo%20de%20p%C3%A1gina%20web%20para%20mi%20negocio">WhatsApp 900 202 072</a></span></div>
+<div class="wrap"><img src="img/nubyte-logo-blanco.svg" alt="nuByte · Agencia digital" width="109" height="30" loading="lazy"><span>© 2026 nuByte · Agencia digital · Huánuco, Perú</span><span class="legal"><a href="/privacidad.html">Política de privacidad</a><a href="/terminos.html">Términos del servicio</a><a href="https://wa.me/51900202072?text=Hola%20nuByte%2C%20quiero%20una%20demo%20gratis%20de%20p%C3%A1gina%20web%20para%20mi%20negocio." target="_blank" rel="noopener">WhatsApp 900 202 072</a></span></div>
 </footer>
 
-<a class="wa-float" aria-label="Escribir por WhatsApp" href="https://wa.me/51900202072?text=Hola%20nuByte%2C%20quiero%20una%20demo%20de%20p%C3%A1gina%20web%20para%20mi%20negocio"><svg aria-hidden="true"><use href="#i-wa"/></svg></a>
+<a class="wa-float off" id="waf" aria-label="Pide tu demo gratis por WhatsApp" href="https://wa.me/51900202072?text=Hola%20nuByte%2C%20quiero%20una%20demo%20gratis%20de%20p%C3%A1gina%20web%20para%20mi%20negocio." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg></a>
 
 <script>
 var hd=document.getElementById('hd'),RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -734,6 +834,11 @@ document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
 /* velocímetros */
 var gio=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.querySelectorAll('.fg').forEach(function(c){c.style.strokeDashoffset=(226.2*(1-c.dataset.v/100)).toFixed(1)});gio.unobserve(e.target)}})},{threshold:.3});
 gio.observe(document.getElementById('gauges'));
+/* botón flotante: escondido en el inicio y cuando el contacto está en pantalla */
+(function(){var w=document.getElementById('waf'),ver={};
+function mira(el,k){ver[k]=true;new IntersectionObserver(function(es){ver[k]=es[0].isIntersecting;w.classList.toggle('off',ver.h||ver.c||ver.f)}).observe(el)}
+mira(document.getElementById('inicio'),'h');mira(document.querySelector('.contact'),'c');mira(document.querySelector('footer'),'f');
+})();
 /* demos del inicio */
 (function(){var urls=['nativa-demo.vercel.app','titangym-demo.vercel.app','albadental-huanuco.vercel.app','filobarber-demo.vercel.app','huellitas-demo.vercel.app'];
 var D=document.querySelectorAll('#showD img'),M=document.querySelectorAll('#showM img'),B=document.querySelectorAll('#picker button'),u=document.getElementById('showUrl'),cur=0,t,show=document.getElementById('show');
@@ -743,6 +848,34 @@ function auto(){clearInterval(t);if(!RM)t=setInterval(function(){ver((cur+1)%url
 B.forEach(function(b){b.onclick=function(){ver(+b.dataset.i);auto()}});
 show.addEventListener('mouseenter',function(){clearInterval(t)});show.addEventListener('mouseleave',auto);
 addEventListener('load',function(){setTimeout(function(){carga(1);auto()},1500)});
+})();
+/* planes en celular: empieza centrado en el Estándar (el más pedido) */
+(function(){var c=document.getElementById('plans'),h=c.querySelector('.hot');
+function centra(){if(c.scrollWidth>c.clientWidth+4)c.scrollLeft+=h.getBoundingClientRect().left-c.getBoundingClientRect().left-(c.clientWidth-h.offsetWidth)/2}
+centra();addEventListener('load',centra)})();
+/* ¿Qué plan necesitas? — el plan es el más alto entre la pregunta 1 y la 2. La tarjeta de sellos NO sube el plan. */
+(function(){
+var F=document.getElementById('quiz'),R=document.getElementById('res');
+var PL={1:{n:'Básico',p:'S/ 199',m:'S/ 25'},2:{n:'Estándar',p:'S/ 499',m:'S/ 40'},3:{n:'Profesional',p:'S/ 899',m:'S/ 60'}};
+var W1={1:'quieres que te encuentren y te escriban',2:'quieres mostrar tus precios y recibir pedidos',3:'quieres que tus clientes reserven solos'};
+var W2={1:'ofreces pocos productos o servicios',2:'tienes un catálogo mediano','2b':'tu catálogo cambia seguido y prefieres que yo lo actualice',3:'quieres cambiar tu catálogo tú mismo, cuando quieras'};
+function val(n){var x=F.querySelector('input[name='+n+']:checked');return x&&x.value}
+function esc(s){return s.replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+F.addEventListener('change',function(){
+var a=val('q1'),b=val('q2'),c=val('q3');
+if(!a||!b||!c){var f=(!a?1:0)+(!b?1:0)+(!c?1:0);R.innerHTML='<p class="wait"><b>'+(f===1?'Te falta 1 pregunta.':'Te faltan '+f+' preguntas.')+'</b><br>Cuando respondas las 3, aquí aparece tu plan.</p>';return}
+var k=Math.max(+a,parseInt(b,10)),P=PL[k];
+var add='';
+if(c==='si')add=k===3?'La tarjeta de sellos ya viene <b>incluida</b> en Profesional.':'+ Tarjeta de sellos <b>S/ 35 al mes</b>';
+var msg='Hola nuByte, hice el test «¿Qué plan necesitas?» y me salió el plan '+P.n+' ('+P.p+' + '+P.m+' al mes)'+(c==='si'?(k===3?', con la tarjeta de sellos incluida':' + tarjeta de sellos (S/ 35 al mes)'):'')+'. ¿Me cuentas más?';
+R.innerHTML='<span class="lbl">Te recomiendo</span><h3>'+P.n+'</h3>'+
+'<div class="pz">'+P.p+' <span>pago único · + '+P.m+' al mes</span></div>'+
+'<p class="why">Porque '+W1[a]+', y '+W2[b]+'.</p>'+
+(add?'<p class="add">'+add+'</p>':'')+
+'<a class="btn btn-g" target="_blank" rel="noopener" href="https://wa.me/51900202072?text='+encodeURIComponent(msg)+'">Lo quiero<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>'+
+'<span class="all">¿Quieres compararlos? <a href="#planes">Ver los 3 planes</a></span>';
+R.classList.remove('pop');void R.offsetWidth;if(!RM)R.classList.add('pop');
+});
 })();
 /* anclas: la sección aterriza con su título visible bajo el menú fijo, aunque carguen fotos en el camino */
 (function(){
