@@ -30,7 +30,7 @@
 @font-face{font-family:"Archivo Black";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/archivo-black-latin.woff2) format("woff2")}
 @font-face{font-family:Inter;font-style:normal;font-weight:400 600;font-display:swap;src:url(fonts/inter-latin.woff2) format("woff2")}
 @font-face{font-family:"Inter Fallback";src:local("Arial"),local("Roboto");size-adjust:107%;ascent-override:90%;descent-override:22.5%;line-gap-override:0%}
-/* Marca: negro #111111 y blanco = base (60/30). Verde #1DB954 = acento (10 %): solo botones principales, "El más pedido", el plan recomendado y la velocidad 94–100. */
+/* Marca: negro #111111 y blanco = base (60/30). Verde #1DB954 = acento (10 %): solo botones principales, "El más pedido", el plan recomendado y la velocidad 99–100. */
 :root{--k:#111111;--k2:#1B1B1B;--k3:#262626;--g:#1DB954;--gi:#0E7A36;--w:#FFFFFF;--bg:#F5F5F2;--line:#E6E6E1;--mut:#5C5C5C;--soft2:#ECECE7;--ease:cubic-bezier(.2,.7,.2,1)}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
@@ -438,7 +438,7 @@ section{padding:68px 0}
 .cmp{font-size:16px;min-width:470px}.cmp th,.cmp td{padding:11px 8px}.cmp td:first-child,.cmp th:first-child{min-width:150px;padding-left:4px;box-shadow:6px 0 8px -6px rgba(0,0,0,.12)}
 .swipe{display:flex}
 .speed{padding:22px}
-.gauges{grid-template-columns:repeat(5,1fr);gap:4px}.gauges a{padding:10px 2px;border-radius:14px}.ring{width:52px;height:52px}.ring b{font-size:15px}.gauges span{font-size:13px}.gauges small{display:none}
+.speed{padding-left:14px;padding-right:14px}.speed>*{min-width:0}.gauges{grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}.gauges a{padding:10px 0;border-radius:14px}.ring{width:52px;height:52px}.ring b{font-size:15px}.gauges span{font-size:13px}.gauges small{display:none}
 .me-in{padding:28px 24px 26px}
 .facts{grid-template-columns:1fr}
 .faq details{padding:0 18px}
@@ -531,7 +531,7 @@ p,li,blockquote{text-wrap:pretty}
 <img data-src="img/h-filo-m.webp" width="320" height="624" alt="Filo Barber Studio vista en celular">
 <img data-src="img/h-huellitas-m.webp" width="320" height="624" alt="Veterinaria Huellitas vista en celular">
 </div></div>
-<div class="chip chip1"><span class="ic"><svg class="i" aria-hidden="true"><use href="#i-gauge"/></svg></span><div><span class="sc">94–100</span><br>Velocidad en Google</div></div>
+<div class="chip chip1"><span class="ic"><svg class="i" aria-hidden="true"><use href="#i-gauge"/></svg></span><div><span class="sc">99–100</span><br>Velocidad en Google</div></div>
 </div>
 <ul class="picker" id="picker" aria-label="Elige una demo para verla">
 <li><button type="button" aria-pressed="true" data-i="0">Nativa</button></li>
@@ -743,13 +743,13 @@ p,li,blockquote{text-wrap:pretty}
 <p class="sub rv d2">Nada de testimonios inventados: son datos reales de las demos y puedes medirlos tú mismo.</p>
 <div class="speed rv">
 <div>
-<div class="big">94–100<small>en Google PageSpeed, en celular</small></div>
+<div class="big">99–100<small>en Google PageSpeed, en celular</small></div>
 <p>La herramienta de Google que mide qué tan rápido carga una página. Una página lenta pierde clientes antes de que la vean. <span class="note">Medido en diciembre de 2026. Toca una demo para medirla.</span></p>
 </div>
 <ul class="gauges" id="gauges">
-<li><a href="https://pagespeed.web.dev/analysis?url=https%3A%2F%2Fnativa-demo.vercel.app%2F&amp;form_factor=mobile" target="_blank" rel="noopener"><span class="ring"><svg viewBox="0 0 80 80" aria-hidden="true"><circle class="bgc" cx="40" cy="40" r="36"/><circle class="fg" cx="40" cy="40" r="36" data-v="99"/></svg><b>99</b></span><span>Nativa</span><small>Medir<svg class="i" aria-hidden="true"><use href="#i-out"/></svg></small></a></li>
-<li><a href="https://pagespeed.web.dev/analysis?url=https%3A%2F%2Fhuellitas-demo.vercel.app%2F&amp;form_factor=mobile" target="_blank" rel="noopener"><span class="ring"><svg viewBox="0 0 80 80" aria-hidden="true"><circle class="bgc" cx="40" cy="40" r="36"/><circle class="fg" cx="40" cy="40" r="36" data-v="94"/></svg><b>94</b></span><span>Huellitas</span><small>Medir<svg class="i" aria-hidden="true"><use href="#i-out"/></svg></small></a></li>
-<li><a href="https://pagespeed.web.dev/analysis?url=https%3A%2F%2Ftitangym-demo.vercel.app%2F&amp;form_factor=mobile" target="_blank" rel="noopener"><span class="ring"><svg viewBox="0 0 80 80" aria-hidden="true"><circle class="bgc" cx="40" cy="40" r="36"/><circle class="fg" cx="40" cy="40" r="36" data-v="98"/></svg><b>98</b></span><span>Titán Gym</span><small>Medir<svg class="i" aria-hidden="true"><use href="#i-out"/></svg></small></a></li>
+<li><a href="https://pagespeed.web.dev/analysis?url=https%3A%2F%2Fnativa-demo.vercel.app%2F&amp;form_factor=mobile" target="_blank" rel="noopener"><span class="ring"><svg viewBox="0 0 80 80" aria-hidden="true"><circle class="bgc" cx="40" cy="40" r="36"/><circle class="fg" cx="40" cy="40" r="36" data-v="100"/></svg><b>100</b></span><span>Nativa</span><small>Medir<svg class="i" aria-hidden="true"><use href="#i-out"/></svg></small></a></li>
+<li><a href="https://pagespeed.web.dev/analysis?url=https%3A%2F%2Fhuellitas-demo.vercel.app%2F&amp;form_factor=mobile" target="_blank" rel="noopener"><span class="ring"><svg viewBox="0 0 80 80" aria-hidden="true"><circle class="bgc" cx="40" cy="40" r="36"/><circle class="fg" cx="40" cy="40" r="36" data-v="99"/></svg><b>99</b></span><span>Huellitas</span><small>Medir<svg class="i" aria-hidden="true"><use href="#i-out"/></svg></small></a></li>
+<li><a href="https://pagespeed.web.dev/analysis?url=https%3A%2F%2Ftitangym-demo.vercel.app%2F&amp;form_factor=mobile" target="_blank" rel="noopener"><span class="ring"><svg viewBox="0 0 80 80" aria-hidden="true"><circle class="bgc" cx="40" cy="40" r="36"/><circle class="fg" cx="40" cy="40" r="36" data-v="99"/></svg><b>99</b></span><span>Titán Gym</span><small>Medir<svg class="i" aria-hidden="true"><use href="#i-out"/></svg></small></a></li>
 <li><a href="https://pagespeed.web.dev/analysis?url=https%3A%2F%2Falbadental-huanuco.vercel.app%2F&amp;form_factor=mobile" target="_blank" rel="noopener"><span class="ring"><svg viewBox="0 0 80 80" aria-hidden="true"><circle class="bgc" cx="40" cy="40" r="36"/><circle class="fg" cx="40" cy="40" r="36" data-v="99"/></svg><b>99</b></span><span>Alba Dental</span><small>Medir<svg class="i" aria-hidden="true"><use href="#i-out"/></svg></small></a></li>
 <li><a href="https://pagespeed.web.dev/analysis?url=https%3A%2F%2Ffilobarber-demo.vercel.app%2F&amp;form_factor=mobile" target="_blank" rel="noopener"><span class="ring"><svg viewBox="0 0 80 80" aria-hidden="true"><circle class="bgc" cx="40" cy="40" r="36"/><circle class="fg" cx="40" cy="40" r="36" data-v="100"/></svg><b>100</b></span><span>Filo Barber</span><small>Medir<svg class="i" aria-hidden="true"><use href="#i-out"/></svg></small></a></li>
 </ul>
