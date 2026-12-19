@@ -362,6 +362,7 @@ details[open]>summary .pm{transform:rotate(45deg)}
 .contact:after{content:"nB";position:absolute;right:-10px;bottom:-70px;z-index:-1;font-family:'Archivo Black',sans-serif;font-size:280px;color:rgba(255,255,255,.04);line-height:1}
 .contact h2{margin:0 0 10px;font-size:clamp(32px,4vw,46px)}
 .contact p{margin:0;color:#C9C9C9;font-size:18px;line-height:1.6;max-width:520px}
+.contact .hor{margin-top:14px;font-size:16px}.contact .hor b{color:#fff}
 
 footer{background:var(--k);color:#BDBDBD;font-size:14px}
 footer .wrap{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;justify-content:space-between;padding-top:34px;padding-bottom:34px}
@@ -463,6 +464,102 @@ p,li,blockquote{text-wrap:pretty}
 .opts label{min-width:48px}.opts span{justify-content:center}
 .res .wait a,.res .all a{display:inline-block;padding:12px 0;margin:-12px 0}
 </style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "LocalBusiness",
+   "@id": "https://denis-tumbay-web.vercel.app/#negocio",
+   "name": "nuByte",
+   "description": "Agencia digital en Huánuco: páginas web para negocios, conectadas a WhatsApp.",
+   "url": "https://denis-tumbay-web.vercel.app/",
+   "logo": "https://denis-tumbay-web.vercel.app/apple-touch-icon.png",
+   "image": "https://denis-tumbay-web.vercel.app/img/og-nubyte.jpg",
+   "telephone": "+51900202072",
+   "priceRange": "S/ 199 - S/ 899",
+   "currenciesAccepted": "PEN",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Huánuco",
+    "addressRegion": "Huánuco",
+    "addressCountry": "PE"
+   },
+   "areaServed": {
+    "@type": "Country",
+    "name": "Perú"
+   },
+   "founder": {
+    "@type": "Person",
+    "name": "Denis Tumbay Ponce"
+   },
+   "openingHoursSpecification": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": [
+     "Monday",
+     "Tuesday",
+     "Wednesday",
+     "Thursday",
+     "Friday",
+     "Saturday"
+    ],
+    "opens": "09:00",
+    "closes": "20:00"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://denis-tumbay-web.vercel.app/#preguntas",
+   "inLanguage": "es-PE",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "¿Cuánto demora en estar lista?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Depende del plan, desde que me envías tus datos y fotos: Básico, 2 a 3 días; Estándar, 5 a 7 días; Profesional, 10 a 15 días. La demo gratis te la muestro en 1 o 2 días."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué necesito darte?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "El nombre de tu negocio, tu logo (si tienes), algunas fotos, tus servicios con precios, tu horario y tu número de WhatsApp. Si no tienes fotos buenas, te ayudo a resolverlo."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Necesito saber de computación?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Yo me encargo de todo: diseño, publicación y mantenimiento. Si quieres cambiar algo, solo me escribes por WhatsApp. En el plan Profesional, además, puedes cambiar tu catálogo tú mismo desde una hoja de Google."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué incluye la cuota mensual?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Que tu página siga en internet, que todo funcione bien y tus cambios del mes (precios, fotos o promociones): 1 en Básico, 2 en Estándar y 3 en Profesional. El primer mes es gratis."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Puedo tener mi propio dominio, como minegocio.com?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sí. Te ayudo a comprarlo y lo conecto a tu página. El dominio cuesta aparte, más o menos S/ 50 al año."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- UMAMI (apagado). Para activarlo: 1) cambia PEGA-AQUI-EL-ID por el Website ID de Umami, 2) borra esta línea y la línea de cierre "FIN UMAMI", 3) en privacidad.html muestra también el texto de estadísticas.
+<script defer src="https://cloud.umami.is/script.js" data-website-id="PEGA-AQUI-EL-ID" data-domains="denis-tumbay-web.vercel.app"></script>
+FIN UMAMI -->
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
@@ -486,7 +583,7 @@ p,li,blockquote{text-wrap:pretty}
 <a class="brand" href="#inicio" aria-label="nuByte, agencia digital: ir al inicio"><img src="img/nubyte-logo-blanco.svg" alt="nuByte · Agencia digital" width="123" height="34"></a>
 <nav class="links" aria-label="Principal"><a href="#pruebalo">Pruébalo</a><a href="#trabajos">Trabajos</a><a href="#que-plan">¿Qué plan?</a><a href="#planes">Planes</a><a href="#sobre-mi">Sobre mí</a><a href="#preguntas">Preguntas</a></nav>
 <div class="nav-r">
-<a class="btn btn-g btn-sm" href="https://wa.me/51900202072?text=Hola%20nuByte%2C%20quiero%20una%20demo%20gratis%20de%20p%C3%A1gina%20web%20para%20mi%20negocio." target="_blank" rel="noopener">Pide tu demo gratis</a>
+<a class="btn btn-g btn-sm" data-umami-event="WhatsApp: menú" href="https://wa.me/51900202072?text=Hola%20nuByte%2C%20quiero%20una%20demo%20gratis%20de%20p%C3%A1gina%20web%20para%20mi%20negocio." target="_blank" rel="noopener">Pide tu demo gratis</a>
 <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="mnav"><span></span><span></span><span></span></button>
 </div>
 </div>
@@ -498,7 +595,7 @@ p,li,blockquote{text-wrap:pretty}
 <a href="#planes">Planes<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
 <a href="#sobre-mi">Sobre mí<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
 <a href="#preguntas">Preguntas<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-<a class="btn btn-g btn-lg" href="https://wa.me/51900202072?text=Hola%20nuByte%2C%20quiero%20una%20demo%20gratis%20de%20p%C3%A1gina%20web%20para%20mi%20negocio." target="_blank" rel="noopener"><svg class="wa" aria-hidden="true"><use href="#i-wa"/></svg>Pide tu demo gratis</a>
+<a class="btn btn-g btn-lg" data-umami-event="WhatsApp: menú celular" href="https://wa.me/51900202072?text=Hola%20nuByte%2C%20quiero%20una%20demo%20gratis%20de%20p%C3%A1gina%20web%20para%20mi%20negocio." target="_blank" rel="noopener"><svg class="wa" aria-hidden="true"><use href="#i-wa"/></svg>Pide tu demo gratis</a>
 </nav>
 
 <main>
@@ -509,7 +606,7 @@ p,li,blockquote{text-wrap:pretty}
 <h1>Que tus clientes te encuentren en internet y te escriban por WhatsApp.</h1>
 <p class="lead">Páginas web modernas para negocios, a precio local y conectadas a tu WhatsApp. Te atiende directamente el fundador, <b>Denis Tumbay</b>.</p>
 <div class="cta">
-<a class="btn btn-g btn-lg" href="https://wa.me/51900202072?text=Hola%20nuByte%2C%20quiero%20una%20demo%20gratis%20de%20p%C3%A1gina%20web%20para%20mi%20negocio." target="_blank" rel="noopener"><svg class="wa" aria-hidden="true"><use href="#i-wa"/></svg>Pide tu demo gratis</a>
+<a class="btn btn-g btn-lg" data-umami-event="WhatsApp: inicio" href="https://wa.me/51900202072?text=Hola%20nuByte%2C%20quiero%20una%20demo%20gratis%20de%20p%C3%A1gina%20web%20para%20mi%20negocio." target="_blank" rel="noopener"><svg class="wa" aria-hidden="true"><use href="#i-wa"/></svg>Pide tu demo gratis</a>
 <a class="btn btn-o btn-lg" href="#pruebalo"><svg class="i" aria-hidden="true"><use href="#i-hand"/></svg>Prueba las demos</a>
 </div>
 <ul class="proof"><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Demo gratis</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Lista en días</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Pagas 50% al inicio</li></ul>
@@ -624,7 +721,7 @@ p,li,blockquote{text-wrap:pretty}
 <p class="sub rv d2">Páginas completas, una por rubro. Ábrelas desde tu celular: el pedido o la cita llega listo por WhatsApp.</p>
 <div class="works">
 <a class="wk rv" href="https://nativa-demo.vercel.app" target="_blank" rel="noopener"><img loading="lazy" src="img/w-nativa-d-s.webp" width="480" height="300" alt="Página de Nativa: ficha de producto con fotos, colores, tallas y botón para pedir por WhatsApp"><div><b>Nativa<svg class="i" aria-hidden="true"><use href="#i-out"/></svg></b><small>Tienda de ropa · ficha con tallas y stock</small></div><span class="sr"> (se abre en otra pestaña)</span></a>
-<a class="wk rv d1" href="https://albadental-huanuco.vercel.app" target="_blank" rel="noopener"><img loading="lazy" src="img/w-alba-d-s.webp" width="480" height="300" alt="Página de Alba Dental: antes y después con una línea que se desliza"><div><b>Alba Dental<svg class="i" aria-hidden="true"><use href="#i-out"/></svg></b><small>Consultorio dental · antes y después</small></div><span class="sr"> (se abre en otra pestaña)</span></a>
+<a class="wk rv d1" href="https://albadental-huanuco.vercel.app" target="_blank" rel="noopener"><img loading="lazy" src="img/w-alba-d-s.webp" width="480" height="300" alt="Página de Alba Dental: simulador de cuotas de ortodoncia con una barra para elegir los meses"><div><b>Alba Dental<svg class="i" aria-hidden="true"><use href="#i-out"/></svg></b><small>Consultorio dental · reservas y cuotas</small></div><span class="sr"> (se abre en otra pestaña)</span></a>
 <a class="wk rv d2" href="https://filobarber-demo.vercel.app" target="_blank" rel="noopener"><img loading="lazy" src="img/w-filo-d-s.webp" width="480" height="300" alt="Página de Filo Barber Studio: catálogo de cortes con filtros"><div><b>Filo Barber<svg class="i" aria-hidden="true"><use href="#i-out"/></svg></b><small>Barbería · catálogo de cortes</small></div><span class="sr"> (se abre en otra pestaña)</span></a>
 <a class="wk rv" href="https://titangym-demo.vercel.app" target="_blank" rel="noopener"><img loading="lazy" src="img/w-titan-d-s.webp" width="480" height="300" alt="Página de Titán Gym: comparador de planes lado a lado"><div><b>Titán Gym<svg class="i" aria-hidden="true"><use href="#i-out"/></svg></b><small>Gimnasio · comparador de planes</small></div><span class="sr"> (se abre en otra pestaña)</span></a>
 <a class="wk rv d1" href="https://huellitas-demo.vercel.app" target="_blank" rel="noopener"><img loading="lazy" src="img/w-huellitas-d-s.webp" width="480" height="300" alt="Página de Veterinaria Huellitas: reserva de citas y botón de emergencia"><div><b>Huellitas<svg class="i" aria-hidden="true"><use href="#i-out"/></svg></b><small>Veterinaria · citas y urgencias 24 h</small></div><span class="sr"> (se abre en otra pestaña)</span></a>
@@ -679,9 +776,9 @@ p,li,blockquote{text-wrap:pretty}
 <p class="sub rv d2">Pagas una vez por la página y una cuota mensual pequeña por el mantenimiento. <b style="color:var(--k)">Precios de lanzamiento</b> para los primeros negocios.</p>
 <p class="hint"><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg>Desliza para ver los 3 planes</p>
 <div class="plans" id="plans">
-<div class="p rv"><div class="tg">Para empezar</div><h3>Básico</h3><div class="pr"><b>S/ 199</b> <span>pago único · + S/ 25 al mes</span></div><p class="for">Para negocios que recién quieren aparecer en internet.</p><ul><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Página de una sección, con diseño profesional</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Arreglo de tu ficha de Google Maps</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Botón de WhatsApp, ubicación y horario</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>1 cambio al mes</li></ul><a class="btn btn-l" href="https://wa.me/51900202072?text=Hola%20nuByte%2C%20me%20interesa%20el%20plan%20B%C3%A1sico%20%28S%2F%20199%20%2B%20S%2F%2025%20al%20mes%29.%20%C2%BFMe%20cuentas%20m%C3%A1s%3F" target="_blank" rel="noopener">Lo quiero<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
-<div class="p hot rv d1"><span class="flag">El más pedido</span><div class="tg">Recomendado</div><h3>Estándar</h3><div class="pr"><b>S/ 499</b> <span>pago único · + S/ 40 al mes</span></div><p class="for">Para tiendas y negocios que venden.</p><ul><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Web de 3 a 5 secciones con tus fotos</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><span>Una <b>sección estrella</b> hecha para tu negocio (como «Arma el look» o la ficha con tallas y stock)</span></li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Catálogo con precios y pedidos que llegan listos a tu WhatsApp</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Mini análisis de tu competencia</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>2 cambios al mes (en tiendas: hasta 10 prendas nuevas por semana)</li></ul><a class="btn btn-g" href="https://wa.me/51900202072?text=Hola%20nuByte%2C%20me%20interesa%20el%20plan%20Est%C3%A1ndar%20%28S%2F%20499%20%2B%20S%2F%2040%20al%20mes%29.%20%C2%BFMe%20cuentas%20m%C3%A1s%3F" target="_blank" rel="noopener">Lo quiero<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
-<div class="p rv d2"><div class="tg">Completo</div><h3>Profesional</h3><div class="pr"><b>S/ 899</b> <span>pago único · + S/ 60 al mes</span></div><p class="for">Para negocios con citas o mucho movimiento.</p><ul><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Todo lo del Estándar, con 2 secciones estrella</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Reservas en línea: el cliente ve los horarios libres y agenda solo</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Catálogo que tú mismo actualizas desde tu celular</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Tarjeta de sellos digital incluida</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Reporte mensual de visitas</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>3 cambios al mes</li></ul><a class="btn btn-l" href="https://wa.me/51900202072?text=Hola%20nuByte%2C%20me%20interesa%20el%20plan%20Profesional%20%28S%2F%20899%20%2B%20S%2F%2060%20al%20mes%29.%20%C2%BFMe%20cuentas%20m%C3%A1s%3F" target="_blank" rel="noopener">Lo quiero<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+<div class="p rv"><div class="tg">Para empezar</div><h3>Básico</h3><div class="pr"><b>S/ 199</b> <span>pago único · + S/ 25 al mes</span></div><p class="for">Para negocios que recién quieren aparecer en internet.</p><ul><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Página de una sección, con diseño profesional</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Arreglo de tu ficha de Google Maps</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Botón de WhatsApp, ubicación y horario</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>1 cambio al mes</li></ul><a class="btn btn-l" data-umami-event="WhatsApp: plan Básico" href="https://wa.me/51900202072?text=Hola%20nuByte%2C%20me%20interesa%20el%20plan%20B%C3%A1sico%20%28S%2F%20199%20%2B%20S%2F%2025%20al%20mes%29.%20%C2%BFMe%20cuentas%20m%C3%A1s%3F" target="_blank" rel="noopener">Lo quiero<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+<div class="p hot rv d1"><span class="flag">El más pedido</span><div class="tg">Recomendado</div><h3>Estándar</h3><div class="pr"><b>S/ 499</b> <span>pago único · + S/ 40 al mes</span></div><p class="for">Para tiendas y negocios que venden.</p><ul><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Web de 3 a 5 secciones con tus fotos</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><span>Una <b>sección estrella</b> hecha para tu negocio (como «Arma el look» o la ficha con tallas y stock)</span></li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Catálogo con precios y pedidos que llegan listos a tu WhatsApp</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Mini análisis de tu competencia</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>2 cambios al mes (en tiendas: hasta 10 prendas nuevas por semana)</li></ul><a class="btn btn-g" data-umami-event="WhatsApp: plan Estándar" href="https://wa.me/51900202072?text=Hola%20nuByte%2C%20me%20interesa%20el%20plan%20Est%C3%A1ndar%20%28S%2F%20499%20%2B%20S%2F%2040%20al%20mes%29.%20%C2%BFMe%20cuentas%20m%C3%A1s%3F" target="_blank" rel="noopener">Lo quiero<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+<div class="p rv d2"><div class="tg">Completo</div><h3>Profesional</h3><div class="pr"><b>S/ 899</b> <span>pago único · + S/ 60 al mes</span></div><p class="for">Para negocios con citas o mucho movimiento.</p><ul><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Todo lo del Estándar, con 2 secciones estrella</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Reservas en línea: el cliente ve los horarios libres y agenda solo</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Catálogo que tú mismo actualizas desde tu celular</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Tarjeta de sellos digital incluida</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Reporte mensual de visitas</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>3 cambios al mes</li></ul><a class="btn btn-l" data-umami-event="WhatsApp: plan Profesional" href="https://wa.me/51900202072?text=Hola%20nuByte%2C%20me%20interesa%20el%20plan%20Profesional%20%28S%2F%20899%20%2B%20S%2F%2060%20al%20mes%29.%20%C2%BFMe%20cuentas%20m%C3%A1s%3F" target="_blank" rel="noopener">Lo quiero<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
 </div>
 <ul class="extras rv">
 <li><b>Tarjeta de sellos digital</b><span>S/ 35 al mes en Básico y Estándar · incluida en Profesional</span></li>
@@ -770,7 +867,7 @@ p,li,blockquote{text-wrap:pretty}
 <figcaption class="me-in">
 <p class="q">Hablas directo conmigo, no con un intermediario.</p>
 <div class="who"><b>Denis Tumbay Ponce</b><span>Fundador de nuByte · Huánuco y Lima</span></div>
-<a class="btn btn-g" href="https://wa.me/51900202072?text=Hola%20nuByte%2C%20quiero%20una%20demo%20gratis%20de%20p%C3%A1gina%20web%20para%20mi%20negocio." target="_blank" rel="noopener"><svg class="wa" aria-hidden="true"><use href="#i-wa"/></svg>Pide tu demo gratis</a>
+<a class="btn btn-g" data-umami-event="WhatsApp: sobre mí" href="https://wa.me/51900202072?text=Hola%20nuByte%2C%20quiero%20una%20demo%20gratis%20de%20p%C3%A1gina%20web%20para%20mi%20negocio." target="_blank" rel="noopener"><svg class="wa" aria-hidden="true"><use href="#i-wa"/></svg>Pide tu demo gratis</a>
 </figcaption>
 </figure>
 <div>
@@ -808,18 +905,18 @@ p,li,blockquote{text-wrap:pretty}
 <section id="contacto" class="soft" style="padding-top:0">
 <div class="wrap">
 <div class="contact rv">
-<div><h2>¿Hablamos?</h2><p>Escríbeme por WhatsApp al 900 202 072 y te preparo una demo de tu página, gratis y sin compromiso.</p></div>
-<a class="btn btn-g btn-lg" href="https://wa.me/51900202072?text=Hola%20nuByte%2C%20quiero%20una%20demo%20gratis%20de%20p%C3%A1gina%20web%20para%20mi%20negocio." target="_blank" rel="noopener"><svg class="wa" aria-hidden="true"><use href="#i-wa"/></svg>Pide tu demo gratis</a>
+<div><h2>¿Hablamos?</h2><p>Escríbeme por WhatsApp al 900 202 072 y te preparo una demo de tu página, gratis y sin compromiso.</p><p class="hor"><b>Horario de atención:</b> lunes a sábado, de 9 a. m. a 8 p. m.</p></div>
+<a class="btn btn-g btn-lg" data-umami-event="WhatsApp: contacto" href="https://wa.me/51900202072?text=Hola%20nuByte%2C%20quiero%20una%20demo%20gratis%20de%20p%C3%A1gina%20web%20para%20mi%20negocio." target="_blank" rel="noopener"><svg class="wa" aria-hidden="true"><use href="#i-wa"/></svg>Pide tu demo gratis</a>
 </div>
 </div>
 </section>
 </main>
 
 <footer>
-<div class="wrap"><img src="img/nubyte-logo-blanco.svg" alt="nuByte · Agencia digital" width="109" height="30" loading="lazy"><span>© 2026 nuByte · Agencia digital · Huánuco, Perú</span><span class="legal"><a href="/privacidad.html">Política de privacidad</a><a href="/terminos.html">Términos del servicio</a><a href="https://wa.me/51900202072?text=Hola%20nuByte%2C%20quiero%20una%20demo%20gratis%20de%20p%C3%A1gina%20web%20para%20mi%20negocio." target="_blank" rel="noopener">WhatsApp 900 202 072</a></span></div>
+<div class="wrap"><img src="img/nubyte-logo-blanco.svg" alt="nuByte · Agencia digital" width="109" height="30" loading="lazy"><span>© 2026 nuByte · Agencia digital · Huánuco, Perú<br>Lunes a sábado, de 9 a. m. a 8 p. m.</span><span class="legal"><a href="/privacidad.html">Política de privacidad</a><a href="/terminos.html">Términos del servicio</a><a data-umami-event="WhatsApp: pie" href="https://wa.me/51900202072?text=Hola%20nuByte%2C%20quiero%20una%20demo%20gratis%20de%20p%C3%A1gina%20web%20para%20mi%20negocio." target="_blank" rel="noopener">WhatsApp 900 202 072</a></span></div>
 </footer>
 
-<a class="wa-float off" id="waf" aria-label="Pide tu demo gratis por WhatsApp" href="https://wa.me/51900202072?text=Hola%20nuByte%2C%20quiero%20una%20demo%20gratis%20de%20p%C3%A1gina%20web%20para%20mi%20negocio." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg></a>
+<a class="wa-float off" id="waf" aria-label="Pide tu demo gratis por WhatsApp" data-umami-event="WhatsApp: botón flotante" href="https://wa.me/51900202072?text=Hola%20nuByte%2C%20quiero%20una%20demo%20gratis%20de%20p%C3%A1gina%20web%20para%20mi%20negocio." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg></a>
 
 <script>
 var hd=document.getElementById('hd'),RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -877,7 +974,7 @@ R.innerHTML='<span class="lbl">Te recomiendo</span><h3>'+P.n+'</h3>'+
 '<div class="pz">'+P.p+' <span>pago único · + '+P.m+' al mes</span></div>'+
 '<p class="why">Porque '+W1[a]+', y '+W2[b]+'.</p>'+
 (add?'<p class="add">'+add+'</p>':'')+
-'<a class="btn btn-g" target="_blank" rel="noopener" href="https://wa.me/51900202072?text='+encodeURIComponent(msg)+'">Lo quiero<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>'+
+'<a class="btn btn-g" target="_blank" rel="noopener" data-umami-event="WhatsApp: cuestionario" href="https://wa.me/51900202072?text='+encodeURIComponent(msg)+'">Lo quiero<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>'+
 '<span class="all">¿Quieres compararlos? <a href="#planes">Ver los 3 planes</a></span>';
 R.classList.remove('pop');void R.offsetWidth;if(!RM)R.classList.add('pop');
 });
