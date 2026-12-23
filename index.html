@@ -26,6 +26,8 @@
 <meta name="twitter:image" content="https://denis-tumbay-web.vercel.app/img/og-nubyte.jpg">
 <link rel="preload" as="image" href="img/h-nativa-d.webp" imagesrcset="img/h-nativa-d-s.webp 560w, img/h-nativa-d.webp 1120w" imagesizes="(max-width:1060px) 92vw, 560px" type="image/webp" fetchpriority="high">
 <link rel="preload" href="fonts/archivo-black-latin.woff2" as="font" type="font/woff2" crossorigin>
+<script>/* Precio de lanzamiento: se apaga solo al terminar el 10 de enero de 2027, hora de Perú (UTC-5). Sin la clase "promo" se ve solo el precio normal. */
+if(Date.now()<Date.UTC(2027,0,11,5))document.documentElement.classList.add('promo')</script>
 <style>
 @font-face{font-family:"Archivo Black";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/archivo-black-latin.woff2) format("woff2")}
 @font-face{font-family:Inter;font-style:normal;font-weight:400 600;font-display:swap;src:url(fonts/inter-latin.woff2) format("woff2")}
@@ -247,7 +249,11 @@ legend span{font-family:Inter,sans-serif;font-weight:600;font-size:13px;color:#A
 .p .tg{font-size:13px;font-weight:600;color:var(--mut);text-transform:uppercase;letter-spacing:.1em}
 .p.hot .tg{color:#A8A8A8}
 .p h3{margin:0;font-size:28px}
-.p .pr b{font-family:'Archivo Black',sans-serif;font-weight:400;font-size:40px;letter-spacing:-.02em}
+html.promo .pn,html:not(.promo) .pl{display:none!important}
+.promo-t{display:inline-block;margin:-22px 0 32px;padding:9px 16px;border-radius:14px;background:var(--k);color:#fff;font-size:15px;font-weight:600;line-height:1.35}
+.p .pr s{color:var(--mut);font-size:19px;font-weight:600;white-space:nowrap;margin-left:4px}.p.hot .pr s{color:#BDBDBD}.res .pz s{color:#BDBDBD;font-weight:400}.cmp s{color:var(--mut);font-weight:400;white-space:nowrap}
+.p .pr,.tc{position:relative}
+.p .pr b{white-space:nowrap;font-family:'Archivo Black',sans-serif;font-weight:400;font-size:40px;letter-spacing:-.02em}
 .p .pr span{color:var(--mut);font-size:15px;display:block;margin-top:4px}
 .p.hot .pr span,.p.hot .for{color:#BDBDBD}
 .p .for{margin:0;color:var(--mut);font-size:16px;line-height:1.55}
@@ -276,7 +282,7 @@ legend span{font-family:Inter,sans-serif;font-weight:600;font-size:13px;color:#A
 .swipe{display:none;align-items:center;gap:8px;font-size:14px;color:var(--mut);margin:0 0 10px}.swipe .i{width:18px;height:18px}
 .nota{margin:14px 0 0;font-size:14.5px;color:var(--mut);line-height:1.55}
 .nota b{color:var(--k)}
-.extras{margin:22px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.extras{margin:22px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
 .extras li{background:var(--bg);border-radius:16px;padding:14px 16px;font-size:16px;line-height:1.4}
 .extras li b{display:block}.extras li span{color:var(--mut);font-size:14px}
 .soon{font-style:normal;display:inline-block;margin-top:2px;padding:2px 10px;border-radius:999px;background:#E3E3DD;color:var(--k);font-size:13px;font-weight:600}
@@ -415,7 +421,7 @@ section{padding:68px 0}
 .phone{width:34%;right:-4px}
 .chip1{left:-6px;bottom:-4px}
 .chip{padding:8px 12px 8px 8px}.chip .ic{width:32px;height:32px}
-.sub{font-size:16.5px;margin-bottom:32px}
+.sub{font-size:16.5px;margin-bottom:32px}.promo-t{margin:-12px 0 30px}
 /* pruébalo: tarjetas que se deslizan de lado */
 .try{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin:0 -20px;padding:4px 20px 14px;scrollbar-width:none}
 .try::-webkit-scrollbar{display:none}
@@ -464,7 +470,7 @@ p,li,blockquote{text-wrap:pretty}
 .opts label{min-width:48px}.opts span{justify-content:center}
 .res .wait a,.res .all a{display:inline-block;padding:12px 0;margin:-12px 0}
 </style>
-<script type="application/ld+json">
+<script type="application/ld+json" id="ld">
 {
  "@context": "https://schema.org",
  "@graph": [
@@ -477,7 +483,7 @@ p,li,blockquote{text-wrap:pretty}
    "logo": "https://denis-tumbay-web.vercel.app/apple-touch-icon.png",
    "image": "https://denis-tumbay-web.vercel.app/img/og-nubyte.jpg",
    "telephone": "+51900202072",
-   "priceRange": "S/ 199 - S/ 899",
+   "priceRange": "S/ 300 - S/ 1050",
    "currenciesAccepted": "PEN",
    "address": {
     "@type": "PostalAddress",
@@ -517,7 +523,7 @@ p,li,blockquote{text-wrap:pretty}
      "name": "¿Cuánto demora en estar lista?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Depende del plan, desde que me envías tus datos y fotos: Básico, 2 a 3 días; Estándar, 5 a 7 días; Profesional, 10 a 15 días. La demo gratis te la muestro en 1 o 2 días."
+      "text": "Depende del plan, desde que me envías tus datos y fotos: Esencial, 2 a 3 días; Profesional, 5 a 7 días; Completo, 10 a 15 días. La demo gratis te la muestro en 1 o 2 días."
      }
     },
     {
@@ -533,7 +539,7 @@ p,li,blockquote{text-wrap:pretty}
      "name": "¿Necesito saber de computación?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "No. Yo me encargo de todo: diseño, publicación y mantenimiento. Si quieres cambiar algo, solo me escribes por WhatsApp. En el plan Profesional, además, puedes cambiar tu catálogo tú mismo desde una hoja de Google."
+      "text": "No. Yo me encargo de todo: diseño, publicación y mantenimiento. Si quieres cambiar algo, solo me escribes por WhatsApp. Si tu plan trae catálogo (Profesional o Completo), además puedes cambiarlo tú mismo desde una hoja de Google."
      }
     },
     {
@@ -541,7 +547,7 @@ p,li,blockquote{text-wrap:pretty}
      "name": "¿Qué incluye la cuota mensual?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Que tu página siga en internet, que todo funcione bien y tus cambios del mes (precios, fotos o promociones): 1 en Básico, 2 en Estándar y 3 en Profesional. El primer mes es gratis."
+      "text": "Que tu página siga en internet, que todo funcione bien y tus cambios del mes (precios, fotos o promociones): 1 en Esencial, 2 en Profesional y 3 en Completo. El primer mes es gratis."
      }
     },
     {
@@ -557,6 +563,7 @@ p,li,blockquote{text-wrap:pretty}
  ]
 }
 </script>
+<script>if(document.documentElement.classList.contains('promo')){var ld=document.getElementById('ld');ld.textContent=ld.textContent.replace('S/ 300 - S/ 1050','S/ 199 - S/ 799')}</script>
 <!-- UMAMI (apagado). Para activarlo: 1) cambia PEGA-AQUI-EL-ID por el Website ID de Umami, 2) borra esta línea y la línea de cierre "FIN UMAMI", 3) en privacidad.html muestra también el texto de estadísticas.
 <script defer src="https://cloud.umami.is/script.js" data-website-id="PEGA-AQUI-EL-ID" data-domains="denis-tumbay-web.vercel.app"></script>
 FIN UMAMI -->
@@ -645,7 +652,7 @@ FIN UMAMI -->
 <div class="wrap">
 <span class="kicker rv">Demos que funcionan</span>
 <h2 class="h2 rv d1">Pruébalo tú mismo</h2>
-<p class="sub rv d2">No son dibujos: ábrelas y úsalas como lo haría tu cliente. Cualquiera de estas funciones puede ir en tu página.</p>
+<p class="sub rv d2">No son dibujos: ábrelas y úsalas como lo haría tu cliente. Estas funciones pueden ir en tu página; la tarjeta de sellos llega próximamente.</p>
 <p class="hint"><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg>Desliza para ver las 4</p>
 <div class="try">
 
@@ -656,7 +663,7 @@ FIN UMAMI -->
 <div class="bt"><span><b>4/6</b> sellos</span><span>Premio: <b>corte gratis</b></span></div></div>
 </div>
 <div class="tc-b">
-<div class="tags"><span class="tag k">Filo Barber</span><span class="tag">Incluida en Profesional</span></div>
+<div class="tags"><span class="tag k">Filo Barber</span><span class="tag">Próximamente</span></div>
 <h3>Tarjeta de sellos</h3>
 <p>Tus clientes juntan sellos en su celular y vuelven por su premio. Sin apps y sin cartoncitos que se pierden.</p>
 <div class="qr"><img src="img/qr-filo.svg" width="76" height="76" loading="lazy" alt="Código QR que abre la tarjeta de sellos de Filo Barber"><span><b>Escanéalo con tu celular</b>y suma sellos como un cliente.</span></div>
@@ -673,7 +680,7 @@ FIN UMAMI -->
 </div>
 </div>
 <div class="tc-b">
-<div class="tags"><span class="tag k">Nativa</span><span class="tag">Sección estrella · Estándar</span></div>
+<div class="tags"><span class="tag k">Nativa</span><span class="tag">Sección estrella · desde Profesional</span></div>
 <h3>Arma el look</h3>
 <p>Prendas que combinan, listas para llevar. El cliente elige su talla de cada una y el descuento del look completo se aplica solo.</p>
 <a class="go" href="https://nativa-demo.vercel.app/#looks" target="_blank" rel="noopener">Pruébalo<svg class="i" aria-hidden="true"><use href="#i-out"/></svg><span class="sr"> (se abre en otra pestaña)</span></a>
@@ -689,7 +696,7 @@ FIN UMAMI -->
 </div>
 </div>
 <div class="tc-b">
-<div class="tags"><span class="tag k">Nativa</span><span class="tag">Profesional</span></div>
+<div class="tags"><span class="tag k">Nativa</span><span class="tag">Desde Profesional</span></div>
 <h3>Catálogo que actualizas tú</h3>
 <p>Cambias un precio, una talla o una foto en una hoja de Google desde tu celular, y tu página se actualiza sola. Sin esperar a nadie.</p>
 <a class="go" href="https://nativa-demo.vercel.app/#catalogo" target="_blank" rel="noopener">Ver el catálogo de Nativa<svg class="i" aria-hidden="true"><use href="#i-out"/></svg><span class="sr"> (se abre en otra pestaña)</span></a>
@@ -703,7 +710,7 @@ FIN UMAMI -->
 <div class="hrs"><span>9:00</span><span class="ok">10:30 ✓</span><span>4:00</span></div></div>
 </div>
 <div class="tc-b">
-<div class="tags"><span class="tag k">Alba Dental</span><span class="tag">Profesional</span></div>
+<div class="tags"><span class="tag k">Alba Dental</span><span class="tag">Desde Profesional</span></div>
 <h3>Reservas en línea</h3>
 <p>El paciente ve los días y horas libres y agenda solo, a cualquier hora. La cita te llega confirmada.</p>
 <a class="go" href="https://albadental-huanuco.vercel.app/#citas" target="_blank" rel="noopener">Pruébalo<svg class="i" aria-hidden="true"><use href="#i-out"/></svg><span class="sr"> (se abre en otra pestaña)</span></a>
@@ -750,12 +757,11 @@ FIN UMAMI -->
 <div class="opts">
 <label><input type="radio" name="q2" value="1"><span>Pocos, menos de 10</span></label>
 <label><input type="radio" name="q2" value="2"><span>Entre 10 y 30</span></label>
-<label><input type="radio" name="q2" value="2b"><span>Más de 30, o cambian cada semana, y prefiero que tú los subas</span></label>
-<label><input type="radio" name="q2" value="3"><span>Más de 30, o cambian cada semana, y quiero cambiarlos yo</span></label>
+<label><input type="radio" name="q2" value="3"><span>Más de 30, o cambian cada semana</span></label>
 </div>
 </fieldset>
 <fieldset class="rv d2">
-<legend><span>3/3</span>¿Quieres una tarjeta de sellos para que tus clientes vuelvan?</legend>
+<legend><span>3/3</span>¿Te interesaría una tarjeta de sellos para que tus clientes vuelvan? (próximamente)</legend>
 <div class="opts">
 <label><input type="radio" name="q3" value="si"><span>Sí</span></label>
 <label><input type="radio" name="q3" value="no"><span>No, por ahora</span></label>
@@ -773,43 +779,45 @@ FIN UMAMI -->
 <div class="wrap">
 <span class="kicker rv">Planes</span>
 <h2 class="h2 rv d1">Precios claros, sin sorpresas</h2>
-<p class="sub rv d2">Pagas una vez por la página y una cuota mensual pequeña por el mantenimiento. <b style="color:var(--k)">Precios de lanzamiento</b> para los primeros negocios.</p>
+<p class="sub rv d2">Pagas una vez por la página y una cuota mensual pequeña por el mantenimiento.</p>
+<p class="promo-t pl">Precio de lanzamiento hasta el 10 de enero de 2027</p>
 <p class="hint"><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg>Desliza para ver los 3 planes</p>
 <div class="plans" id="plans">
-<div class="p rv"><div class="tg">Para empezar</div><h3>Básico</h3><div class="pr"><b>S/ 199</b> <span>pago único · + S/ 25 al mes</span></div><p class="for">Para negocios que recién quieren aparecer en internet.</p><ul><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Página de una sección, con diseño profesional</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Arreglo de tu ficha de Google Maps</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Botón de WhatsApp, ubicación y horario</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>1 cambio al mes</li></ul><a class="btn btn-l" data-umami-event="WhatsApp: plan Básico" href="https://wa.me/51900202072?text=Hola%20nuByte%2C%20me%20interesa%20el%20plan%20B%C3%A1sico%20%28S%2F%20199%20%2B%20S%2F%2025%20al%20mes%29.%20%C2%BFMe%20cuentas%20m%C3%A1s%3F" target="_blank" rel="noopener">Lo quiero<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
-<div class="p hot rv d1"><span class="flag">El más pedido</span><div class="tg">Recomendado</div><h3>Estándar</h3><div class="pr"><b>S/ 499</b> <span>pago único · + S/ 40 al mes</span></div><p class="for">Para tiendas y negocios que venden.</p><ul><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Web de 3 a 5 secciones con tus fotos</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><span>Una <b>sección estrella</b> hecha para tu negocio (como «Arma el look» o la ficha con tallas y stock)</span></li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Catálogo con precios y pedidos que llegan listos a tu WhatsApp</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Mini análisis de tu competencia</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>2 cambios al mes (en tiendas: hasta 10 prendas nuevas por semana)</li></ul><a class="btn btn-g" data-umami-event="WhatsApp: plan Estándar" href="https://wa.me/51900202072?text=Hola%20nuByte%2C%20me%20interesa%20el%20plan%20Est%C3%A1ndar%20%28S%2F%20499%20%2B%20S%2F%2040%20al%20mes%29.%20%C2%BFMe%20cuentas%20m%C3%A1s%3F" target="_blank" rel="noopener">Lo quiero<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
-<div class="p rv d2"><div class="tg">Completo</div><h3>Profesional</h3><div class="pr"><b>S/ 899</b> <span>pago único · + S/ 60 al mes</span></div><p class="for">Para negocios con citas o mucho movimiento.</p><ul><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Todo lo del Estándar, con 2 secciones estrella</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Reservas en línea: el cliente ve los horarios libres y agenda solo</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Catálogo que tú mismo actualizas desde tu celular</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Tarjeta de sellos digital incluida</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Reporte mensual de visitas</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>3 cambios al mes</li></ul><a class="btn btn-l" data-umami-event="WhatsApp: plan Profesional" href="https://wa.me/51900202072?text=Hola%20nuByte%2C%20me%20interesa%20el%20plan%20Profesional%20%28S%2F%20899%20%2B%20S%2F%2060%20al%20mes%29.%20%C2%BFMe%20cuentas%20m%C3%A1s%3F" target="_blank" rel="noopener">Lo quiero<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+<div class="p rv"><div class="tg">Para empezar</div><h3>Esencial</h3><div class="pr"><div class="pl"><b>S/ 199</b> <s><i class="sr">Precio normal: </i>S/ 300</s></div><div class="pn"><b>S/ 300</b></div><span>pago único · + S/ 30 al mes</span></div><p class="for">Para negocios que recién quieren aparecer en internet.</p><ul><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Página de una sección con diseño profesional, hecha para celular</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Botón de WhatsApp con ubicación y horario</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Ficha de Google Maps básica (datos, horario y ubicación)</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Aparece en Google (datos para buscadores)</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>1 cambio al mes</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Entrega en 2 a 3 días</li></ul><a class="btn btn-l" data-plan="1" data-umami-event="WhatsApp: plan Esencial" href="https://wa.me/51900202072?text=Hola%20nuByte%2C%20me%20interesa%20el%20plan%20Esencial%20%28S%2F%20300%20%2B%20S%2F%2030%20al%20mes%29.%20%C2%BFMe%20cuentas%20m%C3%A1s%3F" target="_blank" rel="noopener">Lo quiero<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+<div class="p hot rv d1"><span class="flag">Recomendado</span><div class="tg">Para vender más</div><h3>Profesional</h3><div class="pr"><div class="pl"><b>S/ 399</b> <s><i class="sr">Precio normal: </i>S/ 650</s></div><div class="pn"><b>S/ 650</b></div><span>pago único · + S/ 60 al mes</span></div><p class="for">Para negocios que venden productos o atienden con cita.</p><ul><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Web de 3 a 5 secciones con tus fotos</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Ficha de Google completa (fotos, servicios) y ayuda para conseguir reseñas</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><span>Catálogo que actualizas desde tu celular <b>o</b> reservas en línea</span></li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Preguntas frecuentes de tus clientes</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><span>1 <b>sección estrella</b> a medida</span></li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Pedidos o citas que llegan a tu WhatsApp</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>2 cambios al mes</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Entrega en 5 a 7 días</li></ul><a class="btn btn-g" data-plan="2" data-umami-event="WhatsApp: plan Profesional" href="https://wa.me/51900202072?text=Hola%20nuByte%2C%20me%20interesa%20el%20plan%20Profesional%20%28S%2F%20650%20%2B%20S%2F%2060%20al%20mes%29.%20%C2%BFMe%20cuentas%20m%C3%A1s%3F" target="_blank" rel="noopener">Lo quiero<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+<div class="p rv d2"><div class="tg">Para crecer</div><h3>Completo</h3><div class="pr"><div class="pl"><b>S/ 799</b> <s><i class="sr">Precio normal: </i>S/ 1 050</s></div><div class="pn"><b>S/ 1 050</b></div><span>pago único · + S/ 90 al mes</span></div><p class="for">Para negocios que necesitan catálogo y reservas a la vez.</p><ul><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Todo lo del Profesional</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><span>Catálogo <b>y</b> reservas juntos</span></li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg><span>2 <b>secciones estrella</b>, con escena animada o configurador</span></li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Reporte mensual de visitas y clics a WhatsApp</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Video vertical de tu página para TikTok</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>3 cambios al mes</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Entrega en 10 a 15 días</li></ul><a class="btn btn-l" data-plan="3" data-umami-event="WhatsApp: plan Completo" href="https://wa.me/51900202072?text=Hola%20nuByte%2C%20me%20interesa%20el%20plan%20Completo%20%28S%2F%201%20050%20%2B%20S%2F%2090%20al%20mes%29.%20%C2%BFMe%20cuentas%20m%C3%A1s%3F" target="_blank" rel="noopener">Lo quiero<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
 </div>
 <ul class="extras rv">
-<li><b>Tarjeta de sellos digital</b><span>S/ 35 al mes en Básico y Estándar · incluida en Profesional</span></li>
-<li><b>Dominio propio (minegocio.com)</b><span>Lo paga el negocio · aprox. S/ 50 al año</span></li>
-<li><b>Asistente de WhatsApp con IA</b><span><em class="soon">Próximamente</em></span></li>
+<li><b>Pagas en dos partes</b><span>50% al inicio y 50% al entregar. El primer mes de mantenimiento es gratis.</span></li>
+<li><b>Dominio propio (minegocio.com)</b><span>Lo paga el negocio aparte · aprox. S/ 50 al año</span></li>
+<li><b>Sección estrella</b><span>No incluye manejo de redes sociales.</span></li>
+<li><b>Tarjeta de sellos digital y asistente de WhatsApp</b><span><em class="soon">Próximamente</em></span></li>
 </ul>
 <details class="more rv">
 <summary>Ver la comparación completa<span class="pm" aria-hidden="true"></span></summary>
 <div class="in">
 <p class="swipe"><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg>Desliza la tabla para ver los 3 planes</p>
 <div class="tscroll"><table class="cmp">
-<tr><th scope="col"><span class="sr">Qué incluye</span></th><th scope="col">Básico</th><th scope="col" class="hl">Estándar</th><th scope="col">Profesional</th></tr>
-<tr><td>Ficha de Google Maps arreglada</td><td><svg class="i y" role="img" aria-label="Incluido"><use href="#i-check"/></svg></td><td class="hl"><svg class="i y" role="img" aria-label="Incluido"><use href="#i-check"/></svg></td><td><svg class="i y" role="img" aria-label="Incluido"><use href="#i-check"/></svg></td></tr>
-<tr><td>Botón de WhatsApp</td><td><svg class="i y" role="img" aria-label="Incluido"><use href="#i-check"/></svg></td><td class="hl"><svg class="i y" role="img" aria-label="Incluido"><use href="#i-check"/></svg></td><td><svg class="i y" role="img" aria-label="Incluido"><use href="#i-check"/></svg></td></tr>
-<tr><td>Se ve perfecto en celular</td><td><svg class="i y" role="img" aria-label="Incluido"><use href="#i-check"/></svg></td><td class="hl"><svg class="i y" role="img" aria-label="Incluido"><use href="#i-check"/></svg></td><td><svg class="i y" role="img" aria-label="Incluido"><use href="#i-check"/></svg></td></tr>
-<tr><td>Secciones de la página</td><td>1</td><td class="hl">3 a 5</td><td>6 o más</td></tr>
-<tr><td>Servicios con precios</td><td><svg class="i n" role="img" aria-label="No incluido"><use href="#i-minus"/></svg></td><td class="hl"><svg class="i y" role="img" aria-label="Incluido"><use href="#i-check"/></svg></td><td><svg class="i y" role="img" aria-label="Incluido"><use href="#i-check"/></svg></td></tr>
-<tr><td>Fotos de tu negocio</td><td>Hasta 3</td><td class="hl">Galería</td><td>Galería grande</td></tr>
-<tr><td>Sección estrella para tu negocio</td><td><svg class="i n" role="img" aria-label="No incluido"><use href="#i-minus"/></svg></td><td class="hl">1</td><td>2</td></tr>
-<tr><td>Pedidos que llegan listos a tu WhatsApp</td><td><svg class="i n" role="img" aria-label="No incluido"><use href="#i-minus"/></svg></td><td class="hl"><svg class="i y" role="img" aria-label="Incluido"><use href="#i-check"/></svg></td><td><svg class="i y" role="img" aria-label="Incluido"><use href="#i-check"/></svg></td></tr>
-<tr><td>Catálogo que actualizas tú mismo</td><td><svg class="i n" role="img" aria-label="No incluido"><use href="#i-minus"/></svg></td><td class="hl"><svg class="i n" role="img" aria-label="No incluido"><use href="#i-minus"/></svg></td><td><svg class="i y" role="img" aria-label="Incluido"><use href="#i-check"/></svg></td></tr>
-<tr><td>Reservas en línea (ve horarios libres y agenda)</td><td><svg class="i n" role="img" aria-label="No incluido"><use href="#i-minus"/></svg></td><td class="hl"><svg class="i n" role="img" aria-label="No incluido"><use href="#i-minus"/></svg></td><td><svg class="i y" role="img" aria-label="Incluido"><use href="#i-check"/></svg></td></tr>
-<tr><td>Tarjeta de sellos digital</td><td>Extra</td><td class="hl">Extra</td><td>Incluida</td></tr>
-<tr><td>Análisis de tu competencia</td><td><svg class="i n" role="img" aria-label="No incluido"><use href="#i-minus"/></svg></td><td class="hl">Mini</td><td><svg class="i y" role="img" aria-label="Incluido"><use href="#i-check"/></svg></td></tr>
-<tr><td>Reporte mensual de visitas</td><td><svg class="i n" role="img" aria-label="No incluido"><use href="#i-minus"/></svg></td><td class="hl"><svg class="i n" role="img" aria-label="No incluido"><use href="#i-minus"/></svg></td><td><svg class="i y" role="img" aria-label="Incluido"><use href="#i-check"/></svg></td></tr>
+<tr><th scope="col"><span class="sr">Qué incluye</span></th><th scope="col">Esencial</th><th scope="col" class="hl">Profesional</th><th scope="col">Completo</th></tr>
+<tr><td>Página hecha para celular</td><td><svg class="i y" role="img" aria-label="Incluido"><use href="#i-check"/></svg></td><td class="hl"><svg class="i y" role="img" aria-label="Incluido"><use href="#i-check"/></svg></td><td><svg class="i y" role="img" aria-label="Incluido"><use href="#i-check"/></svg></td></tr>
+<tr><td>Botón de WhatsApp con ubicación y horario</td><td><svg class="i y" role="img" aria-label="Incluido"><use href="#i-check"/></svg></td><td class="hl"><svg class="i y" role="img" aria-label="Incluido"><use href="#i-check"/></svg></td><td><svg class="i y" role="img" aria-label="Incluido"><use href="#i-check"/></svg></td></tr>
+<tr><td>Aparece en Google (datos para buscadores)</td><td><svg class="i y" role="img" aria-label="Incluido"><use href="#i-check"/></svg></td><td class="hl"><svg class="i y" role="img" aria-label="Incluido"><use href="#i-check"/></svg></td><td><svg class="i y" role="img" aria-label="Incluido"><use href="#i-check"/></svg></td></tr>
+<tr><td>Ficha de Google Maps</td><td>Básica</td><td class="hl">Completa</td><td>Completa</td></tr>
+<tr><td>Ayuda para conseguir reseñas</td><td><svg class="i n" role="img" aria-label="No incluido"><use href="#i-minus"/></svg></td><td class="hl"><svg class="i y" role="img" aria-label="Incluido"><use href="#i-check"/></svg></td><td><svg class="i y" role="img" aria-label="Incluido"><use href="#i-check"/></svg></td></tr>
+<tr><td>Secciones de la página</td><td>1</td><td class="hl">3 a 5</td><td>3 a 5</td></tr>
+<tr><td>Catálogo que actualizas tú / reservas en línea</td><td><svg class="i n" role="img" aria-label="No incluido"><use href="#i-minus"/></svg></td><td class="hl">Uno de los dos</td><td>Los dos</td></tr>
+<tr><td>Pedidos o citas que llegan a tu WhatsApp</td><td><svg class="i n" role="img" aria-label="No incluido"><use href="#i-minus"/></svg></td><td class="hl"><svg class="i y" role="img" aria-label="Incluido"><use href="#i-check"/></svg></td><td><svg class="i y" role="img" aria-label="Incluido"><use href="#i-check"/></svg></td></tr>
+<tr><td>Preguntas frecuentes de tus clientes</td><td><svg class="i n" role="img" aria-label="No incluido"><use href="#i-minus"/></svg></td><td class="hl"><svg class="i y" role="img" aria-label="Incluido"><use href="#i-check"/></svg></td><td><svg class="i y" role="img" aria-label="Incluido"><use href="#i-check"/></svg></td></tr>
+<tr><td>Sección estrella a medida</td><td><svg class="i n" role="img" aria-label="No incluido"><use href="#i-minus"/></svg></td><td class="hl">1</td><td>2</td></tr>
+<tr><td>Escena animada o configurador</td><td><svg class="i n" role="img" aria-label="No incluido"><use href="#i-minus"/></svg></td><td class="hl"><svg class="i n" role="img" aria-label="No incluido"><use href="#i-minus"/></svg></td><td><svg class="i y" role="img" aria-label="Incluido"><use href="#i-check"/></svg></td></tr>
+<tr><td>Reporte mensual de visitas y clics a WhatsApp</td><td><svg class="i n" role="img" aria-label="No incluido"><use href="#i-minus"/></svg></td><td class="hl"><svg class="i n" role="img" aria-label="No incluido"><use href="#i-minus"/></svg></td><td><svg class="i y" role="img" aria-label="Incluido"><use href="#i-check"/></svg></td></tr>
+<tr><td>Video vertical para TikTok</td><td><svg class="i n" role="img" aria-label="No incluido"><use href="#i-minus"/></svg></td><td class="hl"><svg class="i n" role="img" aria-label="No incluido"><use href="#i-minus"/></svg></td><td><svg class="i y" role="img" aria-label="Incluido"><use href="#i-check"/></svg></td></tr>
 <tr><td>Rondas de cambios antes de publicar</td><td>1</td><td class="hl">2</td><td>3</td></tr>
 <tr><td>Cambios al mes incluidos en la cuota</td><td>1</td><td class="hl">2</td><td>3</td></tr>
 <tr><td>Tiempo de entrega</td><td>2 a 3 días</td><td class="hl">5 a 7 días</td><td>10 a 15 días</td></tr>
-<tr class="pr"><td>Precio</td><td>S/ 199<br><small>+ S/ 25 al mes</small></td><td class="hl">S/ 499<br><small>+ S/ 40 al mes</small></td><td>S/ 899<br><small>+ S/ 60 al mes</small></td></tr>
+<tr class="pr"><td>Precio</td><td><span class="pl">S/ 199 <s>S/ 300</s></span><span class="pn">S/ 300</span><br><small>+ S/ 30 al mes</small></td><td class="hl"><span class="pl">S/ 399 <s>S/ 650</s></span><span class="pn">S/ 650</span><br><small>+ S/ 60 al mes</small></td><td><span class="pl">S/ 799 <s>S/ 1 050</s></span><span class="pn">S/ 1 050</span><br><small>+ S/ 90 al mes</small></td></tr>
 </table></div>
-<p class="nota"><b>¿Qué es la sección estrella?</b> Una parte de tu página hecha a la medida de tu negocio, que resuelve lo que más te preguntan tus clientes. No incluido en ningún plan: manejo de redes sociales.</p>
+<p class="nota"><b>¿Qué es la sección estrella?</b> Una parte de tu página hecha a la medida de tu negocio, que resuelve lo que más te preguntan tus clientes. No incluye manejo de redes sociales.</p>
 </div>
 </details>
 </div>
@@ -893,10 +901,10 @@ FIN UMAMI -->
 <span class="kicker rv">Preguntas</span>
 <h2 class="h2 rv d1" style="margin-bottom:30px">Preguntas frecuentes</h2>
 <div class="rv d2">
-<details><summary>¿Cuánto demora en estar lista?<span class="pm" aria-hidden="true"></span></summary><p>Depende del plan, desde que me envías tus datos y fotos: Básico, 2 a 3 días; Estándar, 5 a 7 días; Profesional, 10 a 15 días. La demo gratis te la muestro en 1 o 2 días.</p></details>
+<details><summary>¿Cuánto demora en estar lista?<span class="pm" aria-hidden="true"></span></summary><p>Depende del plan, desde que me envías tus datos y fotos: Esencial, 2 a 3 días; Profesional, 5 a 7 días; Completo, 10 a 15 días. La demo gratis te la muestro en 1 o 2 días.</p></details>
 <details><summary>¿Qué necesito darte?<span class="pm" aria-hidden="true"></span></summary><p>El nombre de tu negocio, tu logo (si tienes), algunas fotos, tus servicios con precios, tu horario y tu número de WhatsApp. Si no tienes fotos buenas, te ayudo a resolverlo.</p></details>
-<details><summary>¿Necesito saber de computación?<span class="pm" aria-hidden="true"></span></summary><p>No. Yo me encargo de todo: diseño, publicación y mantenimiento. Si quieres cambiar algo, solo me escribes por WhatsApp. En el plan Profesional, además, puedes cambiar tu catálogo tú mismo desde una hoja de Google.</p></details>
-<details><summary>¿Qué incluye la cuota mensual?<span class="pm" aria-hidden="true"></span></summary><p>Que tu página siga en internet, que todo funcione bien y tus cambios del mes (precios, fotos o promociones): 1 en Básico, 2 en Estándar y 3 en Profesional. El primer mes es gratis.</p></details>
+<details><summary>¿Necesito saber de computación?<span class="pm" aria-hidden="true"></span></summary><p>No. Yo me encargo de todo: diseño, publicación y mantenimiento. Si quieres cambiar algo, solo me escribes por WhatsApp. Si tu plan trae catálogo (Profesional o Completo), además puedes cambiarlo tú mismo desde una hoja de Google.</p></details>
+<details><summary>¿Qué incluye la cuota mensual?<span class="pm" aria-hidden="true"></span></summary><p>Que tu página siga en internet, que todo funcione bien y tus cambios del mes (precios, fotos o promociones): 1 en Esencial, 2 en Profesional y 3 en Completo. El primer mes es gratis.</p></details>
 <details><summary>¿Puedo tener mi propio dominio, como minegocio.com?<span class="pm" aria-hidden="true"></span></summary><p>Sí. Te ayudo a comprarlo y lo conecto a tu página. El dominio cuesta aparte, más o menos S/ 50 al año.</p></details>
 </div>
 </div>
@@ -951,27 +959,31 @@ B.forEach(function(b){b.onclick=function(){ver(+b.dataset.i);auto()}});
 show.addEventListener('mouseenter',function(){clearInterval(t)});show.addEventListener('mouseleave',auto);
 addEventListener('load',function(){setTimeout(function(){carga(1);auto()},1500)});
 })();
-/* planes en celular: empieza centrado en el Estándar (el más pedido) */
+/* planes en celular: empieza centrado en el Profesional (el recomendado) */
 (function(){var c=document.getElementById('plans'),h=c.querySelector('.hot');
 function centra(){if(c.scrollWidth>c.clientWidth+4)c.scrollLeft+=h.getBoundingClientRect().left-c.getBoundingClientRect().left-(c.clientWidth-h.offsetWidth)/2}
 centra();addEventListener('load',centra)})();
-/* ¿Qué plan necesitas? — el plan es el más alto entre la pregunta 1 y la 2. La tarjeta de sellos NO sube el plan. */
+/* precios de los planes: p = normal, l = lanzamiento (hasta el 10 de enero de 2027), m = cuota al mes */
+var PROMO=document.documentElement.classList.contains('promo');
+var PL={1:{n:'Esencial',p:'S/ 300',l:'S/ 199',m:'S/ 30'},2:{n:'Profesional',p:'S/ 650',l:'S/ 399',m:'S/ 60'},3:{n:'Completo',p:'S/ 1 050',l:'S/ 799',m:'S/ 90'}};
+function pide(P){return '('+(PROMO?P.l+', precio de lanzamiento,':P.p)+' + '+P.m+' al mes)'}
+document.querySelectorAll('a[data-plan]').forEach(function(a){var P=PL[a.dataset.plan];a.href='https://wa.me/51900202072?text='+encodeURIComponent('Hola nuByte, me interesa el plan '+P.n+' '+pide(P)+'. ¿Me cuentas más?')});
+/* ¿Qué plan necesitas? — Esencial: solo que lo encuentren y pocos productos. Completo: reservas y además catálogo grande. Lo demás: Profesional. La tarjeta de sellos (próximamente) no cambia el plan. */
 (function(){
 var F=document.getElementById('quiz'),R=document.getElementById('res');
-var PL={1:{n:'Básico',p:'S/ 199',m:'S/ 25'},2:{n:'Estándar',p:'S/ 499',m:'S/ 40'},3:{n:'Profesional',p:'S/ 899',m:'S/ 60'}};
 var W1={1:'quieres que te encuentren y te escriban',2:'quieres mostrar tus precios y recibir pedidos',3:'quieres que tus clientes reserven solos'};
-var W2={1:'ofreces pocos productos o servicios',2:'tienes un catálogo mediano','2b':'tu catálogo cambia seguido y prefieres que yo lo actualice',3:'quieres cambiar tu catálogo tú mismo, cuando quieras'};
+var W2={1:'ofreces pocos productos o servicios',2:'tienes un catálogo mediano',3:'tienes un catálogo grande o que cambia seguido'};
 function val(n){var x=F.querySelector('input[name='+n+']:checked');return x&&x.value}
 function esc(s){return s.replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 F.addEventListener('change',function(){
 var a=val('q1'),b=val('q2'),c=val('q3');
 if(!a||!b||!c){var f=(!a?1:0)+(!b?1:0)+(!c?1:0);R.innerHTML='<p class="wait"><b>'+(f===1?'Te falta 1 pregunta.':'Te faltan '+f+' preguntas.')+'</b><br>Cuando respondas las 3, aquí aparece tu plan.</p>';return}
-var k=Math.max(+a,parseInt(b,10)),P=PL[k];
+var k=a==='3'&&b==='3'?3:a==='1'&&b==='1'?1:2,P=PL[k];
 var add='';
-if(c==='si')add=k===3?'La tarjeta de sellos ya viene <b>incluida</b> en Profesional.':'+ Tarjeta de sellos <b>S/ 35 al mes</b>';
-var msg='Hola nuByte, hice el test «¿Qué plan necesitas?» y me salió el plan '+P.n+' ('+P.p+' + '+P.m+' al mes)'+(c==='si'?(k===3?', con la tarjeta de sellos incluida':' + tarjeta de sellos (S/ 35 al mes)'):'')+'. ¿Me cuentas más?';
+if(c==='si')add='La tarjeta de sellos llega <b>próximamente</b>. Te aviso cuando esté lista.';
+var msg='Hola nuByte, hice el test «¿Qué plan necesitas?» y me salió el plan '+P.n+' '+pide(P)+'.'+(c==='si'?' También me interesa la tarjeta de sellos cuando esté lista.':'')+' ¿Me cuentas más?';
 R.innerHTML='<span class="lbl">Te recomiendo</span><h3>'+P.n+'</h3>'+
-'<div class="pz">'+P.p+' <span>pago único · + '+P.m+' al mes</span></div>'+
+'<div class="pz">'+(PROMO?P.l+' <s><i class="sr">Precio normal: </i>'+P.p+'</s>':P.p)+' <span>pago único · + '+P.m+' al mes</span></div>'+
 '<p class="why">Porque '+W1[a]+', y '+W2[b]+'.</p>'+
 (add?'<p class="add">'+add+'</p>':'')+
 '<a class="btn btn-g" target="_blank" rel="noopener" data-umami-event="WhatsApp: cuestionario" href="https://wa.me/51900202072?text='+encodeURIComponent(msg)+'">Lo quiero<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>'+
